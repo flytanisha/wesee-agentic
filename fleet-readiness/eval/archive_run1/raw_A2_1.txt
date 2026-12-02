@@ -1,0 +1,30 @@
+[0;36m[INFO][0;0m - Using agent: fleet_readiness_supervisor (ID: a8e131b5-8b8d-401e-96ea-bbd87f688d0f)
+╭────────────────────────────────── 💬 Chat ───────────────────────────────────╮
+│ Chat Mode                                                                    │
+│                                                                              │
+│ Type your messages and press Enter to send.                                  │
+│ Commands: 'exit', 'quit', or 'q' to exit                                     │
+╰──────────────────────────────────────────────────────────────────────────────╯
+╭─ 👤 User ────────────────────────────────────────────────────────────────────╮
+│                                                                              │
+│  Submit a fleet readiness request for asset A2.                              │
+│                                                                              │
+╰──────────────────────────────────────────────────────────────────────────────╯
+[0;31m[ERROR][0;0m - Error in WebSocket interaction: ClientAPIException(status_code=500, message={"detail":"Failed to execute run: Failed to execute run: 'NoneType' object has no attribute 'client'"})
+requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: https://api.jp-tok.watson-orchestrate.cloud.ibm.com/instances/62894ec8-bafb-4cde-8539-d8c65a933bfb/v1/orchestrate/runs
+
+During handling of the above exception, another exception occurred:
+
+ibm_watsonx_orchestrate_clients.common.base_client.ClientAPIException: ClientAPIException(status_code=500, message={"detail":"Failed to execute run: Failed to execute run: 'NoneType' object has no attribute 'client'"})
+[0;31m[ERROR][0;0m - Error in WebSocket execution (ClientAPIException), falling back to HTTP polling
+[0;31m[ERROR][0;0m - Error in _execute_agent_interaction: ClientAPIException(status_code=500, message={"detail":"Failed to execute run: Failed to execute run: 'NoneType' object has no attribute 'client'"})
+requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: https://api.jp-tok.watson-orchestrate.cloud.ibm.com/instances/62894ec8-bafb-4cde-8539-d8c65a933bfb/v1/orchestrate/runs
+
+During handling of the above exception, another exception occurred:
+
+ibm_watsonx_orchestrate_clients.common.base_client.ClientAPIException: ClientAPIException(status_code=500, message={"detail":"Failed to execute run: Failed to execute run: 'NoneType' object has no attribute 'client'"})
+requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: https://api.jp-tok.watson-orchestrate.cloud.ibm.com/instances/62894ec8-bafb-4cde-8539-d8c65a933bfb/v1/orchestrate/runs
+
+During handling of the above exception, another exception occurred:
+
+ibm_watsonx_orchestrate_clients.common.base_client.ClientAPIException: ClientAPIException(status_code=500, message={"detail":"Failed to execute run: Failed to execute run: 'NoneType' object has no attribute 'client'"})

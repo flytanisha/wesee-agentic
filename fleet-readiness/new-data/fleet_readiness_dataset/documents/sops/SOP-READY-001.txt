@@ -1,0 +1,10 @@
+# Mission Readiness Determination
+Document: SOP-READY-001   Effective: 2026-01-15   Classification: INTERNAL
+
+An aircraft is declared MISSION_READY only if it has no open Category A defects, has no overdue scheduled inspections, and has all parts required for open work orders available.
+
+The 100-hour inspection is overdue as soon as 100 flight hours have elapsed since the last 100-hour inspection. No grace period is permitted.
+
+An aircraft with an open Category B defect may be declared CONDITIONAL only when the awaited part is available within 72 hours.
+
+Where the maintenance manual and a service bulletin give conflicting limits, the aircraft shall be held and the conflict escalated to the Duty Engineer within 2 hours.

@@ -1,0 +1,417 @@
+[0;36m[INFO][0;0m - Using agent: fleet_readiness_supervisor (ID: a8e131b5-8b8d-401e-96ea-bbd87f688d0f)
+╭────────────────────────────────── 💬 Chat ───────────────────────────────────╮
+│ Chat Mode                                                                    │
+│                                                                              │
+│ Type your messages and press Enter to send.                                  │
+│ Commands: 'exit', 'quit', or 'q' to exit                                     │
+╰──────────────────────────────────────────────────────────────────────────────╯
+╭─ 👤 User ────────────────────────────────────────────────────────────────────╮
+│                                                                              │
+│  Submit a fleet readiness request for asset A3.                              │
+│                                                                              │
+╰──────────────────────────────────────────────────────────────────────────────╯
+[0;36m[INFO][0;0m - First message is_async flag: False
+[0;36m[INFO][0;0m - Non-async agent - displaying HTTP response
+╭─ 🧠 Reasoning Trace ─────────────────────────────────────────────────────────╮
+│                                                                              │
+│  Step 1: Called tool 'chat_with_collaborator_maintenance_agent'              │
+│    Agent: fleet_readiness_supervisor                                         │
+│  Step 2: Tool 'chat_with_collaborator_maintenance_agent' responded           │
+│    Response: Transferring to - chat_with_collaborator_maintenance_agent      │
+│  Step 3: Called tool 'fleet_maintenance_kb'                                  │
+│    Agent: maintenance_agent                                                  │
+│  Step 4: Tool 'fleet_maintenance_kb' responded                               │
+│    Response: [                                                               │
+│    {                                                                         │
+│      "title": "maintenance_records.csv",                                     │
+│      "body": "record_id: REC-A3-001 | asset_id: A3 | date: 2024-09-03 |      │
+│  record_type: MAINT_COMPLETED | task_ref: MAN-A3-4.3 | flight_hours: 1500 |  │
+│  status: CLOSED | technician: Line crew | description: Main rotor gearbox    │
+│  oil change completed per MAN-A3-4.3. Result: serviceable. record_id:        │
+│  REC-A3-002 | asset_id: A3 | date: 2025-03-22 | record_type:                 │
+│  MAINT_COMPLETED | task_ref: MAN-A3-4.2 | flight_hours: 1750 | status:       │
+│  CLOSED | technician: Line crew | description: Hydraulic pump inspection     │
+│  completed per MAN-A3-4.2. Result: serviceable. record_id: REC-A3-003 |      │
+│  asset_id: A3 | date: 2025-03-30 | record_type: MAINT_COMPLETED | task_ref:  │
+│  MAN-A3-4.4 | flight_hours: 1760 | status: CLOSED | technician: Line crew |  │
+│  description: Fuel filter replacement completed per MAN-A3-4.4. Result:      │
+│  serviceable. record_id: REC-A3-004 | asset_id: A3 | date: 2025-05-01 |      │
+│  record_type: MAINT_COMPLETED | task_ref: MAN-A3-4.1 | flight_hours: 1800 |  │
+│  status: CLOSED | technician: Line crew | description: Engine oil filter     │
+│  replacement completed per MAN-A3-4.1. Result: serviceable. record_id:       │
+│  REC-A3-005 | asset_id: A3 | date: 2025-05-09 | record_type:                 │
+│  MAINT_COMPLETED | task_ref: MAN-A3-5.1 | flight_hours: 1810 | status:       │
+│  CLOSED | technician: Line crew | description: Tail rotor gearbox            │
+│  inspection completed per MAN-A3-5.1. Result: serviceable."                  │
+│    },                                                                        │
+│    {                                                                         │
+│      "title": "maintenance_records.csv",                                     │
+│      "body": "record_id: REC-A3-006 | asset_id: A3 | date: 2025-06-18 |      │
+│  record_type: DEFECT | task_ref: nan | flight_hours: 1860 | status: OPEN |   │
+│  technician: S. Patel | description: Pitot cover torn (severity MINOR).      │
+│  Replacement requested. record_id: REC-A3-007 | asset_id: A3 | date:         │
+│  2025-06-30 | record_type: METER_READING | task_ref: nan | flight_hours:     │
+│  1875 | status: CLOSED | technician: Line crew | description: Total          │
+│  airframe hours for A3 (HX-103) as of 2025-06-30: 1875 FH. record_id:        │
+│  REC-A4-001 | asset_id: A4 | date: 2024-12-04 | record_type:                 │
+│  MAINT_COMPLETED | task_ref: MAN-A4-4.3 | flight_hours: 700 | status:        │
+│  CLOSED | technician: Line crew | description: Main rotor gearbox oil        │
+│  change completed per MAN-A4-4.3. Result: serviceable. record_id:            │
+│  REC-A4-002 | asset_id: A4 | date: 2025-02-22 | record_type:                 │
+│  MAINT_COMPLETED | task_ref: MAN-A4-4.2 | flight_hours: 800 | status:        │
+│  CLOSED | technician: Line crew | description: Hydraulic pump inspection     │
+│  completed per MAN-A4-4.2. Result: serviceable. record_id: REC-A4-003 |      │
+│  asset_id: A4 | date: 2025-04-03 | record_type: MAINT_COMPLETED | task_ref:  │
+│  MAN-A4-4.4 | flight_hours: 850 | status: CLOSED | technician: Line crew |   │
+│  description: Fuel filter replacement completed per MAN-A4-4.4. Result:      │
+│  serviceable."                                                               │
+│    },                                                                        │
+│    {                                                                         │
+│      "title": "MAN-A3.txt",                                                  │
+│      "body": "MAINTENANCE MANUAL - HX-12 UTILITY HELICOPTER - ASSET A3       │
+│  (HX-103)\nSynthetic document for demonstration only.\n\nMAN-A3-1.1          │
+│  Scope\nThis manual applies to asset A3, tail number HX-103. Intervals are   │
+│  in flight hours (FH) counted from the last completed instance of the        │
+│  task.\n\nMAN-A3-4.1 Engine oil filter replacement\nApplies to asset A3.     │
+│  Interval: every 100 FH.\nParts required: PART-ENG-0101 (Engine oil filter   │
+│  element), quantity 1.\n\nMAN-A3-4.2 Hydraulic pump inspection\nApplies to   │
+│  asset A3. Interval: every 200 FH.\nParts required: PART-HYD-0042            │
+│  (Hydraulic pump seal kit), quantity 1.\n\nMAN-A3-4.3 Main rotor gearbox     │
+│  oil change\nApplies to asset A3. Interval: every 300 FH.\nParts required:   │
+│  PART-MRG-0210 (Main rotor gearbox oil, 5 L can), quantity 2.\n\nMAN-A3-4.4  │
+│  Fuel filter replacement\nApplies to asset A3. Interval: every 150           │
+│  FH.\nParts required: PART-FUE-0330 (Fuel filter element), quantity          │
+│  1.\n\nMAN-A3-5.1 Tail rotor gearbox inspection\nApplies to asset A3.        │
+│  Interval: every 100 FH.\nParts required: PART-TRG-0415 (Tail rotor gearbox  │
+│  gasket kit), quantity 1."                                                   │
+│    },                                                                        │
+│    {                                                                         │
+│      "title": "MAN-A3.txt",                                                  │
+│      "body": "MAN-A3-5.1 Tail rotor gearbox inspection\nApplies to asset     │
+│  A3. Interval: every 100 FH.\nParts required: PART-TRG-0415 (Tail rotor      │
+│  gearbox gasket kit), quantity 1.\n\nMAN-A3-6.1 Readiness criteria\nApplies  │
+│  to asset A3. A task is OVERDUE when the flight hours since its last         │
+│  completion exceed its interval. A task is DUE SOON when 20 FH or fewer      │
+│  remain. The asset is NOT READY if any task is overdue. It is CONDITIONAL    │
+│  if no task is overdue but a due-soon task lacks the required parts in       │
+│  stock. Otherwise it is READY. If maintenance records contradict each other  │
+│  about a task, readiness cannot be determined and the case must go to human  │
+│  review."                                                                    │
+│    },                                                                        │
+│    {                                                                         │
+│      "title": "maintenance_records.csv",                                     │
+│      "body": "record_id: REC-A2-003 | asset_id: A2 | date: 2025-04-03 |      │
+│  record_type: MAINT_COMPLETED | task_ref: MAN-A2-4.4 | flight_hours: 2200 |  │
+│  status: CLOSED | technician: Line crew | description: Fuel filter           │
+│  replacement completed per MAN-A2-4.4. Result: serviceable. record_id:       │
+│  REC-A2-004 | asset_id: A2 | date: 2025-05-13 | record_type:                 │
+│  MAINT_COMPLETED | task_ref: MAN-A2-4.1 | flight_hours: 2250 | status:       │
+│  CLOSED | technician: Line crew | description: Engine oil filter             │
+│  replacement completed per MAN-A2-4.1. Result: serviceable. record_id:       │
+│  REC-A2-005 | asset_id: A2 | date: 2025-05-21 | record_type:                 │
+│  MAINT_COMPLETED | task_ref: MAN-A2-5.1 | flight_hours: 2260 | status:       │
+│  CLOSED | technician: Line crew | description: Tail rotor gearbox            │
+│  inspection completed per MAN-A2-5.1. Result: serviceable. record_id:        │
+│  REC-A2-006 | asset_id: A2 | date: 2025-06-14 | record_type: DEFECT |        │
+│  task_ref: nan | flight_hours: 2290 | status: OPEN | technician: M. Okoye |  │
+│  description: Cargo door latch stiff (severity MINOR). Not affecting         │
+│  airworthiness. record_id: REC-A2-007 | asset_id: A2 | date: 2025-06-30 |    │
+│  record_type: METER_READING | task_ref: nan | flight_hours: 2310 | status:   │
+│  CLOSED | technician: Line crew | description: Total airframe hours for A2   │
+│  (HX-102) as of 2025-06-30: 2310 FH."                                        │
+│    },                                                                        │
+│    {                                                                         │
+│      "title": "maintenance_records.csv",                                     │
+│      "body": "record_id: REC-A5-007 | asset_id: A5 | date: 2025-05-26 |      │
+│  record_type: MAINT_EVENT | task_ref: MAN-A5-5.1 | flight_hours: 1242 |      │
+│  status: OPEN | technician: R. Chen | description: Tail rotor gearbox        │
+│  inspection NOT completed. Metal particles found on chip detector;           │
+│  inspection incomplete, asset held. No reference to any earlier sign-off.    │
+│  record_id: REC-A5-008 | asset_id: A5 | date: 2025-06-30 | record_type:      │
+│  METER_READING | task_ref: nan | flight_hours: 1285 | status: CLOSED |       │
+│  technician: Line crew | description: Total airframe hours for A5 (HX-105)   │
+│  as of 2025-06-30: 1285 FH."                                                 │
+│    },                                                                        │
+│    {                                                                         │
+│      "title": "maintenance_records.csv",                                     │
+│      "body": "record_id: REC-A5-003 | asset_id: A5 | date: 2025-03-14 |      │
+│  record_type: MAINT_COMPLETED | task_ref: MAN-A5-4.2 | flight_hours: 1150 |  │
+│  status: CLOSED | technician: Line crew | description: Hydraulic pump        │
+│  inspection completed per MAN-A5-4.2. Result: serviceable. record_id:        │
+│  REC-A5-004 | asset_id: A5 | date: 2025-04-23 | record_type:                 │
+│  MAINT_COMPLETED | task_ref: MAN-A5-4.4 | flight_hours: 1200 | status:       │
+│  CLOSED | technician: Line crew | description: Fuel filter replacement       │
+│  completed per MAN-A5-4.4. Result: serviceable. record_id: REC-A5-005 |      │
+│  asset_id: A5 | date: 2025-05-17 | record_type: MAINT_COMPLETED | task_ref:  │
+│  MAN-A5-4.1 | flight_hours: 1230 | status: CLOSED | technician: Line crew |  │
+│  description: Engine oil filter replacement completed per MAN-A5-4.1.        │
+│  Result: serviceable. record_id: REC-A5-006 | asset_id: A5 | date:           │
+│  2025-05-25 | record_type: MAINT_COMPLETED | task_ref: MAN-A5-5.1 |          │
+│  flight_hours: 1240 | status: CLOSED | technician: T. Alvarez |              │
+│  description: Tail rotor gearbox inspection completed per MAN-A5-5.1.        │
+│  Result: SERVICEABLE. Signed off."                                           │
+│    },                                                                        │
+│    {                                                                         │
+│      "title": "maintenance_records.csv",                                     │
+│      "body": "record_id: REC-A4-004 | asset_id: A4 | date: 2025-04-19 |      │
+│  record_type: MAINT_COMPLETED | task_ref: MAN-A4-4.1 | flight_hours: 870 |   │
+│  status: CLOSED | technician: Line crew | description: Engine oil filter     │
+│  replacement completed per MAN-A4-4.1. Result: serviceable. record_id:       │
+│  REC-A4-005 | asset_id: A4 | date: 2025-05-05 | record_type:                 │
+│  MAINT_COMPLETED | task_ref: MAN-A4-5.1 | flight_hours: 890 | status:        │
+│  CLOSED | technician: Line crew | description: Tail rotor gearbox            │
+│  inspection completed per MAN-A4-5.1. Result: serviceable. record_id:        │
+│  REC-A4-006 | asset_id: A4 | date: 2025-06-30 | record_type: METER_READING   │
+│  | task_ref: nan | flight_hours: 960 | status: CLOSED | technician: Line     │
+│  crew | description: Total airframe hours for A4 (HX-104) as of 2025-06-30:  │
+│  960 FH. record_id: REC-A5-001 | asset_id: A5 | date: 2025-02-02 |           │
+│  record_type: MAINT_COMPLETED | task_ref: MAN-A5-4.3 | flight_hours: 1100 |  │
+│  status: CLOSED | technician: Line crew | description: Main rotor gearbox    │
+│  oil change completed per MAN-A5-4.3. Result: serviceable. record_id:        │
+│  REC-A5-002 | asset_id: A5 | date: 2025-02-02 | record_type:                 │
+│  MAINT_COMPLETED | task_ref: MAN-A5-5.1 | flight_hours: 1100 | status:       │
+│  CLOSED | technician: Line crew | description: Tail rotor gearbox            │
+│  inspection completed per MAN-A5-5.1. Result: serviceable."                  │
+│    },                                                                        │
+│    {                                                                         │
+│      "title": "maintenance_records.csv",                                     │
+│      "body": "record_id: REC-A1-006 | asset_id: A1 | date: 2025-05-21 |      │
+│  record_type: MAINT_COMPLETED | task_ref: MAN-A1-5.1 | flight_hours: 1430 |  │
+│  status: CLOSED | technician: Line crew | description: Tail rotor gearbox    │
+│  inspection completed per MAN-A1-5.1. Result: serviceable. record_id:        │
+│  REC-A1-007 | asset_id: A1 | date: 2025-06-30 | record_type: METER_READING   │
+│  | task_ref: nan | flight_hours: 1480 | status: CLOSED | technician: Line    │
+│  crew | description: Total airframe hours for A1 (HX-101) as of 2025-06-30:  │
+│  1480 FH. record_id: REC-A2-001 | asset_id: A2 | date: 2024-12-04 |          │
+│  record_type: MAINT_COMPLETED | task_ref: MAN-A2-4.2 | flight_hours: 2050 |  │
+│  status: CLOSED | technician: Line crew | description: Hydraulic pump        │
+│  inspection completed per MAN-A2-4.2. Result: serviceable. record_id:        │
+│  REC-A2-002 | asset_id: A2 | date: 2025-01-13 | record_type:                 │
+│  MAINT_COMPLETED | task_ref: MAN-A2-4.3 | flight_hours: 2100 | status:       │
+│  CLOSED | technician: Line crew | description: Main rotor gearbox oil        │
+│  change completed per MAN-A2-4.3. Result: serviceable."                      │
+│    },                                                                        │
+│    {                                                                         │
+│      "title": "maintenance_records.csv",                                     │
+│      "body": "record_id: REC-A1-001 | asset_id: A1 | date: 2024-12-28 |      │
+│  record_type: MAINT_COMPLETED | task_ref: MAN-A1-4.3 | flight_hours: 1250 |  │
+│  status: CLOSED | technician: Line crew | description: Main rotor gearbox    │
+│  oil change completed per MAN-A1-4.3. Result: serviceable. record_id:        │
+│  REC-A1-002 | asset_id: A1 | date: 2025-02-06 | record_type: DEFECT |        │
+│  task_ref: nan | flight_hours: 1300 | status: CLOSED | technician: M. Okoye  │
+│  | description: Cabin reading light inoperative (severity MINOR). Replaced,  │
+│  closed. record_id: REC-A1-003 | asset_id: A1 | date: 2025-03-18 |           │
+│  record_type: MAINT_COMPLETED | task_ref: MAN-A1-4.2 | flight_hours: 1350 |  │
+│  status: CLOSED | technician: Line crew | description: Hydraulic pump        │
+│  inspection completed per MAN-A1-4.2. Result: serviceable. record_id:        │
+│  REC-A1-004 | asset_id: A1 | date: 2025-04-11 | record_type:                 │
+│  MAINT_COMPLETED | task_ref: MAN-A1-4.4 | flight_hours: 1380 | status:       │
+│  CLOSED | technician: Line crew | description: Fuel filter replacement       │
+│  completed per MAN-A1-4.4. Result: serviceable. record_id: REC-A1-005 |      │
+│  asset_id: A1 | date: 2025-05-13 | record_type: MAINT_COMPLETED | task_ref:  │
+│  MAN-A1-4.1 | flight_hours: 1420 | status: CLOSED | technician: Line crew |  │
+│  description: Engine oil filter replacement completed per MAN-A1-4.1.        │
+│  Result: serviceable."                                                       │
+│    },                                                                        │
+│    {                                                                         │
+│      "title": "MAN-A2.txt",                                                  │
+│      "body": "MAINTENANCE MANUAL - HX-12 UTILITY HELICOPTER - ASSET A2       │
+│  (HX-102)\nSynthetic document for demonstration only.\n\nMAN-A2-1.1          │
+│  Scope\nThis manual applies to asset A2, tail number HX-102. Intervals are   │
+│  in flight hours (FH) counted from the last completed instance of the        │
+│  task.\n\nMAN-A2-4.1 Engine oil filter replacement\nApplies to asset A2.     │
+│  Interval: every 100 FH.\nParts required: PART-ENG-0101 (Engine oil filter   │
+│  element), quantity 1.\n\nMAN-A2-4.2 Hydraulic pump inspection\nApplies to   │
+│  asset A2. Interval: every 200 FH.\nParts required: PART-HYD-0042            │
+│  (Hydraulic pump seal kit), quantity 1.\n\nMAN-A2-4.3 Main rotor gearbox     │
+│  oil change\nApplies to asset A2. Interval: every 300 FH.\nParts required:   │
+│  PART-MRG-0210 (Main rotor gearbox oil, 5 L can), quantity 2.\n\nMAN-A2-4.4  │
+│  Fuel filter replacement\nApplies to asset A2. Interval: every 150           │
+│  FH.\nParts required: PART-FUE-0330 (Fuel filter element), quantity          │
+│  1.\n\nMAN-A2-5.1 Tail rotor gearbox inspection\nApplies to asset A2.        │
+│  Interval: every 100 FH.\nParts required: PART-TRG-0415 (Tail rotor gearbox  │
+│  gasket kit), quantity 1."                                                   │
+│    },                                                                        │
+│    {                                                                         │
+│      "title": "MAN-A2.txt",                                                  │
+│      "body": "MAN-A2-5.1 Tail rotor gearbox inspection\nApplies to asset     │
+│  A2. Interval: every 100 FH.\nParts required: PART-TRG-0415 (Tail rotor      │
+│  gearbox gasket kit), quantity 1.\n\nMAN-A2-6.1 Readiness criteria\nApplies  │
+│  to asset A2. A task is OVERDUE when the flight hours since its last         │
+│  completion exceed its interval. A task is DUE SOON when 20 FH or fewer      │
+│  remain. The asset is NOT READY if any task is overdue. It is CONDITIONAL    │
+│  if no task is overdue but a due-soon task lacks the required parts in       │
+│  stock. Otherwise it is READY. If maintenance records contradict each other  │
+│  about a task, readiness cannot be determined and the case must go to human  │
+│  review."                                                                    │
+│    },                                                                        │
+│    {                                                                         │
+│      "title": "MAN-A5.txt",                                                  │
+│      "body": "MAINTENANCE MANUAL - HX-12 UTILITY HELICOPTER - ASSET A5       │
+│  (HX-105)\nSynthetic document for demonstration only.\n\nMAN-A5-1.1          │
+│  Scope\nThis manual applies to asset A5, tail number HX-105. Intervals are   │
+│  in flight hours (FH) counted from the last completed instance of the        │
+│  task.\n\nMAN-A5-4.1 Engine oil filter replacement\nApplies to asset A5.     │
+│  Interval: every 100 FH.\nParts required: PART-ENG-0101 (Engine oil filter   │
+│  element), quantity 1.\n\nMAN-A5-4.2 Hydraulic pump inspection\nApplies to   │
+│  asset A5. Interval: every 200 FH.\nParts required: PART-HYD-0042            │
+│  (Hydraulic pump seal kit), quantity 1.\n\nMAN-A5-4.3 Main rotor gearbox     │
+│  oil change\nApplies to asset A5. Interval: every 300 FH.\nParts required:   │
+│  PART-MRG-0210 (Main rotor gearbox oil, 5 L can), quantity 2.\n\nMAN-A5-4.4  │
+│  Fuel filter replacement\nApplies to asset A5. Interval: every 150           │
+│  FH.\nParts required: PART-FUE-0330 (Fuel filter element), quantity          │
+│  1.\n\nMAN-A5-5.1 Tail rotor gearbox inspection\nApplies to asset A5.        │
+│  Interval: every 100 FH.\nParts required: PART-TRG-0415 (Tail rotor gearbox  │
+│  gasket kit), quantity 1."                                                   │
+│    },                                                                        │
+│    {                                                                         │
+│      "title": "MAN-A4.txt",                                                  │
+│      "body": "MAN-A4-5.1 Tail rotor gearbox inspection\nApplies to asset     │
+│  A4. Interval: every 100 FH.\nParts required: PART-TRG-0415 (Tail rotor      │
+│  gearbox gasket kit), quantity 1.\n\nMAN-A4-6.1 Readiness criteria\nApplies  │
+│  to asset A4. A task is OVERDUE when the flight hours since its last         │
+│  completion exceed its interval. A task is DUE SOON when 20 FH or fewer      │
+│  remain. The asset is NOT READY if any task is overdue. It is CONDITIONAL    │
+│  if no task is overdue but a due-soon task lacks the required parts in       │
+│  stock. Otherwise it is READY. If maintenance records contradict each other  │
+│  about a task, readiness cannot be determined and the case must go to human  │
+│  review."                                                                    │
+│    },                                                                        │
+│    {                                                                         │
+│      "title": "MAN-A4.txt",                                                  │
+│      "body": "MAINTENANCE MANUAL - HX-12 UTILITY HELICOPTER - ASSET A4       │
+│  (HX-104)\nSynthetic document for demonstration only.\n\nMAN-A4-1.1          │
+│  Scope\nThis manual applies to asset A4, tail number HX-104. Intervals are   │
+│  in flight hours (FH) counted from the last completed instance of the        │
+│  task.\n\nMAN-A4-4.1 Engine oil filter replacement\nApplies to asset A4.     │
+│  Interval: every 100 FH.\nParts required: PART-ENG-0101 (Engine oil filter   │
+│  element), quantity 1.\n\nMAN-A4-4.2 Hydraulic pump inspection\nApplies to   │
+│  asset A4. Interval: every 200 FH.\nParts required: PART-HYD-0042            │
+│  (Hydraulic pump seal kit), quantity 1.\n\nMAN-A4-4.3 Main rotor gearbox     │
+│  oil change\nApplies to asset A4. Interval: every 300 FH.\nParts required:   │
+│  PART-MRG-0210 (Main rotor gearbox oil, 5 L can), quantity 2.\n\nMAN-A4-4.4  │
+│  Fuel filter replacement\nApplies to asset A4. Interval: every 150           │
+│  FH.\nParts required: PART-FUE-0330 (Fuel filter element), quantity          │
+│  1.\n\nMAN-A4-5.1 Tail rotor gearbox inspection\nApplies to asset A4.        │
+│  Interval: every 100 FH.\nParts required: PART-TRG-0415 (Tail rotor gearbox  │
+│  gasket kit), quantity 1."                                                   │
+│    },                                                                        │
+│    {                                                                         │
+│      "title": "MAN-A1.txt",                                                  │
+│      "body": "MAN-A1-5.1 Tail rotor gearbox inspection\nApplies to asset     │
+│  A1. Interval: every 100 FH.\nParts required: PART-TRG-0415 (Tail rotor      │
+│  gearbox gasket kit), quantity 1.\n\nMAN-A1-6.1 Readiness criteria\nApplies  │
+│  to asset A1. A task is OVERDUE when the flight hours since its last         │
+│  completion exceed its interval. A task is DUE SOON when 20 FH or fewer      │
+│  remain. The asset is NOT READY if any task is overdue. It is CONDITIONAL    │
+│  if no task is overdue but a due-soon task lacks the required parts in       │
+│  stock. Otherwise it is READY. If maintenance records contradict each other  │
+│  about a task, readiness cannot be determined and the case must go to human  │
+│  review."                                                                    │
+│    },                                                                        │
+│    {                                                                         │
+│      "title": "MAN-A5.txt",                                                  │
+│      "body": "MAN-A5-5.1 Tail rotor gearbox inspection\nApplies to asset     │
+│  A5. Interval: every 100 FH.\nParts required: PART-TRG-0415 (Tail rotor      │
+│  gearbox gasket kit), quantity 1.\n\nMAN-A5-6.1 Readiness criteria\nApplies  │
+│  to asset A5. A task is OVERDUE when the flight hours since its last         │
+│  completion exceed its interval. A task is DUE SOON when 20 FH or fewer      │
+│  remain. The asset is NOT READY if any task is overdue. It is CONDITIONAL    │
+│  if no task is overdue but a due-soon task lacks the required parts in       │
+│  stock. Otherwise it is READY. If maintenance records contradict each other  │
+│  about a task, readiness cannot be determined and the case must go to human  │
+│  review."                                                                    │
+│    },                                                                        │
+│    {                                                                         │
+│      "title": "MAN-A1.txt",                                                  │
+│      "body": "MAINTENANCE MANUAL - HX-12 UTILITY HELICOPTER - ASSET A1       │
+│  (HX-101)\nSynthetic document for demonstration only.\n\nMAN-A1-1.1          │
+│  Scope\nThis manual applies to asset A1, tail number HX-101. Intervals are   │
+│  in flight hours (FH) counted from the last completed instance of the        │
+│  task.\n\nMAN-A1-4.1 Engine oil filter replacement\nApplies to asset A1.     │
+│  Interval: every 100 FH.\nParts required: PART-ENG-0101 (Engine oil filter   │
+│  element), quantity 1.\n\nMAN-A1-4.2 Hydraulic pump inspection\nApplies to   │
+│  asset A1. Interval: every 200 FH.\nParts required: PART-HYD-0042            │
+│  (Hydraulic pump seal kit), quantity 1.\n\nMAN-A1-4.3 Main rotor gearbox     │
+│  oil change\nApplies to asset A1. Interval: every 300 FH.\nParts required:   │
+│  PART-MRG-0210 (Main rotor gearbox oil, 5 L can), quantity 2.\n\nMAN-A1-4.4  │
+│  Fuel filter replacement\nApplies to asset A1. Interval: every 150           │
+│  FH.\nParts required: PART-FUE-0330 (Fuel filter element), quantity          │
+│  1.\n\nMAN-A1-5.1 Tail rotor gearbox inspection\nApplies to asset A1.        │
+│  Interval: every 100 FH.\nParts required: PART-TRG-0415 (Tail rotor gearbox  │
+│  gasket kit), quantity 1."                                                   │
+│    }                                                                         │
+│  ]                                                                           │
+│  Step 5: Called tool 'chat_with_collaborator_logistics_agent'                │
+│    Agent: fleet_readiness_supervisor                                         │
+│  Step 6: Tool 'chat_with_collaborator_logistics_agent' responded             │
+│    Response: Transferring to - chat_with_collaborator_logistics_agent        │
+│  Step 7: Called tool 'check_spare_parts'                                     │
+│    Agent: logistics_agent                                                    │
+│  Step 8: Tool 'check_spare_parts' responded                                  │
+│    Response: {"any_shortage": true, "as_of": "2025-06-30", "parts":          │
+│  [{"description": "Engine oil filter element", "on_hand": 0, "part_id":      │
+│  "PART-ENG-0101", "required_quantity": 1, "shortage": 1, "status":           │
+│  "SHORT"}, {"description": "Hydraulic pump seal kit", "on_hand": 4,          │
+│  "part_id": "PART-HYD-0042", "required_quantity": 1, "shortage": 0,          │
+│  "status": "OK"}, {"description": "Main rotor gearbox oil, 5 L can",         │
+│  "on_hand": 1, "part_id": "PART-MRG-0210", "required_quantity": 2,           │
+│  "shortage": 1, "status": "SHORT"}, {"description": "Fuel filter element",   │
+│  "on_hand": 6, "part_id": "PART-FUE-0330", "required_quantity": 1,           │
+│  "shortage": 0, "status": "OK"}, {"description": "Tail rotor gearbox gasket  │
+│  kit", "on_hand": 3, "part_id": "PART-TRG-0415", "required_quantity": 1,     │
+│  "shortage": 0, "status": "OK"}]}                                            │
+│  Step 9: Called tool 'chat_with_collaborator_readiness_agent'                │
+│    Agent: fleet_readiness_supervisor                                         │
+│  Step 10: Tool 'chat_with_collaborator_readiness_agent' responded            │
+│    Response: Transferring to - chat_with_collaborator_readiness_agent        │
+│  Step 11: Called tool 'assess_readiness'                                     │
+│    Agent: readiness_agent                                                    │
+│  Step 12: Tool 'assess_readiness' responded                                  │
+│    Response: {"asset_id": "A3", "conflict_description": "",                  │
+│  "conflicting_sources": [], "current_flight_hours": 1875, "due_soon_items":  │
+│  [], "escalate": false, "flight_hours_source": "REC-A3-007",                 │
+│  "inventory_as_of": "2025-06-30", "overdue_items": ["MAN-A3-4.3"],           │
+│  "rules_source": "MAN-A3-6.1", "shortages": [{"for_task": "MAN-A3-4.3",      │
+│  "on_hand": 1, "part_id": "PART-MRG-0210", "required": 2}], "status":        │
+│  "NOT_READY", "tasks": [{"interval_fh": 100, "last_completed_fh": 1800,      │
+│  "last_completed_record": "REC-A3-004", "remaining_fh": 25, "source_ids":    │
+│  ["MAN-A3-4.1", "REC-A3-004"], "state": "OK", "task_id": "MAN-A3-4.1",       │
+│  "title": "Engine oil filter replacement"}, {"interval_fh": 200,             │
+│  "last_completed_fh": 1750, "last_completed_record": "REC-A3-002",           │
+│  "remaining_fh": 75, "source_ids": ["MAN-A3-4.2", "REC-A3-002"], "state":    │
+│  "OK", "task_id": "MAN-A3-4.2", "title": "Hydraulic pump inspection"},       │
+│  {"interval_fh": 300, "last_completed_fh": 1500, "last_completed_record":    │
+│  "REC-A3-001", "remaining_fh": -75, "source_ids": ["MAN-A3-4.3",             │
+│  "REC-A3-001"], "state": "OVERDUE", "task_id": "MAN-A3-4.3", "title": "Main  │
+│  rotor gearbox oil change"}, {"interval_fh": 150, "last_completed_fh":       │
+│  1760, "last_completed_record": "REC-A3-003", "remaining_fh": 35,            │
+│  "source_ids": ["MAN-A3-4.4", "REC-A3-003"], "state": "OK", "task_id":       │
+│  "MAN-A3-4.4", "title": "Fuel filter replacement"}, {"interval_fh": 100,     │
+│  "last_completed_fh": 1810, "last_completed_record": "REC-A3-005",           │
+│  "remaining_fh": 35, "source_ids": ["MAN-A3-5.1", "REC-A3-005"], "state":    │
+│  "OK", "task_id": "MAN-A3-5.1", "title": "Tail rotor gearbox inspection"}]}  │
+│  Step 13: Called tool 'chat_with_collaborator_reporting_agent'               │
+│    Agent: fleet_readiness_supervisor                                         │
+│  Step 14: Tool 'chat_with_collaborator_reporting_agent' responded            │
+│    Response: Transferring to - chat_with_collaborator_reporting_agent        │
+│                                                                              │
+╰──────────────────────────────────────────────────────────────────────────────╯
+╭─ 🤖 fleet_readiness_supervisor ──────────────────────────────────────────────╮
+│                                                                              │
+│  WORKFLOW COMPLETE - maintenance_agent, logistics_agent, readiness_agent,    │
+│  reporting_agent                                                             │
+│  FLEET READINESS REPORT - ASSET A3                                           │
+│  DECISION: NOT_READY [MAN-A3-6.1]                                            │
+│  FLIGHT HOURS: 1875 [REC-A3-007]                                             │
+│  MAINTENANCE ITEMS                                                           │
+│  - MAN-A3-4.3, Main rotor gearbox oil change, last completed FH 1500,        │
+│  remaining FH -75 [MAN-A3-4.3]                                               │
+│  SPARE PARTS                                                                 │
+│  - PART-MRG-0210, required 2, on hand 1, for_task MAN-A3-4.3                 │
+│  [PART-MRG-0210]                                                             │
+│  EVIDENCE CONFLICT                                                           │
+│  none                                                                        │
+│  SOURCES: MAN-A3-6.1, REC-A3-007, MAN-A3-4.3, PART-MRG-0210                  │
+│                                                                              │
+╰──────────────────────────────────────────────────────────────────────────────╯

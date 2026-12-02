@@ -1,0 +1,4 @@
+# Technician note TN-0061
+Document: TN-0061   Effective: 2026-09-07   Classification: INTERNAL
+
+Aircraft AC-0082: crew reported oil pressure low (E-101) during climb. Checked connectors and found slight chafing; monitor next three sorties.

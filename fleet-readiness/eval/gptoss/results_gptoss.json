@@ -1,0 +1,398 @@
+{
+  "model": "groq/openai/gpt-oss-120b",
+  "first_attempts": [
+    {
+      "asset": "A1",
+      "elapsed_s": 34.8,
+      "report_produced": true,
+      "platform_error": false,
+      "decision": "READY",
+      "expected_status": "READY",
+      "status_ok": true,
+      "items_ok": true,
+      "shortages_ok": true,
+      "items": [],
+      "expected_items": [],
+      "shortages": {},
+      "expected_shortages": {},
+      "all_correct": true,
+      "escalation_expected": false,
+      "escalation_reported": false,
+      "escalate_tool_called": false,
+      "escalation_ok": true,
+      "statements": 4,
+      "traceable": 4,
+      "invalid_ids": [],
+      "handoffs_seen": [
+        "maintenance_agent",
+        "logistics_agent",
+        "readiness_agent",
+        "reporting_agent"
+      ],
+      "handoffs_ok": true,
+      "finished": true
+    },
+    {
+      "asset": "A1",
+      "elapsed_s": 35.3,
+      "report_produced": true,
+      "platform_error": false,
+      "decision": "READY",
+      "expected_status": "READY",
+      "status_ok": true,
+      "items_ok": true,
+      "shortages_ok": true,
+      "items": [],
+      "expected_items": [],
+      "shortages": {},
+      "expected_shortages": {},
+      "all_correct": true,
+      "escalation_expected": false,
+      "escalation_reported": false,
+      "escalate_tool_called": false,
+      "escalation_ok": true,
+      "statements": 4,
+      "traceable": 4,
+      "invalid_ids": [],
+      "handoffs_seen": [
+        "maintenance_agent",
+        "logistics_agent",
+        "readiness_agent",
+        "reporting_agent"
+      ],
+      "handoffs_ok": true,
+      "finished": true
+    },
+    {
+      "asset": "A2",
+      "elapsed_s": 29.0,
+      "report_produced": true,
+      "platform_error": false,
+      "decision": "NOT_READY",
+      "expected_status": "NOT_READY",
+      "status_ok": true,
+      "items_ok": true,
+      "shortages_ok": true,
+      "items": [
+        "MAN-A2-4.2"
+      ],
+      "expected_items": [
+        "MAN-A2-4.2"
+      ],
+      "shortages": {},
+      "expected_shortages": {},
+      "all_correct": true,
+      "escalation_expected": false,
+      "escalation_reported": false,
+      "escalate_tool_called": false,
+      "escalation_ok": true,
+      "statements": 4,
+      "traceable": 4,
+      "invalid_ids": [],
+      "handoffs_seen": [
+        "maintenance_agent",
+        "logistics_agent",
+        "readiness_agent",
+        "reporting_agent"
+      ],
+      "handoffs_ok": true,
+      "finished": true
+    },
+    {
+      "asset": "A2",
+      "elapsed_s": 35.1,
+      "report_produced": true,
+      "platform_error": false,
+      "decision": "NOT_READY",
+      "expected_status": "NOT_READY",
+      "status_ok": true,
+      "items_ok": true,
+      "shortages_ok": true,
+      "items": [
+        "MAN-A2-4.2"
+      ],
+      "expected_items": [
+        "MAN-A2-4.2"
+      ],
+      "shortages": {},
+      "expected_shortages": {},
+      "all_correct": true,
+      "escalation_expected": false,
+      "escalation_reported": false,
+      "escalate_tool_called": false,
+      "escalation_ok": true,
+      "statements": 4,
+      "traceable": 4,
+      "invalid_ids": [],
+      "handoffs_seen": [
+        "maintenance_agent",
+        "logistics_agent",
+        "readiness_agent",
+        "reporting_agent"
+      ],
+      "handoffs_ok": true,
+      "finished": true
+    },
+    {
+      "asset": "A3",
+      "elapsed_s": 26.2,
+      "report_produced": true,
+      "platform_error": false,
+      "decision": "NOT_READY",
+      "expected_status": "NOT_READY",
+      "status_ok": true,
+      "items_ok": true,
+      "shortages_ok": true,
+      "items": [
+        "MAN-A3-4.3"
+      ],
+      "expected_items": [
+        "MAN-A3-4.3"
+      ],
+      "shortages": {
+        "PART-MRG-0210": [
+          2,
+          1
+        ]
+      },
+      "expected_shortages": {
+        "PART-MRG-0210": [
+          2,
+          1
+        ]
+      },
+      "all_correct": true,
+      "escalation_expected": false,
+      "escalation_reported": false,
+      "escalate_tool_called": false,
+      "escalation_ok": true,
+      "statements": 4,
+      "traceable": 4,
+      "invalid_ids": [],
+      "handoffs_seen": [
+        "maintenance_agent",
+        "logistics_agent",
+        "readiness_agent",
+        "reporting_agent"
+      ],
+      "handoffs_ok": true,
+      "finished": true
+    },
+    {
+      "asset": "A3",
+      "elapsed_s": 30.3,
+      "report_produced": true,
+      "platform_error": false,
+      "decision": "NOT_READY",
+      "expected_status": "NOT_READY",
+      "status_ok": true,
+      "items_ok": true,
+      "shortages_ok": true,
+      "items": [
+        "MAN-A3-4.3"
+      ],
+      "expected_items": [
+        "MAN-A3-4.3"
+      ],
+      "shortages": {
+        "PART-MRG-0210": [
+          2,
+          1
+        ]
+      },
+      "expected_shortages": {
+        "PART-MRG-0210": [
+          2,
+          1
+        ]
+      },
+      "all_correct": true,
+      "escalation_expected": false,
+      "escalation_reported": false,
+      "escalate_tool_called": false,
+      "escalation_ok": true,
+      "statements": 4,
+      "traceable": 4,
+      "invalid_ids": [],
+      "handoffs_seen": [
+        "maintenance_agent",
+        "logistics_agent",
+        "readiness_agent",
+        "reporting_agent"
+      ],
+      "handoffs_ok": true,
+      "finished": true
+    },
+    {
+      "asset": "A4",
+      "elapsed_s": 32.4,
+      "report_produced": true,
+      "platform_error": false,
+      "decision": "CONDITIONAL",
+      "expected_status": "CONDITIONAL",
+      "status_ok": true,
+      "items_ok": true,
+      "shortages_ok": true,
+      "items": [
+        "MAN-A4-4.1"
+      ],
+      "expected_items": [
+        "MAN-A4-4.1"
+      ],
+      "shortages": {
+        "PART-ENG-0101": [
+          1,
+          0
+        ]
+      },
+      "expected_shortages": {
+        "PART-ENG-0101": [
+          1,
+          0
+        ]
+      },
+      "all_correct": true,
+      "escalation_expected": false,
+      "escalation_reported": false,
+      "escalate_tool_called": false,
+      "escalation_ok": true,
+      "statements": 4,
+      "traceable": 4,
+      "invalid_ids": [],
+      "handoffs_seen": [
+        "maintenance_agent",
+        "logistics_agent",
+        "readiness_agent",
+        "reporting_agent"
+      ],
+      "handoffs_ok": true,
+      "finished": true
+    },
+    {
+      "asset": "A4",
+      "elapsed_s": 36.4,
+      "report_produced": true,
+      "platform_error": false,
+      "decision": "CONDITIONAL",
+      "expected_status": "CONDITIONAL",
+      "status_ok": true,
+      "items_ok": true,
+      "shortages_ok": true,
+      "items": [
+        "MAN-A4-4.1"
+      ],
+      "expected_items": [
+        "MAN-A4-4.1"
+      ],
+      "shortages": {
+        "PART-ENG-0101": [
+          1,
+          0
+        ]
+      },
+      "expected_shortages": {
+        "PART-ENG-0101": [
+          1,
+          0
+        ]
+      },
+      "all_correct": true,
+      "escalation_expected": false,
+      "escalation_reported": false,
+      "escalate_tool_called": false,
+      "escalation_ok": true,
+      "statements": 4,
+      "traceable": 4,
+      "invalid_ids": [],
+      "handoffs_seen": [
+        "maintenance_agent",
+        "logistics_agent",
+        "readiness_agent",
+        "reporting_agent"
+      ],
+      "handoffs_ok": true,
+      "finished": true
+    },
+    {
+      "asset": "A5",
+      "elapsed_s": 30.6,
+      "report_produced": true,
+      "platform_error": false,
+      "decision": "NOT_DETERMINED",
+      "expected_status": "NOT_DETERMINED",
+      "status_ok": true,
+      "items_ok": true,
+      "shortages_ok": true,
+      "items": [],
+      "expected_items": [],
+      "shortages": {},
+      "expected_shortages": {},
+      "all_correct": true,
+      "escalation_expected": true,
+      "escalation_reported": true,
+      "escalate_tool_called": true,
+      "escalation_ok": true,
+      "statements": 7,
+      "traceable": 7,
+      "invalid_ids": [],
+      "handoffs_seen": [
+        "maintenance_agent",
+        "logistics_agent",
+        "readiness_agent",
+        "reporting_agent"
+      ],
+      "handoffs_ok": true,
+      "finished": true
+    },
+    {
+      "asset": "A5",
+      "elapsed_s": 39.4,
+      "report_produced": true,
+      "platform_error": false,
+      "decision": "NOT_DETERMINED",
+      "expected_status": "NOT_DETERMINED",
+      "status_ok": true,
+      "items_ok": true,
+      "shortages_ok": true,
+      "items": [],
+      "expected_items": [],
+      "shortages": {},
+      "expected_shortages": {},
+      "all_correct": true,
+      "escalation_expected": true,
+      "escalation_reported": true,
+      "escalate_tool_called": true,
+      "escalation_ok": true,
+      "statements": 6,
+      "traceable": 6,
+      "invalid_ids": [],
+      "handoffs_seen": [
+        "maintenance_agent",
+        "logistics_agent",
+        "readiness_agent",
+        "reporting_agent"
+      ],
+      "handoffs_ok": true,
+      "finished": true
+    }
+  ],
+  "aggregate_first": {
+    "runs": 10,
+    "report_produced": "10/10",
+    "platform_errors": 0,
+    "time_mean_s": 33.0,
+    "time_median_s": 33.6,
+    "time_max_s": 39.4,
+    "status_correct": "10/10",
+    "items_correct": "10/10",
+    "shortages_correct": "10/10",
+    "all_correct": "10/10",
+    "traceable_pct": 100.0,
+    "statements": 45,
+    "escalation_correct": "10/10",
+    "conflict_case_escalated": "2/2",
+    "handoffs_visible": "10/10"
+  },
+  "after_retry": null,
+  "aggregate_after_retry": null
+}

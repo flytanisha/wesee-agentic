@@ -1,0 +1,50 @@
+# WH-60 Maintenance Manual - Landing Gear
+Document: MM-WH-60-LDG   Effective: 2025-03-01   Classification: INTERNAL
+
+This chapter covers the landing gear system of the WH-60 rotorcraft. All maintenance shall be carried out by authorised personnel using calibrated tools and approved data only.
+
+Before starting work, isolate electrical power, relieve system pressure and fit warning tags to the affected controls.
+
+The main strut of the WH-60 shall be inspected every 300 flight hours. Inspect for wear, corrosion, leakage and security.
+
+The retaining nut of the main strut on the WH-60 shall be tightened to 10 Nm using a calibrated torque wrench. Do not reuse locking devices.
+
+The main strut on the WH-60 has a life limit of 10000 flight hours, after which it must be replaced regardless of condition.
+
+Before starting work, isolate electrical power, relieve system pressure and fit warning tags to the affected controls.
+
+The brake assembly of the WH-60 shall be inspected every 150 flight hours. Inspect for wear, corrosion, leakage and security.
+
+The clamp screws of the brake assembly on the WH-60 shall be tightened to 100 Nm using a calibrated torque wrench. Do not reuse locking devices.
+
+The brake assembly on the WH-60 has a life limit of 4000 flight hours, after which it must be replaced regardless of condition.
+
+After completion, perform a functional check and a leak check, and complete the duplicate inspection where required.
+
+The wheel hub of the WH-60 shall be inspected every 300 flight hours. Inspect for wear, corrosion, leakage and security.
+
+The mounting bolts of the wheel hub on the WH-60 shall be tightened to 128 Nm using a calibrated torque wrench. Do not reuse locking devices.
+
+The wheel hub on the WH-60 has a life limit of 1500 flight hours, after which it must be replaced regardless of condition.
+
+Record every deviation from the published procedure in the work order and notify the duty engineer.
+
+The retraction actuator of the WH-60 shall be inspected every 800 flight hours. Inspect for wear, corrosion, leakage and security.
+
+The mounting bolts of the retraction actuator on the WH-60 shall be tightened to 123 Nm using a calibrated torque wrench. Do not reuse locking devices.
+
+The retraction actuator on the WH-60 has a life limit of 10000 flight hours, after which it must be replaced regardless of condition.
+
+Record every deviation from the published procedure in the work order and notify the duty engineer.
+
+The nose steering unit of the WH-60 shall be inspected every 800 flight hours. Inspect for wear, corrosion, leakage and security.
+
+The mounting bolts of the nose steering unit on the WH-60 shall be tightened to 93 Nm using a calibrated torque wrench. Do not reuse locking devices.
+
+The nose steering unit on the WH-60 has a life limit of 10000 flight hours, after which it must be replaced regardless of condition.
+
+Parts removed from service shall be tagged, bagged and returned to the quarantine store for disposition.
+
+Fault code L-501 (Gear unsafe indication) on the WH-60 is set when gear position sensor disagreement longer than 9 seconds. Corrective action: Inspect retraction actuator and position switches.
+
+Fault code L-510 (Brake wear limit) on the WH-60 is set when brake wear pin length below 5.9 mm. Corrective action: Replace brake assembly.

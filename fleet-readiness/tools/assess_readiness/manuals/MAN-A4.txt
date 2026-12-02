@@ -1,0 +1,28 @@
+MAINTENANCE MANUAL - HX-12 UTILITY HELICOPTER - ASSET A4 (HX-104)
+Synthetic document for demonstration only.
+
+MAN-A4-1.1 Scope
+This manual applies to asset A4, tail number HX-104. Intervals are in flight hours (FH) counted from the last completed instance of the task.
+
+MAN-A4-4.1 Engine oil filter replacement
+Applies to asset A4. Interval: every 100 FH.
+Parts required: PART-ENG-0101 (Engine oil filter element), quantity 1.
+
+MAN-A4-4.2 Hydraulic pump inspection
+Applies to asset A4. Interval: every 200 FH.
+Parts required: PART-HYD-0042 (Hydraulic pump seal kit), quantity 1.
+
+MAN-A4-4.3 Main rotor gearbox oil change
+Applies to asset A4. Interval: every 300 FH.
+Parts required: PART-MRG-0210 (Main rotor gearbox oil, 5 L can), quantity 2.
+
+MAN-A4-4.4 Fuel filter replacement
+Applies to asset A4. Interval: every 150 FH.
+Parts required: PART-FUE-0330 (Fuel filter element), quantity 1.
+
+MAN-A4-5.1 Tail rotor gearbox inspection
+Applies to asset A4. Interval: every 100 FH.
+Parts required: PART-TRG-0415 (Tail rotor gearbox gasket kit), quantity 1.
+
+MAN-A4-6.1 Readiness criteria
+Applies to asset A4. A task is OVERDUE when the flight hours since its last completion exceed its interval. A task is DUE SOON when 20 FH or fewer remain. The asset is NOT READY if any task is overdue. It is CONDITIONAL if no task is overdue but a due-soon task lacks the required parts in stock. Otherwise it is READY. If maintenance records contradict each other about a task, readiness cannot be determined and the case must go to human review.

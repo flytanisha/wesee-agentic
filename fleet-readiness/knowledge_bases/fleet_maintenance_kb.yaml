@@ -1,0 +1,27 @@
+spec_version: v1
+kind: knowledge_base
+name: fleet_maintenance_kb
+description: |
+  Maintenance manuals (one per asset A1-A5, sections identified as MAN-<asset>-<section>, for example
+  MAN-A1-4.2) and maintenance records (identified as REC-<asset>-<number>) for the HX-12 helicopter
+  fleet. Use it to find task intervals, required parts, readiness criteria, completed maintenance,
+  open defects and total airframe flight hours for a given asset.
+documents:
+  - ../data/manuals/MAN-A1.txt
+  - ../data/manuals/MAN-A2.txt
+  - ../data/manuals/MAN-A3.txt
+  - ../data/manuals/MAN-A4.txt
+  - ../data/manuals/MAN-A5.txt
+  - ../data/records/maintenance_records.csv
+conversational_search_tool:
+  generation:
+    max_docs_passed_to_llm: 20
+    generated_response_length: Verbose
+    idk_message: No supporting evidence was found in the manuals or maintenance records.
+  confidence_thresholds:
+    retrieval_confidence_threshold: Low
+    response_confidence_threshold: Low
+  query_rewrite:
+    enabled: true
+  citations:
+    citations_shown: -1

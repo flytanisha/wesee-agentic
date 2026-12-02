@@ -1,0 +1,46 @@
+# WX-200 Maintenance Manual - Flight Controls
+Document: MM-WX-200-FLC   Effective: 2025-03-01   Classification: INTERNAL
+
+This chapter covers the flight controls system of the WX-200 transport. Record every deviation from the published procedure in the work order and notify the duty engineer.
+
+Parts removed from service shall be tagged, bagged and returned to the quarantine store for disposition.
+
+The aileron actuator of the WX-200 shall be inspected every 100 flight hours. Inspect for wear, corrosion, leakage and security.
+
+The flange studs of the aileron actuator on the WX-200 shall be tightened to 34 Nm using a calibrated torque wrench. Do not reuse locking devices.
+
+The aileron actuator on the WX-200 has a life limit of 3000 flight hours, after which it must be replaced regardless of condition.
+
+Personnel shall wear hearing protection and eye protection during ground runs.
+
+The elevator hinge of the WX-200 shall be inspected every 600 flight hours. Inspect for wear, corrosion, leakage and security.
+
+The clamp screws of the elevator hinge on the WX-200 shall be tightened to 32 Nm using a calibrated torque wrench. Do not reuse locking devices.
+
+The elevator hinge on the WX-200 has a life limit of 4000 flight hours, after which it must be replaced regardless of condition.
+
+All maintenance shall be carried out by authorised personnel using calibrated tools and approved data only.
+
+The rudder pedal linkage of the WX-200 shall be inspected every 300 flight hours. Inspect for wear, corrosion, leakage and security.
+
+The flange studs of the rudder pedal linkage on the WX-200 shall be tightened to 69 Nm using a calibrated torque wrench. Do not reuse locking devices.
+
+The rudder pedal linkage on the WX-200 has a life limit of 2000 flight hours, after which it must be replaced regardless of condition.
+
+After completion, perform a functional check and a leak check, and complete the duplicate inspection where required.
+
+The trim motor of the WX-200 shall be inspected every 300 flight hours. Inspect for wear, corrosion, leakage and security.
+
+The flange studs of the trim motor on the WX-200 shall be tightened to 38 Nm using a calibrated torque wrench. Do not reuse locking devices.
+
+The trim motor on the WX-200 has a life limit of 10000 flight hours, after which it must be replaced regardless of condition.
+
+Parts removed from service shall be tagged, bagged and returned to the quarantine store for disposition.
+
+The flap track of the WX-200 shall be inspected every 150 flight hours. Inspect for wear, corrosion, leakage and security.
+
+The clamp screws of the flap track on the WX-200 shall be tightened to 84 Nm using a calibrated torque wrench. Do not reuse locking devices.
+
+The flap track on the WX-200 has a life limit of 3000 flight hours, after which it must be replaced regardless of condition.
+
+Personnel shall wear hearing protection and eye protection during ground runs.

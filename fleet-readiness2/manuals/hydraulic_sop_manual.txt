@@ -1,0 +1,25 @@
+================================================================================
+TECHNICAL MANUAL: HYDRAULIC & TURRET ACTUATION SYSTEMS
+DOCUMENT CODE: TM-HYD-2026-V1
+================================================================================
+
+FAULT CODE: H-401
+SUBSYSTEM: Turret Hydraulic Elevation Loop
+SYMPTOM: Turret elevation actuator pressure drops below 1800 PSI; sluggish weapon traverse response.
+ROOT CAUSE: Internal piston seal degradation or relief valve spring fatigue in main hydraulic circuit.
+
+STANDARD OPERATING PROCEDURE: SOP-HYD-401 (Hydraulic Seal & Valve Overhaul)
+1. Safety Isolation: Dump accumulator pressure to 0 PSI using emergency bleed valve. Lock turret travel lock.
+2. Disconnect high-pressure manifold hoses (tag all line positions).
+3. Replace worn seals with High Pressure Hydraulic Seal Kit (Part #HS-44).
+4. Inspect and replace Hydraulic Pressure Relief Valve (Part #HV-12).
+5. Flush lines with MIL-PRF-83282 hydraulic fluid, recharge accumulator to 3000 PSI, and test 10 full elevation cycles.
+
+REQUIRED SPARE PARTS:
+- Primary Part: HS-44 (High Pressure Hydraulic Seal Kit) - Quantity: 1
+- Secondary Part: HV-12 (Hydraulic Pressure Relief Valve) - Quantity: 1
+
+ESTIMATED LABOR TIME: 3.5 Hours
+REQUIRED TOOLING: Hydraulic Flange Spanners, Nitrogen Charging Kit, Pressure Test Gauge (0-5000 PSI).
+SEVERITY LEVEL: High (Weapon system degraded; fire control cannot stabilize).
+================================================================================

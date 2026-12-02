@@ -1,0 +1,8 @@
+part_id,part_name,category,quantity_on_hand,minimum_threshold,unit_cost_usd,bin_location
+CP-90,Coolant Pump Assembly,Engine,2,1,450.0,Bay-02-Shelf-A
+GK-14,Coolant Gasket Seal Kit,Engine,11,5,35.0,Bay-02-Shelf-B
+HS-44,High Pressure Hydraulic Seal Kit,Hydraulics,5,2,180.0,Bay-04-Shelf-A
+HV-12,Hydraulic Pressure Relief Valve,Hydraulics,2,1,620.0,Bay-04-Shelf-C
+TM-88,Heavy Transmission Gearbox,Drivetrain,0,1,3200.0,Bay-05-Shelf-C
+TC-09,Torque Converter Assembly,Drivetrain,1,1,1450.0,Bay-05-Shelf-A
+OF-01,Standard Engine Oil Filter,Engine,25,10,25.0,Bay-01-Shelf-A

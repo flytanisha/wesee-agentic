@@ -1,0 +1,36 @@
+record_id,asset_id,date,record_type,task_ref,flight_hours,status,technician,description
+REC-A1-001,A1,2024-12-28,MAINT_COMPLETED,MAN-A1-4.3,1250,CLOSED,Line crew,Main rotor gearbox oil change completed per MAN-A1-4.3. Result: serviceable.
+REC-A1-002,A1,2025-02-06,DEFECT,,1300,CLOSED,M. Okoye,"Cabin reading light inoperative (severity MINOR). Replaced, closed."
+REC-A1-003,A1,2025-03-18,MAINT_COMPLETED,MAN-A1-4.2,1350,CLOSED,Line crew,Hydraulic pump inspection completed per MAN-A1-4.2. Result: serviceable.
+REC-A1-004,A1,2025-04-11,MAINT_COMPLETED,MAN-A1-4.4,1380,CLOSED,Line crew,Fuel filter replacement completed per MAN-A1-4.4. Result: serviceable.
+REC-A1-005,A1,2025-05-13,MAINT_COMPLETED,MAN-A1-4.1,1420,CLOSED,Line crew,Engine oil filter replacement completed per MAN-A1-4.1. Result: serviceable.
+REC-A1-006,A1,2025-05-21,MAINT_COMPLETED,MAN-A1-5.1,1430,CLOSED,Line crew,Tail rotor gearbox inspection completed per MAN-A1-5.1. Result: serviceable.
+REC-A1-007,A1,2025-06-30,METER_READING,,1480,CLOSED,Line crew,Total airframe hours for A1 (HX-101) as of 2025-06-30: 1480 FH.
+REC-A2-001,A2,2024-12-04,MAINT_COMPLETED,MAN-A2-4.2,2050,CLOSED,Line crew,Hydraulic pump inspection completed per MAN-A2-4.2. Result: serviceable.
+REC-A2-002,A2,2025-01-13,MAINT_COMPLETED,MAN-A2-4.3,2100,CLOSED,Line crew,Main rotor gearbox oil change completed per MAN-A2-4.3. Result: serviceable.
+REC-A2-003,A2,2025-04-03,MAINT_COMPLETED,MAN-A2-4.4,2200,CLOSED,Line crew,Fuel filter replacement completed per MAN-A2-4.4. Result: serviceable.
+REC-A2-004,A2,2025-05-13,MAINT_COMPLETED,MAN-A2-4.1,2250,CLOSED,Line crew,Engine oil filter replacement completed per MAN-A2-4.1. Result: serviceable.
+REC-A2-005,A2,2025-05-21,MAINT_COMPLETED,MAN-A2-5.1,2260,CLOSED,Line crew,Tail rotor gearbox inspection completed per MAN-A2-5.1. Result: serviceable.
+REC-A2-006,A2,2025-06-14,DEFECT,,2290,OPEN,M. Okoye,Cargo door latch stiff (severity MINOR). Not affecting airworthiness.
+REC-A2-007,A2,2025-06-30,METER_READING,,2310,CLOSED,Line crew,Total airframe hours for A2 (HX-102) as of 2025-06-30: 2310 FH.
+REC-A3-001,A3,2024-09-03,MAINT_COMPLETED,MAN-A3-4.3,1500,CLOSED,Line crew,Main rotor gearbox oil change completed per MAN-A3-4.3. Result: serviceable.
+REC-A3-002,A3,2025-03-22,MAINT_COMPLETED,MAN-A3-4.2,1750,CLOSED,Line crew,Hydraulic pump inspection completed per MAN-A3-4.2. Result: serviceable.
+REC-A3-003,A3,2025-03-30,MAINT_COMPLETED,MAN-A3-4.4,1760,CLOSED,Line crew,Fuel filter replacement completed per MAN-A3-4.4. Result: serviceable.
+REC-A3-004,A3,2025-05-01,MAINT_COMPLETED,MAN-A3-4.1,1800,CLOSED,Line crew,Engine oil filter replacement completed per MAN-A3-4.1. Result: serviceable.
+REC-A3-005,A3,2025-05-09,MAINT_COMPLETED,MAN-A3-5.1,1810,CLOSED,Line crew,Tail rotor gearbox inspection completed per MAN-A3-5.1. Result: serviceable.
+REC-A3-006,A3,2025-06-18,DEFECT,,1860,OPEN,S. Patel,Pitot cover torn (severity MINOR). Replacement requested.
+REC-A3-007,A3,2025-06-30,METER_READING,,1875,CLOSED,Line crew,Total airframe hours for A3 (HX-103) as of 2025-06-30: 1875 FH.
+REC-A4-001,A4,2024-12-04,MAINT_COMPLETED,MAN-A4-4.3,700,CLOSED,Line crew,Main rotor gearbox oil change completed per MAN-A4-4.3. Result: serviceable.
+REC-A4-002,A4,2025-02-22,MAINT_COMPLETED,MAN-A4-4.2,800,CLOSED,Line crew,Hydraulic pump inspection completed per MAN-A4-4.2. Result: serviceable.
+REC-A4-003,A4,2025-04-03,MAINT_COMPLETED,MAN-A4-4.4,850,CLOSED,Line crew,Fuel filter replacement completed per MAN-A4-4.4. Result: serviceable.
+REC-A4-004,A4,2025-04-19,MAINT_COMPLETED,MAN-A4-4.1,870,CLOSED,Line crew,Engine oil filter replacement completed per MAN-A4-4.1. Result: serviceable.
+REC-A4-005,A4,2025-05-05,MAINT_COMPLETED,MAN-A4-5.1,890,CLOSED,Line crew,Tail rotor gearbox inspection completed per MAN-A4-5.1. Result: serviceable.
+REC-A4-006,A4,2025-06-30,METER_READING,,960,CLOSED,Line crew,Total airframe hours for A4 (HX-104) as of 2025-06-30: 960 FH.
+REC-A5-001,A5,2025-02-02,MAINT_COMPLETED,MAN-A5-4.3,1100,CLOSED,Line crew,Main rotor gearbox oil change completed per MAN-A5-4.3. Result: serviceable.
+REC-A5-002,A5,2025-02-02,MAINT_COMPLETED,MAN-A5-5.1,1100,CLOSED,Line crew,Tail rotor gearbox inspection completed per MAN-A5-5.1. Result: serviceable.
+REC-A5-003,A5,2025-03-14,MAINT_COMPLETED,MAN-A5-4.2,1150,CLOSED,Line crew,Hydraulic pump inspection completed per MAN-A5-4.2. Result: serviceable.
+REC-A5-004,A5,2025-04-23,MAINT_COMPLETED,MAN-A5-4.4,1200,CLOSED,Line crew,Fuel filter replacement completed per MAN-A5-4.4. Result: serviceable.
+REC-A5-005,A5,2025-05-17,MAINT_COMPLETED,MAN-A5-4.1,1230,CLOSED,Line crew,Engine oil filter replacement completed per MAN-A5-4.1. Result: serviceable.
+REC-A5-006,A5,2025-05-25,MAINT_COMPLETED,MAN-A5-5.1,1240,CLOSED,T. Alvarez,Tail rotor gearbox inspection completed per MAN-A5-5.1. Result: SERVICEABLE. Signed off.
+REC-A5-007,A5,2025-05-26,MAINT_EVENT,MAN-A5-5.1,1242,OPEN,R. Chen,"Tail rotor gearbox inspection NOT completed. Metal particles found on chip detector; inspection incomplete, asset held. No reference to any earlier sign-off."
+REC-A5-008,A5,2025-06-30,METER_READING,,1285,CLOSED,Line crew,Total airframe hours for A5 (HX-105) as of 2025-06-30: 1285 FH.

@@ -1,0 +1,4 @@
+# Technician note TN-0033
+Document: TN-0033   Effective: 2026-10-11   Classification: INTERNAL
+
+Aircraft AC-0008: crew reported oil temperature high (E-102) during climb. Checked connectors and found slight chafing; monitor next three sorties.

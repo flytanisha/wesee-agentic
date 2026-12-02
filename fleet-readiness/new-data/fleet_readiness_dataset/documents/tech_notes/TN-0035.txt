@@ -1,0 +1,4 @@
+# Technician note TN-0035
+Document: TN-0035   Effective: 2026-08-11   Classification: INTERNAL
+
+AC-0034: hydraulic pressure dipped after landing. Topped up reservoir, no external leak found. Re-check after 5 flight hours.

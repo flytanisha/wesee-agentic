@@ -1,0 +1,9 @@
+# Single place that names the LLM used by every agent.
+# Phase 1: model from `orchestrate models list` in the TechZone tenant.
+#   Llama/Maverick are not listed there. Alternatives seen: bedrock/openai.gpt-oss-120b-1:0,
+#   bedrock-mantle/google.gemma-4-31b, watsonx-orchestrate/frontier
+# Active: Llama 4 Maverick via watsonx.ai (visible with `orchestrate models list -a`).
+# Previous phase 1 model: groq/openai/gpt-oss-120b (results in eval/gptoss/).
+# Phase 2: change to the client's GPU-hosted model after onboarding it (sub-task 10).
+# scripts/apply_model.py (created in a later sub-task) writes this value into every agent yaml.
+llm: watsonx/meta-llama/llama-4-maverick-17b-128e-instruct-fp8

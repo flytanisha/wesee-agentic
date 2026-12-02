@@ -1,0 +1,4 @@
+# Technician note TN-0097
+Document: TN-0097   Effective: 2026-10-24   Classification: INTERNAL
+
+AC-0272: replaced filter element after bypass indication E-102. Awaiting confirmation on next flight.

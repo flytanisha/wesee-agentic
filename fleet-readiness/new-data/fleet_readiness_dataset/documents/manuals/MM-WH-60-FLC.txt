@@ -1,0 +1,46 @@
+# WH-60 Maintenance Manual - Flight Controls
+Document: MM-WH-60-FLC   Effective: 2025-03-01   Classification: INTERNAL
+
+This chapter covers the flight controls system of the WH-60 rotorcraft. After completion, perform a functional check and a leak check, and complete the duplicate inspection where required.
+
+All maintenance shall be carried out by authorised personnel using calibrated tools and approved data only.
+
+The aileron actuator of the WH-60 shall be inspected every 150 flight hours. Inspect for wear, corrosion, leakage and security.
+
+The flange studs of the aileron actuator on the WH-60 shall be tightened to 116 Nm using a calibrated torque wrench. Do not reuse locking devices.
+
+The aileron actuator on the WH-60 has a life limit of 4000 flight hours, after which it must be replaced regardless of condition.
+
+Personnel shall wear hearing protection and eye protection during ground runs.
+
+The elevator hinge of the WH-60 shall be inspected every 300 flight hours. Inspect for wear, corrosion, leakage and security.
+
+The retaining nut of the elevator hinge on the WH-60 shall be tightened to 90 Nm using a calibrated torque wrench. Do not reuse locking devices.
+
+The elevator hinge on the WH-60 has a life limit of 6000 flight hours, after which it must be replaced regardless of condition.
+
+Personnel shall wear hearing protection and eye protection during ground runs.
+
+The rudder pedal linkage of the WH-60 shall be inspected every 400 flight hours. Inspect for wear, corrosion, leakage and security.
+
+The retaining nut of the rudder pedal linkage on the WH-60 shall be tightened to 123 Nm using a calibrated torque wrench. Do not reuse locking devices.
+
+The rudder pedal linkage on the WH-60 has a life limit of 10000 flight hours, after which it must be replaced regardless of condition.
+
+All maintenance shall be carried out by authorised personnel using calibrated tools and approved data only.
+
+The trim motor of the WH-60 shall be inspected every 150 flight hours. Inspect for wear, corrosion, leakage and security.
+
+The flange studs of the trim motor on the WH-60 shall be tightened to 21 Nm using a calibrated torque wrench. Do not reuse locking devices.
+
+The trim motor on the WH-60 has a life limit of 4000 flight hours, after which it must be replaced regardless of condition.
+
+Parts removed from service shall be tagged, bagged and returned to the quarantine store for disposition.
+
+The flap track of the WH-60 shall be inspected every 600 flight hours. Inspect for wear, corrosion, leakage and security.
+
+The flange studs of the flap track on the WH-60 shall be tightened to 97 Nm using a calibrated torque wrench. Do not reuse locking devices.
+
+The flap track on the WH-60 has a life limit of 3000 flight hours, after which it must be replaced regardless of condition.
+
+All maintenance shall be carried out by authorised personnel using calibrated tools and approved data only.

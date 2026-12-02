@@ -1,0 +1,30 @@
+{
+  "as_of": "2025-06-30",
+  "parts": [
+    {
+      "part_id": "PART-ENG-0101",
+      "description": "Engine oil filter element",
+      "on_hand": 0
+    },
+    {
+      "part_id": "PART-HYD-0042",
+      "description": "Hydraulic pump seal kit",
+      "on_hand": 4
+    },
+    {
+      "part_id": "PART-MRG-0210",
+      "description": "Main rotor gearbox oil, 5 L can",
+      "on_hand": 1
+    },
+    {
+      "part_id": "PART-FUE-0330",
+      "description": "Fuel filter element",
+      "on_hand": 6
+    },
+    {
+      "part_id": "PART-TRG-0415",
+      "description": "Tail rotor gearbox gasket kit",
+      "on_hand": 3
+    }
+  ]
+}

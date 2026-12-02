@@ -1,0 +1,4 @@
+# Technician note TN-0077
+Document: TN-0077   Effective: 2026-06-03   Classification: INTERNAL
+
+AC-0277: replaced filter element after bypass indication E-101. Awaiting confirmation on next flight.

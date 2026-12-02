@@ -1,0 +1,64 @@
+# WT-10 Maintenance Manual - Engine
+Document: MM-WT-10-ENG   Effective: 2025-03-01   Classification: INTERNAL
+
+This chapter covers the engine system of the WT-10 trainer. All maintenance shall be carried out by authorised personnel using calibrated tools and approved data only.
+
+All maintenance shall be carried out by authorised personnel using calibrated tools and approved data only.
+
+Operating limits for the WT-10 engine: maximum continuous oil temperature is 111 C, minimum oil pressure in flight is 35 psi, maximum exhaust gas temperature is 690 C and maximum vibration is 5.0 mm/s.
+
+The oil pump of the WT-10 shall be inspected every 400 flight hours. Inspect for wear, corrosion, leakage and security.
+
+The mounting bolts of the oil pump on the WT-10 shall be tightened to 134 Nm using a calibrated torque wrench. Do not reuse locking devices.
+
+The oil pump on the WT-10 has a life limit of 1500 flight hours, after which it must be replaced regardless of condition.
+
+All maintenance shall be carried out by authorised personnel using calibrated tools and approved data only.
+
+The compressor blade set of the WT-10 shall be inspected every 50 flight hours. Inspect for wear, corrosion, leakage and security.
+
+The mounting bolts of the compressor blade set on the WT-10 shall be tightened to 55 Nm using a calibrated torque wrench. Do not reuse locking devices.
+
+The compressor blade set on the WT-10 has a life limit of 4000 flight hours, after which it must be replaced regardless of condition.
+
+All maintenance shall be carried out by authorised personnel using calibrated tools and approved data only.
+
+The fuel nozzle of the WT-10 shall be inspected every 400 flight hours. Inspect for wear, corrosion, leakage and security.
+
+The flange studs of the fuel nozzle on the WT-10 shall be tightened to 122 Nm using a calibrated torque wrench. Do not reuse locking devices.
+
+The fuel nozzle on the WT-10 has a life limit of 4000 flight hours, after which it must be replaced regardless of condition.
+
+Record every deviation from the published procedure in the work order and notify the duty engineer.
+
+The turbine disc of the WT-10 shall be inspected every 600 flight hours. Inspect for wear, corrosion, leakage and security.
+
+The retaining nut of the turbine disc on the WT-10 shall be tightened to 122 Nm using a calibrated torque wrench. Do not reuse locking devices.
+
+The turbine disc on the WT-10 has a life limit of 10000 flight hours, after which it must be replaced regardless of condition.
+
+Record every deviation from the published procedure in the work order and notify the duty engineer.
+
+The main bearing of the WT-10 shall be inspected every 50 flight hours. Inspect for wear, corrosion, leakage and security.
+
+The mounting bolts of the main bearing on the WT-10 shall be tightened to 88 Nm using a calibrated torque wrench. Do not reuse locking devices.
+
+The main bearing on the WT-10 has a life limit of 4000 flight hours, after which it must be replaced regardless of condition.
+
+Cleanliness is essential. Cap all open lines and ports immediately after disconnecting.
+
+The oil filter of the WT-10 shall be inspected every 100 flight hours. Inspect for wear, corrosion, leakage and security.
+
+The mounting bolts of the oil filter on the WT-10 shall be tightened to 26 Nm using a calibrated torque wrench. Do not reuse locking devices.
+
+The oil filter on the WT-10 has a life limit of 1500 flight hours, after which it must be replaced regardless of condition.
+
+Personnel shall wear hearing protection and eye protection during ground runs.
+
+Fault code E-101 (Oil pressure low) on the WT-10 is set when oil pressure below 35 psi. Corrective action: Ground the aircraft, inspect oil pump and filter, and check for leaks.
+
+Fault code E-102 (Oil temperature high) on the WT-10 is set when oil temperature above 111 C. Corrective action: Reduce power, inspect oil cooler, and review the latest service bulletins.
+
+Fault code E-110 (Vibration high) on the WT-10 is set when vibration above 5.0 mm/s. Corrective action: Perform borescope inspection of the main bearing and compressor.
+
+Fault code E-120 (EGT exceedance) on the WT-10 is set when exhaust gas temperature above 690 C. Corrective action: Inspect fuel nozzles and turbine section before next flight.

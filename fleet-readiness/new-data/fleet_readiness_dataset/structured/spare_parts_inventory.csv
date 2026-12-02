@@ -1,0 +1,2413 @@
+part_id,description,system,warehouse,stock_qty,reorder_level,lead_time_days,unit_cost
+P-HYD-0001,Main Hydraulic Pump assembly,Hydraulics,Northgate,13,2,7,14052.52
+P-HYD-0001,Main Hydraulic Pump assembly,Hydraulics,Eastfield,8,3,11,14052.52
+P-HYD-0001,Main Hydraulic Pump assembly,Hydraulics,Southport,1,7,42,14052.52
+P-HYD-0001,Main Hydraulic Pump assembly,Hydraulics,Westmere,23,6,21,14052.52
+P-HYD-0001,Main Hydraulic Pump assembly,Hydraulics,Highridge,2,3,8,14052.52
+P-HYD-0001,Main Hydraulic Pump assembly,Hydraulics,Lakeview,15,2,30,14052.52
+P-AVI-0002,Data Bus Coupler assembly,Avionics,Northgate,17,2,36,45.18
+P-AVI-0002,Data Bus Coupler assembly,Avionics,Eastfield,17,8,7,45.18
+P-AVI-0002,Data Bus Coupler assembly,Avionics,Southport,17,3,24,45.18
+P-AVI-0002,Data Bus Coupler assembly,Avionics,Westmere,7,5,22,45.18
+P-AVI-0002,Data Bus Coupler assembly,Avionics,Highridge,4,5,16,45.18
+P-AVI-0002,Data Bus Coupler assembly,Avionics,Lakeview,11,3,39,45.18
+P-LDG-0003,Nose Steering Unit assembly,Landing Gear,Northgate,18,7,42,9357.72
+P-LDG-0003,Nose Steering Unit assembly,Landing Gear,Eastfield,4,7,22,9357.72
+P-LDG-0003,Nose Steering Unit assembly,Landing Gear,Southport,11,7,19,9357.72
+P-LDG-0003,Nose Steering Unit assembly,Landing Gear,Westmere,15,5,25,9357.72
+P-LDG-0003,Nose Steering Unit assembly,Landing Gear,Highridge,23,2,38,9357.72
+P-LDG-0003,Nose Steering Unit assembly,Landing Gear,Lakeview,7,7,24,9357.72
+P-FUE-0004,Boost Pump assembly,Fuel,Northgate,23,3,22,2519.82
+P-FUE-0004,Boost Pump assembly,Fuel,Eastfield,21,3,30,2519.82
+P-FUE-0004,Boost Pump assembly,Fuel,Southport,24,4,18,2519.82
+P-FUE-0004,Boost Pump assembly,Fuel,Westmere,7,5,6,2519.82
+P-FUE-0004,Boost Pump assembly,Fuel,Highridge,14,2,29,2519.82
+P-FUE-0004,Boost Pump assembly,Fuel,Lakeview,4,7,9,2519.82
+P-FLC-0005,Aileron Actuator assembly,Flight Controls,Northgate,17,3,21,5066.96
+P-FLC-0005,Aileron Actuator assembly,Flight Controls,Eastfield,0,7,17,5066.96
+P-FLC-0005,Aileron Actuator assembly,Flight Controls,Southport,5,4,44,5066.96
+P-FLC-0005,Aileron Actuator assembly,Flight Controls,Westmere,9,2,41,5066.96
+P-FLC-0005,Aileron Actuator assembly,Flight Controls,Highridge,24,6,33,5066.96
+P-FLC-0005,Aileron Actuator assembly,Flight Controls,Lakeview,23,3,16,5066.96
+P-ENG-0006,Compressor Blade Set assembly,Engine,Northgate,21,5,34,10651.17
+P-ENG-0006,Compressor Blade Set assembly,Engine,Eastfield,6,5,18,10651.17
+P-ENG-0006,Compressor Blade Set assembly,Engine,Southport,3,2,11,10651.17
+P-ENG-0006,Compressor Blade Set assembly,Engine,Westmere,20,7,5,10651.17
+P-ENG-0006,Compressor Blade Set assembly,Engine,Highridge,23,9,7,10651.17
+P-ENG-0006,Compressor Blade Set assembly,Engine,Lakeview,20,8,32,10651.17
+P-HYD-0007,Main Hydraulic Pump assembly,Hydraulics,Northgate,22,5,44,656.36
+P-HYD-0007,Main Hydraulic Pump assembly,Hydraulics,Eastfield,0,7,26,656.36
+P-HYD-0007,Main Hydraulic Pump assembly,Hydraulics,Southport,21,2,20,656.36
+P-HYD-0007,Main Hydraulic Pump assembly,Hydraulics,Westmere,0,9,27,656.36
+P-HYD-0007,Main Hydraulic Pump assembly,Hydraulics,Highridge,19,5,29,656.36
+P-HYD-0007,Main Hydraulic Pump assembly,Hydraulics,Lakeview,13,9,12,656.36
+P-AVI-0008,Data Bus Coupler assembly,Avionics,Northgate,19,8,30,13773.54
+P-AVI-0008,Data Bus Coupler assembly,Avionics,Eastfield,12,6,22,13773.54
+P-AVI-0008,Data Bus Coupler assembly,Avionics,Southport,13,4,23,13773.54
+P-AVI-0008,Data Bus Coupler assembly,Avionics,Westmere,5,7,8,13773.54
+P-AVI-0008,Data Bus Coupler assembly,Avionics,Highridge,11,4,36,13773.54
+P-AVI-0008,Data Bus Coupler assembly,Avionics,Lakeview,24,2,34,13773.54
+P-LDG-0009,Wheel Hub assembly,Landing Gear,Northgate,24,9,19,15964.21
+P-LDG-0009,Wheel Hub assembly,Landing Gear,Eastfield,18,3,21,15964.21
+P-LDG-0009,Wheel Hub assembly,Landing Gear,Southport,11,3,24,15964.21
+P-LDG-0009,Wheel Hub assembly,Landing Gear,Westmere,15,6,19,15964.21
+P-LDG-0009,Wheel Hub assembly,Landing Gear,Highridge,14,2,39,15964.21
+P-LDG-0009,Wheel Hub assembly,Landing Gear,Lakeview,4,4,10,15964.21
+P-FUE-0010,Tank Sensor Probe assembly,Fuel,Northgate,16,3,38,12998.02
+P-FUE-0010,Tank Sensor Probe assembly,Fuel,Eastfield,14,4,18,12998.02
+P-FUE-0010,Tank Sensor Probe assembly,Fuel,Southport,4,4,39,12998.02
+P-FUE-0010,Tank Sensor Probe assembly,Fuel,Westmere,24,7,31,12998.02
+P-FUE-0010,Tank Sensor Probe assembly,Fuel,Highridge,10,8,12,12998.02
+P-FUE-0010,Tank Sensor Probe assembly,Fuel,Lakeview,16,5,9,12998.02
+P-FLC-0011,Flap Track assembly,Flight Controls,Northgate,20,7,33,6467.41
+P-FLC-0011,Flap Track assembly,Flight Controls,Eastfield,23,2,19,6467.41
+P-FLC-0011,Flap Track assembly,Flight Controls,Southport,1,7,29,6467.41
+P-FLC-0011,Flap Track assembly,Flight Controls,Westmere,10,3,44,6467.41
+P-FLC-0011,Flap Track assembly,Flight Controls,Highridge,17,6,41,6467.41
+P-FLC-0011,Flap Track assembly,Flight Controls,Lakeview,15,3,36,6467.41
+P-ENG-0012,Turbine Disc assembly,Engine,Northgate,5,7,8,1831.84
+P-ENG-0012,Turbine Disc assembly,Engine,Eastfield,23,6,34,1831.84
+P-ENG-0012,Turbine Disc assembly,Engine,Southport,18,7,15,1831.84
+P-ENG-0012,Turbine Disc assembly,Engine,Westmere,22,9,38,1831.84
+P-ENG-0012,Turbine Disc assembly,Engine,Highridge,0,9,31,1831.84
+P-ENG-0012,Turbine Disc assembly,Engine,Lakeview,6,9,29,1831.84
+P-HYD-0013,Accumulator assembly,Hydraulics,Northgate,14,6,21,16758.71
+P-HYD-0013,Accumulator assembly,Hydraulics,Eastfield,16,5,25,16758.71
+P-HYD-0013,Accumulator assembly,Hydraulics,Southport,7,3,20,16758.71
+P-HYD-0013,Accumulator assembly,Hydraulics,Westmere,16,3,31,16758.71
+P-HYD-0013,Accumulator assembly,Hydraulics,Highridge,20,3,6,16758.71
+P-HYD-0013,Accumulator assembly,Hydraulics,Lakeview,21,8,21,16758.71
+P-AVI-0014,Inertial Measurement Unit assembly,Avionics,Northgate,21,6,38,2487.13
+P-AVI-0014,Inertial Measurement Unit assembly,Avionics,Eastfield,16,3,15,2487.13
+P-AVI-0014,Inertial Measurement Unit assembly,Avionics,Southport,19,4,30,2487.13
+P-AVI-0014,Inertial Measurement Unit assembly,Avionics,Westmere,7,2,5,2487.13
+P-AVI-0014,Inertial Measurement Unit assembly,Avionics,Highridge,7,8,27,2487.13
+P-AVI-0014,Inertial Measurement Unit assembly,Avionics,Lakeview,8,4,9,2487.13
+P-LDG-0015,Main Strut assembly,Landing Gear,Northgate,7,9,42,2378.8
+P-LDG-0015,Main Strut assembly,Landing Gear,Eastfield,20,7,40,2378.8
+P-LDG-0015,Main Strut assembly,Landing Gear,Southport,11,6,43,2378.8
+P-LDG-0015,Main Strut assembly,Landing Gear,Westmere,13,7,35,2378.8
+P-LDG-0015,Main Strut assembly,Landing Gear,Highridge,18,2,36,2378.8
+P-LDG-0015,Main Strut assembly,Landing Gear,Lakeview,15,7,40,2378.8
+P-FUE-0016,Tank Sensor Probe assembly,Fuel,Northgate,6,6,37,8740.88
+P-FUE-0016,Tank Sensor Probe assembly,Fuel,Eastfield,2,6,26,8740.88
+P-FUE-0016,Tank Sensor Probe assembly,Fuel,Southport,22,2,29,8740.88
+P-FUE-0016,Tank Sensor Probe assembly,Fuel,Westmere,14,2,12,8740.88
+P-FUE-0016,Tank Sensor Probe assembly,Fuel,Highridge,21,5,36,8740.88
+P-FUE-0016,Tank Sensor Probe assembly,Fuel,Lakeview,19,2,39,8740.88
+P-FLC-0017,Trim Motor assembly,Flight Controls,Northgate,4,6,37,16405.41
+P-FLC-0017,Trim Motor assembly,Flight Controls,Eastfield,24,7,9,16405.41
+P-FLC-0017,Trim Motor assembly,Flight Controls,Southport,16,8,23,16405.41
+P-FLC-0017,Trim Motor assembly,Flight Controls,Westmere,16,6,25,16405.41
+P-FLC-0017,Trim Motor assembly,Flight Controls,Highridge,15,8,22,16405.41
+P-FLC-0017,Trim Motor assembly,Flight Controls,Lakeview,5,5,41,16405.41
+P-ENG-0018,Compressor Blade Set assembly,Engine,Northgate,18,2,28,15676.91
+P-ENG-0018,Compressor Blade Set assembly,Engine,Eastfield,16,5,20,15676.91
+P-ENG-0018,Compressor Blade Set assembly,Engine,Southport,4,8,18,15676.91
+P-ENG-0018,Compressor Blade Set assembly,Engine,Westmere,6,9,23,15676.91
+P-ENG-0018,Compressor Blade Set assembly,Engine,Highridge,17,9,11,15676.91
+P-ENG-0018,Compressor Blade Set assembly,Engine,Lakeview,4,6,11,15676.91
+P-HYD-0019,Return Line Coupling assembly,Hydraulics,Northgate,2,8,35,10633.04
+P-HYD-0019,Return Line Coupling assembly,Hydraulics,Eastfield,5,2,6,10633.04
+P-HYD-0019,Return Line Coupling assembly,Hydraulics,Southport,9,7,25,10633.04
+P-HYD-0019,Return Line Coupling assembly,Hydraulics,Westmere,10,3,15,10633.04
+P-HYD-0019,Return Line Coupling assembly,Hydraulics,Highridge,18,9,44,10633.04
+P-HYD-0019,Return Line Coupling assembly,Hydraulics,Lakeview,9,5,17,10633.04
+P-AVI-0020,Data Bus Coupler assembly,Avionics,Northgate,6,2,23,13597.88
+P-AVI-0020,Data Bus Coupler assembly,Avionics,Eastfield,10,7,6,13597.88
+P-AVI-0020,Data Bus Coupler assembly,Avionics,Southport,8,3,28,13597.88
+P-AVI-0020,Data Bus Coupler assembly,Avionics,Westmere,3,8,24,13597.88
+P-AVI-0020,Data Bus Coupler assembly,Avionics,Highridge,12,8,34,13597.88
+P-AVI-0020,Data Bus Coupler assembly,Avionics,Lakeview,6,4,40,13597.88
+P-LDG-0021,Nose Steering Unit assembly,Landing Gear,Northgate,3,8,35,5930.61
+P-LDG-0021,Nose Steering Unit assembly,Landing Gear,Eastfield,14,4,23,5930.61
+P-LDG-0021,Nose Steering Unit assembly,Landing Gear,Southport,22,4,40,5930.61
+P-LDG-0021,Nose Steering Unit assembly,Landing Gear,Westmere,18,2,19,5930.61
+P-LDG-0021,Nose Steering Unit assembly,Landing Gear,Highridge,2,3,5,5930.61
+P-LDG-0021,Nose Steering Unit assembly,Landing Gear,Lakeview,17,3,41,5930.61
+P-FUE-0022,Boost Pump assembly,Fuel,Northgate,15,5,37,7122.78
+P-FUE-0022,Boost Pump assembly,Fuel,Eastfield,10,6,6,7122.78
+P-FUE-0022,Boost Pump assembly,Fuel,Southport,20,8,28,7122.78
+P-FUE-0022,Boost Pump assembly,Fuel,Westmere,20,2,37,7122.78
+P-FUE-0022,Boost Pump assembly,Fuel,Highridge,14,3,10,7122.78
+P-FUE-0022,Boost Pump assembly,Fuel,Lakeview,5,6,24,7122.78
+P-FLC-0023,Elevator Hinge assembly,Flight Controls,Northgate,8,7,6,14845.5
+P-FLC-0023,Elevator Hinge assembly,Flight Controls,Eastfield,20,5,40,14845.5
+P-FLC-0023,Elevator Hinge assembly,Flight Controls,Southport,17,7,21,14845.5
+P-FLC-0023,Elevator Hinge assembly,Flight Controls,Westmere,12,9,42,14845.5
+P-FLC-0023,Elevator Hinge assembly,Flight Controls,Highridge,21,4,11,14845.5
+P-FLC-0023,Elevator Hinge assembly,Flight Controls,Lakeview,18,6,18,14845.5
+P-ENG-0024,Turbine Disc assembly,Engine,Northgate,9,4,11,15015.24
+P-ENG-0024,Turbine Disc assembly,Engine,Eastfield,19,8,37,15015.24
+P-ENG-0024,Turbine Disc assembly,Engine,Southport,10,7,35,15015.24
+P-ENG-0024,Turbine Disc assembly,Engine,Westmere,23,9,7,15015.24
+P-ENG-0024,Turbine Disc assembly,Engine,Highridge,1,4,17,15015.24
+P-ENG-0024,Turbine Disc assembly,Engine,Lakeview,5,9,14,15015.24
+P-HYD-0025,Main Hydraulic Pump assembly,Hydraulics,Northgate,15,8,18,1117.83
+P-HYD-0025,Main Hydraulic Pump assembly,Hydraulics,Eastfield,8,9,19,1117.83
+P-HYD-0025,Main Hydraulic Pump assembly,Hydraulics,Southport,10,4,9,1117.83
+P-HYD-0025,Main Hydraulic Pump assembly,Hydraulics,Westmere,24,2,14,1117.83
+P-HYD-0025,Main Hydraulic Pump assembly,Hydraulics,Highridge,7,8,9,1117.83
+P-HYD-0025,Main Hydraulic Pump assembly,Hydraulics,Lakeview,11,3,37,1117.83
+P-AVI-0026,Inertial Measurement Unit assembly,Avionics,Northgate,15,2,12,15385.43
+P-AVI-0026,Inertial Measurement Unit assembly,Avionics,Eastfield,12,9,34,15385.43
+P-AVI-0026,Inertial Measurement Unit assembly,Avionics,Southport,4,2,26,15385.43
+P-AVI-0026,Inertial Measurement Unit assembly,Avionics,Westmere,4,7,13,15385.43
+P-AVI-0026,Inertial Measurement Unit assembly,Avionics,Highridge,0,5,34,15385.43
+P-AVI-0026,Inertial Measurement Unit assembly,Avionics,Lakeview,21,4,11,15385.43
+P-LDG-0027,Retraction Actuator assembly,Landing Gear,Northgate,11,9,16,754.77
+P-LDG-0027,Retraction Actuator assembly,Landing Gear,Eastfield,4,6,21,754.77
+P-LDG-0027,Retraction Actuator assembly,Landing Gear,Southport,22,7,13,754.77
+P-LDG-0027,Retraction Actuator assembly,Landing Gear,Westmere,24,8,14,754.77
+P-LDG-0027,Retraction Actuator assembly,Landing Gear,Highridge,23,7,44,754.77
+P-LDG-0027,Retraction Actuator assembly,Landing Gear,Lakeview,6,4,13,754.77
+P-FUE-0028,Tank Sensor Probe assembly,Fuel,Northgate,23,2,31,13703.94
+P-FUE-0028,Tank Sensor Probe assembly,Fuel,Eastfield,10,8,32,13703.94
+P-FUE-0028,Tank Sensor Probe assembly,Fuel,Southport,7,9,34,13703.94
+P-FUE-0028,Tank Sensor Probe assembly,Fuel,Westmere,9,5,39,13703.94
+P-FUE-0028,Tank Sensor Probe assembly,Fuel,Highridge,23,5,42,13703.94
+P-FUE-0028,Tank Sensor Probe assembly,Fuel,Lakeview,9,4,9,13703.94
+P-FLC-0029,Flap Track assembly,Flight Controls,Northgate,10,8,14,12133.62
+P-FLC-0029,Flap Track assembly,Flight Controls,Eastfield,4,2,29,12133.62
+P-FLC-0029,Flap Track assembly,Flight Controls,Southport,16,4,16,12133.62
+P-FLC-0029,Flap Track assembly,Flight Controls,Westmere,18,5,34,12133.62
+P-FLC-0029,Flap Track assembly,Flight Controls,Highridge,19,6,16,12133.62
+P-FLC-0029,Flap Track assembly,Flight Controls,Lakeview,5,9,14,12133.62
+P-ENG-0030,Compressor Blade Set assembly,Engine,Northgate,3,9,22,8015.13
+P-ENG-0030,Compressor Blade Set assembly,Engine,Eastfield,6,2,25,8015.13
+P-ENG-0030,Compressor Blade Set assembly,Engine,Southport,14,9,44,8015.13
+P-ENG-0030,Compressor Blade Set assembly,Engine,Westmere,16,8,18,8015.13
+P-ENG-0030,Compressor Blade Set assembly,Engine,Highridge,7,4,40,8015.13
+P-ENG-0030,Compressor Blade Set assembly,Engine,Lakeview,17,6,28,8015.13
+P-HYD-0031,Actuator Seal assembly,Hydraulics,Northgate,5,7,17,3790.58
+P-HYD-0031,Actuator Seal assembly,Hydraulics,Eastfield,11,3,5,3790.58
+P-HYD-0031,Actuator Seal assembly,Hydraulics,Southport,2,4,29,3790.58
+P-HYD-0031,Actuator Seal assembly,Hydraulics,Westmere,18,3,36,3790.58
+P-HYD-0031,Actuator Seal assembly,Hydraulics,Highridge,11,7,13,3790.58
+P-HYD-0031,Actuator Seal assembly,Hydraulics,Lakeview,24,4,11,3790.58
+P-AVI-0032,Data Bus Coupler assembly,Avionics,Northgate,24,3,42,5513.94
+P-AVI-0032,Data Bus Coupler assembly,Avionics,Eastfield,18,3,10,5513.94
+P-AVI-0032,Data Bus Coupler assembly,Avionics,Southport,1,4,7,5513.94
+P-AVI-0032,Data Bus Coupler assembly,Avionics,Westmere,7,7,31,5513.94
+P-AVI-0032,Data Bus Coupler assembly,Avionics,Highridge,17,5,41,5513.94
+P-AVI-0032,Data Bus Coupler assembly,Avionics,Lakeview,19,4,6,5513.94
+P-LDG-0033,Brake Assembly assembly,Landing Gear,Northgate,7,7,29,1587.6
+P-LDG-0033,Brake Assembly assembly,Landing Gear,Eastfield,4,7,33,1587.6
+P-LDG-0033,Brake Assembly assembly,Landing Gear,Southport,15,2,44,1587.6
+P-LDG-0033,Brake Assembly assembly,Landing Gear,Westmere,5,2,14,1587.6
+P-LDG-0033,Brake Assembly assembly,Landing Gear,Highridge,20,4,22,1587.6
+P-LDG-0033,Brake Assembly assembly,Landing Gear,Lakeview,1,3,30,1587.6
+P-FUE-0034,Boost Pump assembly,Fuel,Northgate,21,9,10,3625.98
+P-FUE-0034,Boost Pump assembly,Fuel,Eastfield,13,6,8,3625.98
+P-FUE-0034,Boost Pump assembly,Fuel,Southport,11,5,28,3625.98
+P-FUE-0034,Boost Pump assembly,Fuel,Westmere,0,5,30,3625.98
+P-FUE-0034,Boost Pump assembly,Fuel,Highridge,18,9,6,3625.98
+P-FUE-0034,Boost Pump assembly,Fuel,Lakeview,18,8,33,3625.98
+P-FLC-0035,Flap Track assembly,Flight Controls,Northgate,14,5,15,12827.02
+P-FLC-0035,Flap Track assembly,Flight Controls,Eastfield,22,3,39,12827.02
+P-FLC-0035,Flap Track assembly,Flight Controls,Southport,16,2,39,12827.02
+P-FLC-0035,Flap Track assembly,Flight Controls,Westmere,14,2,13,12827.02
+P-FLC-0035,Flap Track assembly,Flight Controls,Highridge,19,6,43,12827.02
+P-FLC-0035,Flap Track assembly,Flight Controls,Lakeview,2,9,40,12827.02
+P-ENG-0036,Main Bearing assembly,Engine,Northgate,15,6,13,16667.09
+P-ENG-0036,Main Bearing assembly,Engine,Eastfield,13,7,38,16667.09
+P-ENG-0036,Main Bearing assembly,Engine,Southport,5,5,16,16667.09
+P-ENG-0036,Main Bearing assembly,Engine,Westmere,17,3,35,16667.09
+P-ENG-0036,Main Bearing assembly,Engine,Highridge,20,4,28,16667.09
+P-ENG-0036,Main Bearing assembly,Engine,Lakeview,20,2,13,16667.09
+P-HYD-0037,Accumulator assembly,Hydraulics,Northgate,22,2,24,7961.43
+P-HYD-0037,Accumulator assembly,Hydraulics,Eastfield,10,9,44,7961.43
+P-HYD-0037,Accumulator assembly,Hydraulics,Southport,21,4,42,7961.43
+P-HYD-0037,Accumulator assembly,Hydraulics,Westmere,22,5,18,7961.43
+P-HYD-0037,Accumulator assembly,Hydraulics,Highridge,11,2,6,7961.43
+P-HYD-0037,Accumulator assembly,Hydraulics,Lakeview,1,7,34,7961.43
+P-AVI-0038,Air Data Probe assembly,Avionics,Northgate,15,8,7,13966.17
+P-AVI-0038,Air Data Probe assembly,Avionics,Eastfield,5,3,30,13966.17
+P-AVI-0038,Air Data Probe assembly,Avionics,Southport,16,5,16,13966.17
+P-AVI-0038,Air Data Probe assembly,Avionics,Westmere,22,9,24,13966.17
+P-AVI-0038,Air Data Probe assembly,Avionics,Highridge,2,9,34,13966.17
+P-AVI-0038,Air Data Probe assembly,Avionics,Lakeview,13,8,36,13966.17
+P-LDG-0039,Brake Assembly assembly,Landing Gear,Northgate,6,7,34,6075.9
+P-LDG-0039,Brake Assembly assembly,Landing Gear,Eastfield,3,6,41,6075.9
+P-LDG-0039,Brake Assembly assembly,Landing Gear,Southport,19,9,7,6075.9
+P-LDG-0039,Brake Assembly assembly,Landing Gear,Westmere,24,6,38,6075.9
+P-LDG-0039,Brake Assembly assembly,Landing Gear,Highridge,18,8,23,6075.9
+P-LDG-0039,Brake Assembly assembly,Landing Gear,Lakeview,9,4,33,6075.9
+P-FUE-0040,Boost Pump assembly,Fuel,Northgate,24,2,37,17887.53
+P-FUE-0040,Boost Pump assembly,Fuel,Eastfield,21,6,28,17887.53
+P-FUE-0040,Boost Pump assembly,Fuel,Southport,0,5,26,17887.53
+P-FUE-0040,Boost Pump assembly,Fuel,Westmere,21,9,35,17887.53
+P-FUE-0040,Boost Pump assembly,Fuel,Highridge,16,9,37,17887.53
+P-FUE-0040,Boost Pump assembly,Fuel,Lakeview,23,9,16,17887.53
+P-FLC-0041,Aileron Actuator assembly,Flight Controls,Northgate,17,5,31,9005.06
+P-FLC-0041,Aileron Actuator assembly,Flight Controls,Eastfield,16,7,12,9005.06
+P-FLC-0041,Aileron Actuator assembly,Flight Controls,Southport,3,9,36,9005.06
+P-FLC-0041,Aileron Actuator assembly,Flight Controls,Westmere,13,3,38,9005.06
+P-FLC-0041,Aileron Actuator assembly,Flight Controls,Highridge,19,8,18,9005.06
+P-FLC-0041,Aileron Actuator assembly,Flight Controls,Lakeview,9,6,37,9005.06
+P-ENG-0042,Oil Filter assembly,Engine,Northgate,7,6,5,3896.45
+P-ENG-0042,Oil Filter assembly,Engine,Eastfield,17,9,37,3896.45
+P-ENG-0042,Oil Filter assembly,Engine,Southport,0,5,25,3896.45
+P-ENG-0042,Oil Filter assembly,Engine,Westmere,24,8,38,3896.45
+P-ENG-0042,Oil Filter assembly,Engine,Highridge,6,8,31,3896.45
+P-ENG-0042,Oil Filter assembly,Engine,Lakeview,6,3,5,3896.45
+P-HYD-0043,Main Hydraulic Pump assembly,Hydraulics,Northgate,11,5,34,1525.44
+P-HYD-0043,Main Hydraulic Pump assembly,Hydraulics,Eastfield,10,9,15,1525.44
+P-HYD-0043,Main Hydraulic Pump assembly,Hydraulics,Southport,10,3,41,1525.44
+P-HYD-0043,Main Hydraulic Pump assembly,Hydraulics,Westmere,5,8,38,1525.44
+P-HYD-0043,Main Hydraulic Pump assembly,Hydraulics,Highridge,23,8,40,1525.44
+P-HYD-0043,Main Hydraulic Pump assembly,Hydraulics,Lakeview,0,8,28,1525.44
+P-AVI-0044,Inertial Measurement Unit assembly,Avionics,Northgate,13,9,30,2641.11
+P-AVI-0044,Inertial Measurement Unit assembly,Avionics,Eastfield,19,2,29,2641.11
+P-AVI-0044,Inertial Measurement Unit assembly,Avionics,Southport,7,5,35,2641.11
+P-AVI-0044,Inertial Measurement Unit assembly,Avionics,Westmere,9,5,25,2641.11
+P-AVI-0044,Inertial Measurement Unit assembly,Avionics,Highridge,22,3,11,2641.11
+P-AVI-0044,Inertial Measurement Unit assembly,Avionics,Lakeview,2,2,20,2641.11
+P-LDG-0045,Brake Assembly assembly,Landing Gear,Northgate,7,9,24,14668.73
+P-LDG-0045,Brake Assembly assembly,Landing Gear,Eastfield,23,7,22,14668.73
+P-LDG-0045,Brake Assembly assembly,Landing Gear,Southport,16,6,24,14668.73
+P-LDG-0045,Brake Assembly assembly,Landing Gear,Westmere,19,5,15,14668.73
+P-LDG-0045,Brake Assembly assembly,Landing Gear,Highridge,21,4,25,14668.73
+P-LDG-0045,Brake Assembly assembly,Landing Gear,Lakeview,9,8,44,14668.73
+P-FUE-0046,Crossfeed Valve assembly,Fuel,Northgate,24,8,31,7732.3
+P-FUE-0046,Crossfeed Valve assembly,Fuel,Eastfield,3,8,26,7732.3
+P-FUE-0046,Crossfeed Valve assembly,Fuel,Southport,10,8,30,7732.3
+P-FUE-0046,Crossfeed Valve assembly,Fuel,Westmere,12,3,23,7732.3
+P-FUE-0046,Crossfeed Valve assembly,Fuel,Highridge,19,2,33,7732.3
+P-FUE-0046,Crossfeed Valve assembly,Fuel,Lakeview,15,4,5,7732.3
+P-FLC-0047,Aileron Actuator assembly,Flight Controls,Northgate,24,3,6,3617.54
+P-FLC-0047,Aileron Actuator assembly,Flight Controls,Eastfield,24,5,17,3617.54
+P-FLC-0047,Aileron Actuator assembly,Flight Controls,Southport,18,4,7,3617.54
+P-FLC-0047,Aileron Actuator assembly,Flight Controls,Westmere,0,6,24,3617.54
+P-FLC-0047,Aileron Actuator assembly,Flight Controls,Highridge,6,2,24,3617.54
+P-FLC-0047,Aileron Actuator assembly,Flight Controls,Lakeview,0,9,12,3617.54
+P-ENG-0048,Turbine Disc assembly,Engine,Northgate,9,2,23,9601.09
+P-ENG-0048,Turbine Disc assembly,Engine,Eastfield,2,4,38,9601.09
+P-ENG-0048,Turbine Disc assembly,Engine,Southport,17,7,39,9601.09
+P-ENG-0048,Turbine Disc assembly,Engine,Westmere,17,8,22,9601.09
+P-ENG-0048,Turbine Disc assembly,Engine,Highridge,10,3,38,9601.09
+P-ENG-0048,Turbine Disc assembly,Engine,Lakeview,23,6,14,9601.09
+P-HYD-0049,Main Hydraulic Pump assembly,Hydraulics,Northgate,21,8,9,8363.72
+P-HYD-0049,Main Hydraulic Pump assembly,Hydraulics,Eastfield,7,5,26,8363.72
+P-HYD-0049,Main Hydraulic Pump assembly,Hydraulics,Southport,4,5,40,8363.72
+P-HYD-0049,Main Hydraulic Pump assembly,Hydraulics,Westmere,9,4,14,8363.72
+P-HYD-0049,Main Hydraulic Pump assembly,Hydraulics,Highridge,5,6,6,8363.72
+P-HYD-0049,Main Hydraulic Pump assembly,Hydraulics,Lakeview,8,4,13,8363.72
+P-AVI-0050,Data Bus Coupler assembly,Avionics,Northgate,11,5,6,14573.5
+P-AVI-0050,Data Bus Coupler assembly,Avionics,Eastfield,12,2,31,14573.5
+P-AVI-0050,Data Bus Coupler assembly,Avionics,Southport,5,3,18,14573.5
+P-AVI-0050,Data Bus Coupler assembly,Avionics,Westmere,16,8,23,14573.5
+P-AVI-0050,Data Bus Coupler assembly,Avionics,Highridge,20,9,24,14573.5
+P-AVI-0050,Data Bus Coupler assembly,Avionics,Lakeview,4,9,32,14573.5
+P-LDG-0051,Brake Assembly assembly,Landing Gear,Northgate,19,6,14,14074.41
+P-LDG-0051,Brake Assembly assembly,Landing Gear,Eastfield,18,9,29,14074.41
+P-LDG-0051,Brake Assembly assembly,Landing Gear,Southport,11,6,20,14074.41
+P-LDG-0051,Brake Assembly assembly,Landing Gear,Westmere,11,6,23,14074.41
+P-LDG-0051,Brake Assembly assembly,Landing Gear,Highridge,21,3,35,14074.41
+P-LDG-0051,Brake Assembly assembly,Landing Gear,Lakeview,20,3,23,14074.41
+P-FUE-0052,Crossfeed Valve assembly,Fuel,Northgate,14,9,14,10957.25
+P-FUE-0052,Crossfeed Valve assembly,Fuel,Eastfield,11,3,5,10957.25
+P-FUE-0052,Crossfeed Valve assembly,Fuel,Southport,14,8,40,10957.25
+P-FUE-0052,Crossfeed Valve assembly,Fuel,Westmere,9,9,44,10957.25
+P-FUE-0052,Crossfeed Valve assembly,Fuel,Highridge,12,5,32,10957.25
+P-FUE-0052,Crossfeed Valve assembly,Fuel,Lakeview,8,9,7,10957.25
+P-FLC-0053,Elevator Hinge assembly,Flight Controls,Northgate,3,6,43,10613.64
+P-FLC-0053,Elevator Hinge assembly,Flight Controls,Eastfield,0,9,39,10613.64
+P-FLC-0053,Elevator Hinge assembly,Flight Controls,Southport,2,4,21,10613.64
+P-FLC-0053,Elevator Hinge assembly,Flight Controls,Westmere,18,7,34,10613.64
+P-FLC-0053,Elevator Hinge assembly,Flight Controls,Highridge,17,9,6,10613.64
+P-FLC-0053,Elevator Hinge assembly,Flight Controls,Lakeview,3,4,20,10613.64
+P-ENG-0054,Oil Pump assembly,Engine,Northgate,14,3,13,11364.79
+P-ENG-0054,Oil Pump assembly,Engine,Eastfield,10,5,33,11364.79
+P-ENG-0054,Oil Pump assembly,Engine,Southport,21,6,27,11364.79
+P-ENG-0054,Oil Pump assembly,Engine,Westmere,10,9,7,11364.79
+P-ENG-0054,Oil Pump assembly,Engine,Highridge,16,8,27,11364.79
+P-ENG-0054,Oil Pump assembly,Engine,Lakeview,11,3,44,11364.79
+P-HYD-0055,Main Hydraulic Pump assembly,Hydraulics,Northgate,9,4,39,8532.1
+P-HYD-0055,Main Hydraulic Pump assembly,Hydraulics,Eastfield,5,4,30,8532.1
+P-HYD-0055,Main Hydraulic Pump assembly,Hydraulics,Southport,16,4,10,8532.1
+P-HYD-0055,Main Hydraulic Pump assembly,Hydraulics,Westmere,23,6,25,8532.1
+P-HYD-0055,Main Hydraulic Pump assembly,Hydraulics,Highridge,11,8,42,8532.1
+P-HYD-0055,Main Hydraulic Pump assembly,Hydraulics,Lakeview,21,9,20,8532.1
+P-AVI-0056,Flight Management Computer assembly,Avionics,Northgate,9,5,20,8540.26
+P-AVI-0056,Flight Management Computer assembly,Avionics,Eastfield,9,9,24,8540.26
+P-AVI-0056,Flight Management Computer assembly,Avionics,Southport,22,9,20,8540.26
+P-AVI-0056,Flight Management Computer assembly,Avionics,Westmere,16,9,17,8540.26
+P-AVI-0056,Flight Management Computer assembly,Avionics,Highridge,23,5,37,8540.26
+P-AVI-0056,Flight Management Computer assembly,Avionics,Lakeview,24,4,37,8540.26
+P-LDG-0057,Retraction Actuator assembly,Landing Gear,Northgate,15,7,18,10131.44
+P-LDG-0057,Retraction Actuator assembly,Landing Gear,Eastfield,9,8,32,10131.44
+P-LDG-0057,Retraction Actuator assembly,Landing Gear,Southport,7,4,8,10131.44
+P-LDG-0057,Retraction Actuator assembly,Landing Gear,Westmere,20,9,20,10131.44
+P-LDG-0057,Retraction Actuator assembly,Landing Gear,Highridge,7,2,12,10131.44
+P-LDG-0057,Retraction Actuator assembly,Landing Gear,Lakeview,13,3,12,10131.44
+P-FUE-0058,Boost Pump assembly,Fuel,Northgate,17,3,19,15823.34
+P-FUE-0058,Boost Pump assembly,Fuel,Eastfield,3,5,6,15823.34
+P-FUE-0058,Boost Pump assembly,Fuel,Southport,9,9,26,15823.34
+P-FUE-0058,Boost Pump assembly,Fuel,Westmere,12,2,29,15823.34
+P-FUE-0058,Boost Pump assembly,Fuel,Highridge,23,8,20,15823.34
+P-FUE-0058,Boost Pump assembly,Fuel,Lakeview,4,3,19,15823.34
+P-FLC-0059,Aileron Actuator assembly,Flight Controls,Northgate,22,9,10,1920.74
+P-FLC-0059,Aileron Actuator assembly,Flight Controls,Eastfield,16,2,32,1920.74
+P-FLC-0059,Aileron Actuator assembly,Flight Controls,Southport,1,7,32,1920.74
+P-FLC-0059,Aileron Actuator assembly,Flight Controls,Westmere,0,4,9,1920.74
+P-FLC-0059,Aileron Actuator assembly,Flight Controls,Highridge,5,7,8,1920.74
+P-FLC-0059,Aileron Actuator assembly,Flight Controls,Lakeview,4,3,12,1920.74
+P-ENG-0060,Fuel Nozzle assembly,Engine,Northgate,16,3,25,17212.4
+P-ENG-0060,Fuel Nozzle assembly,Engine,Eastfield,12,4,12,17212.4
+P-ENG-0060,Fuel Nozzle assembly,Engine,Southport,0,3,40,17212.4
+P-ENG-0060,Fuel Nozzle assembly,Engine,Westmere,20,4,10,17212.4
+P-ENG-0060,Fuel Nozzle assembly,Engine,Highridge,14,9,22,17212.4
+P-ENG-0060,Fuel Nozzle assembly,Engine,Lakeview,7,6,21,17212.4
+P-HYD-0061,Pressure Filter assembly,Hydraulics,Northgate,10,5,20,17869.98
+P-HYD-0061,Pressure Filter assembly,Hydraulics,Eastfield,12,8,7,17869.98
+P-HYD-0061,Pressure Filter assembly,Hydraulics,Southport,15,7,25,17869.98
+P-HYD-0061,Pressure Filter assembly,Hydraulics,Westmere,12,8,14,17869.98
+P-HYD-0061,Pressure Filter assembly,Hydraulics,Highridge,21,7,16,17869.98
+P-HYD-0061,Pressure Filter assembly,Hydraulics,Lakeview,3,7,8,17869.98
+P-AVI-0062,Flight Management Computer assembly,Avionics,Northgate,5,8,27,14248.47
+P-AVI-0062,Flight Management Computer assembly,Avionics,Eastfield,7,3,35,14248.47
+P-AVI-0062,Flight Management Computer assembly,Avionics,Southport,15,5,25,14248.47
+P-AVI-0062,Flight Management Computer assembly,Avionics,Westmere,15,8,42,14248.47
+P-AVI-0062,Flight Management Computer assembly,Avionics,Highridge,7,2,16,14248.47
+P-AVI-0062,Flight Management Computer assembly,Avionics,Lakeview,21,5,25,14248.47
+P-LDG-0063,Nose Steering Unit assembly,Landing Gear,Northgate,10,8,41,14964.9
+P-LDG-0063,Nose Steering Unit assembly,Landing Gear,Eastfield,10,2,21,14964.9
+P-LDG-0063,Nose Steering Unit assembly,Landing Gear,Southport,1,3,36,14964.9
+P-LDG-0063,Nose Steering Unit assembly,Landing Gear,Westmere,1,4,29,14964.9
+P-LDG-0063,Nose Steering Unit assembly,Landing Gear,Highridge,11,8,44,14964.9
+P-LDG-0063,Nose Steering Unit assembly,Landing Gear,Lakeview,4,9,20,14964.9
+P-FUE-0064,Tank Sensor Probe assembly,Fuel,Northgate,0,3,23,12583.95
+P-FUE-0064,Tank Sensor Probe assembly,Fuel,Eastfield,4,9,27,12583.95
+P-FUE-0064,Tank Sensor Probe assembly,Fuel,Southport,8,3,30,12583.95
+P-FUE-0064,Tank Sensor Probe assembly,Fuel,Westmere,16,5,9,12583.95
+P-FUE-0064,Tank Sensor Probe assembly,Fuel,Highridge,14,6,18,12583.95
+P-FUE-0064,Tank Sensor Probe assembly,Fuel,Lakeview,9,3,35,12583.95
+P-FLC-0065,Flap Track assembly,Flight Controls,Northgate,9,6,7,16597.37
+P-FLC-0065,Flap Track assembly,Flight Controls,Eastfield,19,5,19,16597.37
+P-FLC-0065,Flap Track assembly,Flight Controls,Southport,4,2,44,16597.37
+P-FLC-0065,Flap Track assembly,Flight Controls,Westmere,19,2,40,16597.37
+P-FLC-0065,Flap Track assembly,Flight Controls,Highridge,9,9,41,16597.37
+P-FLC-0065,Flap Track assembly,Flight Controls,Lakeview,4,7,16,16597.37
+P-ENG-0066,Oil Pump assembly,Engine,Northgate,12,2,11,17276.75
+P-ENG-0066,Oil Pump assembly,Engine,Eastfield,9,6,35,17276.75
+P-ENG-0066,Oil Pump assembly,Engine,Southport,3,9,14,17276.75
+P-ENG-0066,Oil Pump assembly,Engine,Westmere,18,4,26,17276.75
+P-ENG-0066,Oil Pump assembly,Engine,Highridge,22,8,40,17276.75
+P-ENG-0066,Oil Pump assembly,Engine,Lakeview,7,7,10,17276.75
+P-HYD-0067,Return Line Coupling assembly,Hydraulics,Northgate,8,3,30,11101.78
+P-HYD-0067,Return Line Coupling assembly,Hydraulics,Eastfield,23,2,15,11101.78
+P-HYD-0067,Return Line Coupling assembly,Hydraulics,Southport,21,9,44,11101.78
+P-HYD-0067,Return Line Coupling assembly,Hydraulics,Westmere,23,7,21,11101.78
+P-HYD-0067,Return Line Coupling assembly,Hydraulics,Highridge,10,7,41,11101.78
+P-HYD-0067,Return Line Coupling assembly,Hydraulics,Lakeview,22,4,21,11101.78
+P-AVI-0068,Flight Management Computer assembly,Avionics,Northgate,5,2,28,10585.32
+P-AVI-0068,Flight Management Computer assembly,Avionics,Eastfield,13,8,5,10585.32
+P-AVI-0068,Flight Management Computer assembly,Avionics,Southport,4,7,22,10585.32
+P-AVI-0068,Flight Management Computer assembly,Avionics,Westmere,9,4,33,10585.32
+P-AVI-0068,Flight Management Computer assembly,Avionics,Highridge,7,9,10,10585.32
+P-AVI-0068,Flight Management Computer assembly,Avionics,Lakeview,5,3,37,10585.32
+P-LDG-0069,Nose Steering Unit assembly,Landing Gear,Northgate,13,5,8,11414.1
+P-LDG-0069,Nose Steering Unit assembly,Landing Gear,Eastfield,7,4,26,11414.1
+P-LDG-0069,Nose Steering Unit assembly,Landing Gear,Southport,0,8,22,11414.1
+P-LDG-0069,Nose Steering Unit assembly,Landing Gear,Westmere,16,5,37,11414.1
+P-LDG-0069,Nose Steering Unit assembly,Landing Gear,Highridge,7,6,41,11414.1
+P-LDG-0069,Nose Steering Unit assembly,Landing Gear,Lakeview,6,4,43,11414.1
+P-FUE-0070,Fuel Line Clamp assembly,Fuel,Northgate,24,4,40,8321.53
+P-FUE-0070,Fuel Line Clamp assembly,Fuel,Eastfield,24,3,34,8321.53
+P-FUE-0070,Fuel Line Clamp assembly,Fuel,Southport,7,8,12,8321.53
+P-FUE-0070,Fuel Line Clamp assembly,Fuel,Westmere,7,7,17,8321.53
+P-FUE-0070,Fuel Line Clamp assembly,Fuel,Highridge,19,5,42,8321.53
+P-FUE-0070,Fuel Line Clamp assembly,Fuel,Lakeview,14,9,22,8321.53
+P-FLC-0071,Elevator Hinge assembly,Flight Controls,Northgate,24,7,13,5681.36
+P-FLC-0071,Elevator Hinge assembly,Flight Controls,Eastfield,0,2,41,5681.36
+P-FLC-0071,Elevator Hinge assembly,Flight Controls,Southport,0,6,38,5681.36
+P-FLC-0071,Elevator Hinge assembly,Flight Controls,Westmere,14,3,13,5681.36
+P-FLC-0071,Elevator Hinge assembly,Flight Controls,Highridge,2,6,18,5681.36
+P-FLC-0071,Elevator Hinge assembly,Flight Controls,Lakeview,15,5,25,5681.36
+P-ENG-0072,Fuel Nozzle assembly,Engine,Northgate,7,9,14,15617.73
+P-ENG-0072,Fuel Nozzle assembly,Engine,Eastfield,24,3,39,15617.73
+P-ENG-0072,Fuel Nozzle assembly,Engine,Southport,14,6,16,15617.73
+P-ENG-0072,Fuel Nozzle assembly,Engine,Westmere,6,6,13,15617.73
+P-ENG-0072,Fuel Nozzle assembly,Engine,Highridge,19,2,38,15617.73
+P-ENG-0072,Fuel Nozzle assembly,Engine,Lakeview,22,4,28,15617.73
+P-HYD-0073,Actuator Seal assembly,Hydraulics,Northgate,5,5,15,6283.54
+P-HYD-0073,Actuator Seal assembly,Hydraulics,Eastfield,20,4,37,6283.54
+P-HYD-0073,Actuator Seal assembly,Hydraulics,Southport,22,6,39,6283.54
+P-HYD-0073,Actuator Seal assembly,Hydraulics,Westmere,24,9,35,6283.54
+P-HYD-0073,Actuator Seal assembly,Hydraulics,Highridge,7,2,23,6283.54
+P-HYD-0073,Actuator Seal assembly,Hydraulics,Lakeview,18,8,18,6283.54
+P-AVI-0074,Air Data Probe assembly,Avionics,Northgate,1,3,20,8721.95
+P-AVI-0074,Air Data Probe assembly,Avionics,Eastfield,0,3,44,8721.95
+P-AVI-0074,Air Data Probe assembly,Avionics,Southport,8,5,10,8721.95
+P-AVI-0074,Air Data Probe assembly,Avionics,Westmere,22,5,12,8721.95
+P-AVI-0074,Air Data Probe assembly,Avionics,Highridge,23,8,12,8721.95
+P-AVI-0074,Air Data Probe assembly,Avionics,Lakeview,7,9,44,8721.95
+P-LDG-0075,Nose Steering Unit assembly,Landing Gear,Northgate,20,9,7,9147.72
+P-LDG-0075,Nose Steering Unit assembly,Landing Gear,Eastfield,16,8,6,9147.72
+P-LDG-0075,Nose Steering Unit assembly,Landing Gear,Southport,7,2,26,9147.72
+P-LDG-0075,Nose Steering Unit assembly,Landing Gear,Westmere,16,4,5,9147.72
+P-LDG-0075,Nose Steering Unit assembly,Landing Gear,Highridge,22,3,41,9147.72
+P-LDG-0075,Nose Steering Unit assembly,Landing Gear,Lakeview,20,6,34,9147.72
+P-FUE-0076,Tank Sensor Probe assembly,Fuel,Northgate,14,6,32,14444.92
+P-FUE-0076,Tank Sensor Probe assembly,Fuel,Eastfield,14,5,44,14444.92
+P-FUE-0076,Tank Sensor Probe assembly,Fuel,Southport,8,3,35,14444.92
+P-FUE-0076,Tank Sensor Probe assembly,Fuel,Westmere,14,5,26,14444.92
+P-FUE-0076,Tank Sensor Probe assembly,Fuel,Highridge,1,4,41,14444.92
+P-FUE-0076,Tank Sensor Probe assembly,Fuel,Lakeview,16,9,26,14444.92
+P-FLC-0077,Aileron Actuator assembly,Flight Controls,Northgate,23,6,12,8714.48
+P-FLC-0077,Aileron Actuator assembly,Flight Controls,Eastfield,20,4,26,8714.48
+P-FLC-0077,Aileron Actuator assembly,Flight Controls,Southport,11,6,42,8714.48
+P-FLC-0077,Aileron Actuator assembly,Flight Controls,Westmere,6,9,37,8714.48
+P-FLC-0077,Aileron Actuator assembly,Flight Controls,Highridge,9,5,40,8714.48
+P-FLC-0077,Aileron Actuator assembly,Flight Controls,Lakeview,4,3,34,8714.48
+P-ENG-0078,Fuel Nozzle assembly,Engine,Northgate,15,5,36,14173.25
+P-ENG-0078,Fuel Nozzle assembly,Engine,Eastfield,13,8,24,14173.25
+P-ENG-0078,Fuel Nozzle assembly,Engine,Southport,18,2,36,14173.25
+P-ENG-0078,Fuel Nozzle assembly,Engine,Westmere,18,6,9,14173.25
+P-ENG-0078,Fuel Nozzle assembly,Engine,Highridge,14,3,31,14173.25
+P-ENG-0078,Fuel Nozzle assembly,Engine,Lakeview,9,4,31,14173.25
+P-HYD-0079,Return Line Coupling assembly,Hydraulics,Northgate,12,5,41,147.51
+P-HYD-0079,Return Line Coupling assembly,Hydraulics,Eastfield,20,3,33,147.51
+P-HYD-0079,Return Line Coupling assembly,Hydraulics,Southport,22,6,38,147.51
+P-HYD-0079,Return Line Coupling assembly,Hydraulics,Westmere,13,7,34,147.51
+P-HYD-0079,Return Line Coupling assembly,Hydraulics,Highridge,11,2,25,147.51
+P-HYD-0079,Return Line Coupling assembly,Hydraulics,Lakeview,0,7,37,147.51
+P-AVI-0080,Inertial Measurement Unit assembly,Avionics,Northgate,21,5,16,17985.76
+P-AVI-0080,Inertial Measurement Unit assembly,Avionics,Eastfield,5,5,13,17985.76
+P-AVI-0080,Inertial Measurement Unit assembly,Avionics,Southport,15,4,29,17985.76
+P-AVI-0080,Inertial Measurement Unit assembly,Avionics,Westmere,0,6,22,17985.76
+P-AVI-0080,Inertial Measurement Unit assembly,Avionics,Highridge,15,4,37,17985.76
+P-AVI-0080,Inertial Measurement Unit assembly,Avionics,Lakeview,22,3,22,17985.76
+P-LDG-0081,Main Strut assembly,Landing Gear,Northgate,19,5,24,14543.87
+P-LDG-0081,Main Strut assembly,Landing Gear,Eastfield,17,5,9,14543.87
+P-LDG-0081,Main Strut assembly,Landing Gear,Southport,9,7,26,14543.87
+P-LDG-0081,Main Strut assembly,Landing Gear,Westmere,22,6,42,14543.87
+P-LDG-0081,Main Strut assembly,Landing Gear,Highridge,16,7,43,14543.87
+P-LDG-0081,Main Strut assembly,Landing Gear,Lakeview,5,2,32,14543.87
+P-FUE-0082,Fuel Line Clamp assembly,Fuel,Northgate,5,6,42,15002.77
+P-FUE-0082,Fuel Line Clamp assembly,Fuel,Eastfield,18,2,19,15002.77
+P-FUE-0082,Fuel Line Clamp assembly,Fuel,Southport,11,3,38,15002.77
+P-FUE-0082,Fuel Line Clamp assembly,Fuel,Westmere,11,7,15,15002.77
+P-FUE-0082,Fuel Line Clamp assembly,Fuel,Highridge,13,3,23,15002.77
+P-FUE-0082,Fuel Line Clamp assembly,Fuel,Lakeview,24,5,18,15002.77
+P-FLC-0083,Rudder Pedal Linkage assembly,Flight Controls,Northgate,8,4,5,7127.81
+P-FLC-0083,Rudder Pedal Linkage assembly,Flight Controls,Eastfield,0,7,34,7127.81
+P-FLC-0083,Rudder Pedal Linkage assembly,Flight Controls,Southport,7,4,11,7127.81
+P-FLC-0083,Rudder Pedal Linkage assembly,Flight Controls,Westmere,5,6,24,7127.81
+P-FLC-0083,Rudder Pedal Linkage assembly,Flight Controls,Highridge,7,3,8,7127.81
+P-FLC-0083,Rudder Pedal Linkage assembly,Flight Controls,Lakeview,19,5,24,7127.81
+P-ENG-0084,Oil Filter assembly,Engine,Northgate,5,3,5,12459.62
+P-ENG-0084,Oil Filter assembly,Engine,Eastfield,1,7,20,12459.62
+P-ENG-0084,Oil Filter assembly,Engine,Southport,12,7,21,12459.62
+P-ENG-0084,Oil Filter assembly,Engine,Westmere,24,6,19,12459.62
+P-ENG-0084,Oil Filter assembly,Engine,Highridge,17,3,10,12459.62
+P-ENG-0084,Oil Filter assembly,Engine,Lakeview,20,3,21,12459.62
+P-HYD-0085,Main Hydraulic Pump assembly,Hydraulics,Northgate,22,5,6,864.16
+P-HYD-0085,Main Hydraulic Pump assembly,Hydraulics,Eastfield,5,4,18,864.16
+P-HYD-0085,Main Hydraulic Pump assembly,Hydraulics,Southport,19,6,25,864.16
+P-HYD-0085,Main Hydraulic Pump assembly,Hydraulics,Westmere,1,6,8,864.16
+P-HYD-0085,Main Hydraulic Pump assembly,Hydraulics,Highridge,6,3,38,864.16
+P-HYD-0085,Main Hydraulic Pump assembly,Hydraulics,Lakeview,13,6,23,864.16
+P-AVI-0086,Air Data Probe assembly,Avionics,Northgate,0,7,5,828.59
+P-AVI-0086,Air Data Probe assembly,Avionics,Eastfield,15,9,33,828.59
+P-AVI-0086,Air Data Probe assembly,Avionics,Southport,14,9,40,828.59
+P-AVI-0086,Air Data Probe assembly,Avionics,Westmere,1,5,24,828.59
+P-AVI-0086,Air Data Probe assembly,Avionics,Highridge,1,5,32,828.59
+P-AVI-0086,Air Data Probe assembly,Avionics,Lakeview,11,6,18,828.59
+P-LDG-0087,Wheel Hub assembly,Landing Gear,Northgate,24,5,33,9746.37
+P-LDG-0087,Wheel Hub assembly,Landing Gear,Eastfield,3,4,26,9746.37
+P-LDG-0087,Wheel Hub assembly,Landing Gear,Southport,10,7,6,9746.37
+P-LDG-0087,Wheel Hub assembly,Landing Gear,Westmere,1,7,36,9746.37
+P-LDG-0087,Wheel Hub assembly,Landing Gear,Highridge,16,6,11,9746.37
+P-LDG-0087,Wheel Hub assembly,Landing Gear,Lakeview,22,8,20,9746.37
+P-FUE-0088,Tank Sensor Probe assembly,Fuel,Northgate,8,5,27,2499.4
+P-FUE-0088,Tank Sensor Probe assembly,Fuel,Eastfield,7,7,40,2499.4
+P-FUE-0088,Tank Sensor Probe assembly,Fuel,Southport,14,3,17,2499.4
+P-FUE-0088,Tank Sensor Probe assembly,Fuel,Westmere,13,7,35,2499.4
+P-FUE-0088,Tank Sensor Probe assembly,Fuel,Highridge,14,5,40,2499.4
+P-FUE-0088,Tank Sensor Probe assembly,Fuel,Lakeview,12,9,11,2499.4
+P-FLC-0089,Trim Motor assembly,Flight Controls,Northgate,2,8,37,14827.99
+P-FLC-0089,Trim Motor assembly,Flight Controls,Eastfield,24,9,7,14827.99
+P-FLC-0089,Trim Motor assembly,Flight Controls,Southport,4,2,30,14827.99
+P-FLC-0089,Trim Motor assembly,Flight Controls,Westmere,17,9,38,14827.99
+P-FLC-0089,Trim Motor assembly,Flight Controls,Highridge,21,8,26,14827.99
+P-FLC-0089,Trim Motor assembly,Flight Controls,Lakeview,24,7,42,14827.99
+P-ENG-0090,Oil Pump assembly,Engine,Northgate,15,4,11,2547.4
+P-ENG-0090,Oil Pump assembly,Engine,Eastfield,1,5,21,2547.4
+P-ENG-0090,Oil Pump assembly,Engine,Southport,18,7,17,2547.4
+P-ENG-0090,Oil Pump assembly,Engine,Westmere,9,9,29,2547.4
+P-ENG-0090,Oil Pump assembly,Engine,Highridge,21,9,11,2547.4
+P-ENG-0090,Oil Pump assembly,Engine,Lakeview,16,8,36,2547.4
+P-HYD-0091,Pressure Filter assembly,Hydraulics,Northgate,2,4,27,16090.94
+P-HYD-0091,Pressure Filter assembly,Hydraulics,Eastfield,4,4,29,16090.94
+P-HYD-0091,Pressure Filter assembly,Hydraulics,Southport,1,5,22,16090.94
+P-HYD-0091,Pressure Filter assembly,Hydraulics,Westmere,18,8,38,16090.94
+P-HYD-0091,Pressure Filter assembly,Hydraulics,Highridge,23,2,44,16090.94
+P-HYD-0091,Pressure Filter assembly,Hydraulics,Lakeview,5,7,40,16090.94
+P-AVI-0092,Air Data Probe assembly,Avionics,Northgate,10,9,7,5355.75
+P-AVI-0092,Air Data Probe assembly,Avionics,Eastfield,5,7,36,5355.75
+P-AVI-0092,Air Data Probe assembly,Avionics,Southport,22,5,41,5355.75
+P-AVI-0092,Air Data Probe assembly,Avionics,Westmere,24,2,27,5355.75
+P-AVI-0092,Air Data Probe assembly,Avionics,Highridge,14,4,31,5355.75
+P-AVI-0092,Air Data Probe assembly,Avionics,Lakeview,9,8,28,5355.75
+P-LDG-0093,Wheel Hub assembly,Landing Gear,Northgate,24,7,5,15785.14
+P-LDG-0093,Wheel Hub assembly,Landing Gear,Eastfield,4,7,21,15785.14
+P-LDG-0093,Wheel Hub assembly,Landing Gear,Southport,10,2,35,15785.14
+P-LDG-0093,Wheel Hub assembly,Landing Gear,Westmere,10,3,6,15785.14
+P-LDG-0093,Wheel Hub assembly,Landing Gear,Highridge,10,7,32,15785.14
+P-LDG-0093,Wheel Hub assembly,Landing Gear,Lakeview,2,8,9,15785.14
+P-FUE-0094,Fuel Filter assembly,Fuel,Northgate,3,3,17,13318.14
+P-FUE-0094,Fuel Filter assembly,Fuel,Eastfield,7,7,32,13318.14
+P-FUE-0094,Fuel Filter assembly,Fuel,Southport,14,9,5,13318.14
+P-FUE-0094,Fuel Filter assembly,Fuel,Westmere,23,5,43,13318.14
+P-FUE-0094,Fuel Filter assembly,Fuel,Highridge,17,2,15,13318.14
+P-FUE-0094,Fuel Filter assembly,Fuel,Lakeview,19,5,30,13318.14
+P-FLC-0095,Flap Track assembly,Flight Controls,Northgate,18,9,23,10192.15
+P-FLC-0095,Flap Track assembly,Flight Controls,Eastfield,9,6,9,10192.15
+P-FLC-0095,Flap Track assembly,Flight Controls,Southport,0,5,31,10192.15
+P-FLC-0095,Flap Track assembly,Flight Controls,Westmere,20,7,30,10192.15
+P-FLC-0095,Flap Track assembly,Flight Controls,Highridge,3,6,9,10192.15
+P-FLC-0095,Flap Track assembly,Flight Controls,Lakeview,13,2,22,10192.15
+P-ENG-0096,Compressor Blade Set assembly,Engine,Northgate,10,4,6,2503.32
+P-ENG-0096,Compressor Blade Set assembly,Engine,Eastfield,1,3,26,2503.32
+P-ENG-0096,Compressor Blade Set assembly,Engine,Southport,7,4,16,2503.32
+P-ENG-0096,Compressor Blade Set assembly,Engine,Westmere,8,6,35,2503.32
+P-ENG-0096,Compressor Blade Set assembly,Engine,Highridge,18,4,27,2503.32
+P-ENG-0096,Compressor Blade Set assembly,Engine,Lakeview,16,4,36,2503.32
+P-HYD-0097,Actuator Seal assembly,Hydraulics,Northgate,24,2,9,4659.3
+P-HYD-0097,Actuator Seal assembly,Hydraulics,Eastfield,11,7,39,4659.3
+P-HYD-0097,Actuator Seal assembly,Hydraulics,Southport,9,8,33,4659.3
+P-HYD-0097,Actuator Seal assembly,Hydraulics,Westmere,18,5,34,4659.3
+P-HYD-0097,Actuator Seal assembly,Hydraulics,Highridge,23,5,24,4659.3
+P-HYD-0097,Actuator Seal assembly,Hydraulics,Lakeview,19,7,12,4659.3
+P-AVI-0098,Data Bus Coupler assembly,Avionics,Northgate,7,4,25,15330.52
+P-AVI-0098,Data Bus Coupler assembly,Avionics,Eastfield,12,8,40,15330.52
+P-AVI-0098,Data Bus Coupler assembly,Avionics,Southport,6,9,27,15330.52
+P-AVI-0098,Data Bus Coupler assembly,Avionics,Westmere,23,2,35,15330.52
+P-AVI-0098,Data Bus Coupler assembly,Avionics,Highridge,6,8,9,15330.52
+P-AVI-0098,Data Bus Coupler assembly,Avionics,Lakeview,12,4,35,15330.52
+P-LDG-0099,Wheel Hub assembly,Landing Gear,Northgate,15,9,41,3793.49
+P-LDG-0099,Wheel Hub assembly,Landing Gear,Eastfield,4,4,16,3793.49
+P-LDG-0099,Wheel Hub assembly,Landing Gear,Southport,15,8,34,3793.49
+P-LDG-0099,Wheel Hub assembly,Landing Gear,Westmere,10,8,25,3793.49
+P-LDG-0099,Wheel Hub assembly,Landing Gear,Highridge,2,3,20,3793.49
+P-LDG-0099,Wheel Hub assembly,Landing Gear,Lakeview,17,5,37,3793.49
+P-FUE-0100,Boost Pump assembly,Fuel,Northgate,13,7,11,1521.0
+P-FUE-0100,Boost Pump assembly,Fuel,Eastfield,23,6,32,1521.0
+P-FUE-0100,Boost Pump assembly,Fuel,Southport,23,3,29,1521.0
+P-FUE-0100,Boost Pump assembly,Fuel,Westmere,13,6,24,1521.0
+P-FUE-0100,Boost Pump assembly,Fuel,Highridge,7,3,29,1521.0
+P-FUE-0100,Boost Pump assembly,Fuel,Lakeview,7,3,36,1521.0
+P-FLC-0101,Elevator Hinge assembly,Flight Controls,Northgate,16,7,44,11516.25
+P-FLC-0101,Elevator Hinge assembly,Flight Controls,Eastfield,19,5,7,11516.25
+P-FLC-0101,Elevator Hinge assembly,Flight Controls,Southport,14,7,31,11516.25
+P-FLC-0101,Elevator Hinge assembly,Flight Controls,Westmere,17,7,11,11516.25
+P-FLC-0101,Elevator Hinge assembly,Flight Controls,Highridge,19,7,27,11516.25
+P-FLC-0101,Elevator Hinge assembly,Flight Controls,Lakeview,20,7,43,11516.25
+P-ENG-0102,Fuel Nozzle assembly,Engine,Northgate,16,2,20,2046.81
+P-ENG-0102,Fuel Nozzle assembly,Engine,Eastfield,16,4,9,2046.81
+P-ENG-0102,Fuel Nozzle assembly,Engine,Southport,8,7,37,2046.81
+P-ENG-0102,Fuel Nozzle assembly,Engine,Westmere,22,7,35,2046.81
+P-ENG-0102,Fuel Nozzle assembly,Engine,Highridge,14,8,21,2046.81
+P-ENG-0102,Fuel Nozzle assembly,Engine,Lakeview,0,7,9,2046.81
+P-HYD-0103,Main Hydraulic Pump assembly,Hydraulics,Northgate,5,7,30,15735.49
+P-HYD-0103,Main Hydraulic Pump assembly,Hydraulics,Eastfield,21,8,20,15735.49
+P-HYD-0103,Main Hydraulic Pump assembly,Hydraulics,Southport,11,3,10,15735.49
+P-HYD-0103,Main Hydraulic Pump assembly,Hydraulics,Westmere,19,8,33,15735.49
+P-HYD-0103,Main Hydraulic Pump assembly,Hydraulics,Highridge,8,9,11,15735.49
+P-HYD-0103,Main Hydraulic Pump assembly,Hydraulics,Lakeview,6,4,5,15735.49
+P-AVI-0104,Data Bus Coupler assembly,Avionics,Northgate,21,9,13,3142.24
+P-AVI-0104,Data Bus Coupler assembly,Avionics,Eastfield,24,8,23,3142.24
+P-AVI-0104,Data Bus Coupler assembly,Avionics,Southport,23,4,19,3142.24
+P-AVI-0104,Data Bus Coupler assembly,Avionics,Westmere,9,5,24,3142.24
+P-AVI-0104,Data Bus Coupler assembly,Avionics,Highridge,12,4,7,3142.24
+P-AVI-0104,Data Bus Coupler assembly,Avionics,Lakeview,12,2,21,3142.24
+P-LDG-0105,Wheel Hub assembly,Landing Gear,Northgate,7,9,24,5204.31
+P-LDG-0105,Wheel Hub assembly,Landing Gear,Eastfield,8,3,32,5204.31
+P-LDG-0105,Wheel Hub assembly,Landing Gear,Southport,19,5,28,5204.31
+P-LDG-0105,Wheel Hub assembly,Landing Gear,Westmere,0,6,27,5204.31
+P-LDG-0105,Wheel Hub assembly,Landing Gear,Highridge,2,8,31,5204.31
+P-LDG-0105,Wheel Hub assembly,Landing Gear,Lakeview,2,2,20,5204.31
+P-FUE-0106,Boost Pump assembly,Fuel,Northgate,3,6,18,11260.61
+P-FUE-0106,Boost Pump assembly,Fuel,Eastfield,14,5,31,11260.61
+P-FUE-0106,Boost Pump assembly,Fuel,Southport,5,4,10,11260.61
+P-FUE-0106,Boost Pump assembly,Fuel,Westmere,11,6,18,11260.61
+P-FUE-0106,Boost Pump assembly,Fuel,Highridge,12,4,25,11260.61
+P-FUE-0106,Boost Pump assembly,Fuel,Lakeview,14,4,26,11260.61
+P-FLC-0107,Elevator Hinge assembly,Flight Controls,Northgate,8,8,37,299.02
+P-FLC-0107,Elevator Hinge assembly,Flight Controls,Eastfield,8,8,14,299.02
+P-FLC-0107,Elevator Hinge assembly,Flight Controls,Southport,8,6,31,299.02
+P-FLC-0107,Elevator Hinge assembly,Flight Controls,Westmere,14,9,27,299.02
+P-FLC-0107,Elevator Hinge assembly,Flight Controls,Highridge,8,5,33,299.02
+P-FLC-0107,Elevator Hinge assembly,Flight Controls,Lakeview,5,9,42,299.02
+P-ENG-0108,Main Bearing assembly,Engine,Northgate,0,8,16,8645.55
+P-ENG-0108,Main Bearing assembly,Engine,Eastfield,19,5,17,8645.55
+P-ENG-0108,Main Bearing assembly,Engine,Southport,0,7,30,8645.55
+P-ENG-0108,Main Bearing assembly,Engine,Westmere,10,6,30,8645.55
+P-ENG-0108,Main Bearing assembly,Engine,Highridge,4,9,23,8645.55
+P-ENG-0108,Main Bearing assembly,Engine,Lakeview,11,8,32,8645.55
+P-HYD-0109,Actuator Seal assembly,Hydraulics,Northgate,12,5,27,6099.73
+P-HYD-0109,Actuator Seal assembly,Hydraulics,Eastfield,8,8,12,6099.73
+P-HYD-0109,Actuator Seal assembly,Hydraulics,Southport,20,5,21,6099.73
+P-HYD-0109,Actuator Seal assembly,Hydraulics,Westmere,21,6,34,6099.73
+P-HYD-0109,Actuator Seal assembly,Hydraulics,Highridge,5,9,25,6099.73
+P-HYD-0109,Actuator Seal assembly,Hydraulics,Lakeview,13,4,16,6099.73
+P-AVI-0110,Radio Altimeter assembly,Avionics,Northgate,11,2,41,1911.49
+P-AVI-0110,Radio Altimeter assembly,Avionics,Eastfield,2,5,13,1911.49
+P-AVI-0110,Radio Altimeter assembly,Avionics,Southport,19,8,39,1911.49
+P-AVI-0110,Radio Altimeter assembly,Avionics,Westmere,18,3,10,1911.49
+P-AVI-0110,Radio Altimeter assembly,Avionics,Highridge,0,3,38,1911.49
+P-AVI-0110,Radio Altimeter assembly,Avionics,Lakeview,21,5,8,1911.49
+P-LDG-0111,Main Strut assembly,Landing Gear,Northgate,2,2,18,6220.08
+P-LDG-0111,Main Strut assembly,Landing Gear,Eastfield,2,9,37,6220.08
+P-LDG-0111,Main Strut assembly,Landing Gear,Southport,0,3,26,6220.08
+P-LDG-0111,Main Strut assembly,Landing Gear,Westmere,18,6,37,6220.08
+P-LDG-0111,Main Strut assembly,Landing Gear,Highridge,15,3,11,6220.08
+P-LDG-0111,Main Strut assembly,Landing Gear,Lakeview,0,6,44,6220.08
+P-FUE-0112,Tank Sensor Probe assembly,Fuel,Northgate,24,4,9,14216.16
+P-FUE-0112,Tank Sensor Probe assembly,Fuel,Eastfield,14,3,18,14216.16
+P-FUE-0112,Tank Sensor Probe assembly,Fuel,Southport,14,7,15,14216.16
+P-FUE-0112,Tank Sensor Probe assembly,Fuel,Westmere,15,7,26,14216.16
+P-FUE-0112,Tank Sensor Probe assembly,Fuel,Highridge,17,7,29,14216.16
+P-FUE-0112,Tank Sensor Probe assembly,Fuel,Lakeview,4,6,13,14216.16
+P-FLC-0113,Flap Track assembly,Flight Controls,Northgate,7,9,38,15520.26
+P-FLC-0113,Flap Track assembly,Flight Controls,Eastfield,10,2,10,15520.26
+P-FLC-0113,Flap Track assembly,Flight Controls,Southport,21,5,25,15520.26
+P-FLC-0113,Flap Track assembly,Flight Controls,Westmere,21,7,13,15520.26
+P-FLC-0113,Flap Track assembly,Flight Controls,Highridge,20,9,36,15520.26
+P-FLC-0113,Flap Track assembly,Flight Controls,Lakeview,17,8,12,15520.26
+P-ENG-0114,Oil Filter assembly,Engine,Northgate,1,8,19,13734.57
+P-ENG-0114,Oil Filter assembly,Engine,Eastfield,13,2,44,13734.57
+P-ENG-0114,Oil Filter assembly,Engine,Southport,15,6,6,13734.57
+P-ENG-0114,Oil Filter assembly,Engine,Westmere,6,5,30,13734.57
+P-ENG-0114,Oil Filter assembly,Engine,Highridge,10,8,21,13734.57
+P-ENG-0114,Oil Filter assembly,Engine,Lakeview,19,9,42,13734.57
+P-HYD-0115,Actuator Seal assembly,Hydraulics,Northgate,2,3,22,9773.47
+P-HYD-0115,Actuator Seal assembly,Hydraulics,Eastfield,16,8,22,9773.47
+P-HYD-0115,Actuator Seal assembly,Hydraulics,Southport,12,5,23,9773.47
+P-HYD-0115,Actuator Seal assembly,Hydraulics,Westmere,11,4,44,9773.47
+P-HYD-0115,Actuator Seal assembly,Hydraulics,Highridge,9,4,40,9773.47
+P-HYD-0115,Actuator Seal assembly,Hydraulics,Lakeview,11,7,7,9773.47
+P-AVI-0116,Radio Altimeter assembly,Avionics,Northgate,9,9,27,13762.25
+P-AVI-0116,Radio Altimeter assembly,Avionics,Eastfield,22,8,38,13762.25
+P-AVI-0116,Radio Altimeter assembly,Avionics,Southport,0,7,23,13762.25
+P-AVI-0116,Radio Altimeter assembly,Avionics,Westmere,9,7,8,13762.25
+P-AVI-0116,Radio Altimeter assembly,Avionics,Highridge,23,9,37,13762.25
+P-AVI-0116,Radio Altimeter assembly,Avionics,Lakeview,5,9,23,13762.25
+P-LDG-0117,Retraction Actuator assembly,Landing Gear,Northgate,16,6,24,12339.82
+P-LDG-0117,Retraction Actuator assembly,Landing Gear,Eastfield,11,3,14,12339.82
+P-LDG-0117,Retraction Actuator assembly,Landing Gear,Southport,8,4,33,12339.82
+P-LDG-0117,Retraction Actuator assembly,Landing Gear,Westmere,11,5,38,12339.82
+P-LDG-0117,Retraction Actuator assembly,Landing Gear,Highridge,10,2,27,12339.82
+P-LDG-0117,Retraction Actuator assembly,Landing Gear,Lakeview,12,9,23,12339.82
+P-FUE-0118,Crossfeed Valve assembly,Fuel,Northgate,5,7,39,9757.04
+P-FUE-0118,Crossfeed Valve assembly,Fuel,Eastfield,0,4,18,9757.04
+P-FUE-0118,Crossfeed Valve assembly,Fuel,Southport,7,3,34,9757.04
+P-FUE-0118,Crossfeed Valve assembly,Fuel,Westmere,9,8,24,9757.04
+P-FUE-0118,Crossfeed Valve assembly,Fuel,Highridge,18,5,43,9757.04
+P-FUE-0118,Crossfeed Valve assembly,Fuel,Lakeview,1,6,36,9757.04
+P-FLC-0119,Elevator Hinge assembly,Flight Controls,Northgate,15,7,33,15090.05
+P-FLC-0119,Elevator Hinge assembly,Flight Controls,Eastfield,12,6,21,15090.05
+P-FLC-0119,Elevator Hinge assembly,Flight Controls,Southport,6,4,15,15090.05
+P-FLC-0119,Elevator Hinge assembly,Flight Controls,Westmere,21,3,8,15090.05
+P-FLC-0119,Elevator Hinge assembly,Flight Controls,Highridge,24,7,22,15090.05
+P-FLC-0119,Elevator Hinge assembly,Flight Controls,Lakeview,18,4,34,15090.05
+P-ENG-0120,Turbine Disc assembly,Engine,Northgate,6,5,7,5579.9
+P-ENG-0120,Turbine Disc assembly,Engine,Eastfield,1,5,21,5579.9
+P-ENG-0120,Turbine Disc assembly,Engine,Southport,4,9,20,5579.9
+P-ENG-0120,Turbine Disc assembly,Engine,Westmere,24,5,41,5579.9
+P-ENG-0120,Turbine Disc assembly,Engine,Highridge,9,5,7,5579.9
+P-ENG-0120,Turbine Disc assembly,Engine,Lakeview,2,4,23,5579.9
+P-HYD-0121,Return Line Coupling assembly,Hydraulics,Northgate,2,5,41,1385.66
+P-HYD-0121,Return Line Coupling assembly,Hydraulics,Eastfield,5,5,8,1385.66
+P-HYD-0121,Return Line Coupling assembly,Hydraulics,Southport,10,6,31,1385.66
+P-HYD-0121,Return Line Coupling assembly,Hydraulics,Westmere,11,5,6,1385.66
+P-HYD-0121,Return Line Coupling assembly,Hydraulics,Highridge,5,5,21,1385.66
+P-HYD-0121,Return Line Coupling assembly,Hydraulics,Lakeview,8,3,35,1385.66
+P-AVI-0122,Inertial Measurement Unit assembly,Avionics,Northgate,11,8,28,17530.14
+P-AVI-0122,Inertial Measurement Unit assembly,Avionics,Eastfield,24,8,18,17530.14
+P-AVI-0122,Inertial Measurement Unit assembly,Avionics,Southport,16,6,39,17530.14
+P-AVI-0122,Inertial Measurement Unit assembly,Avionics,Westmere,16,7,36,17530.14
+P-AVI-0122,Inertial Measurement Unit assembly,Avionics,Highridge,21,3,18,17530.14
+P-AVI-0122,Inertial Measurement Unit assembly,Avionics,Lakeview,11,4,38,17530.14
+P-LDG-0123,Main Strut assembly,Landing Gear,Northgate,23,7,19,11860.85
+P-LDG-0123,Main Strut assembly,Landing Gear,Eastfield,3,2,27,11860.85
+P-LDG-0123,Main Strut assembly,Landing Gear,Southport,14,8,13,11860.85
+P-LDG-0123,Main Strut assembly,Landing Gear,Westmere,8,4,21,11860.85
+P-LDG-0123,Main Strut assembly,Landing Gear,Highridge,1,9,14,11860.85
+P-LDG-0123,Main Strut assembly,Landing Gear,Lakeview,13,8,7,11860.85
+P-FUE-0124,Tank Sensor Probe assembly,Fuel,Northgate,17,5,37,8629.74
+P-FUE-0124,Tank Sensor Probe assembly,Fuel,Eastfield,22,5,23,8629.74
+P-FUE-0124,Tank Sensor Probe assembly,Fuel,Southport,1,7,19,8629.74
+P-FUE-0124,Tank Sensor Probe assembly,Fuel,Westmere,20,8,11,8629.74
+P-FUE-0124,Tank Sensor Probe assembly,Fuel,Highridge,3,7,41,8629.74
+P-FUE-0124,Tank Sensor Probe assembly,Fuel,Lakeview,7,2,39,8629.74
+P-FLC-0125,Elevator Hinge assembly,Flight Controls,Northgate,7,3,24,7287.16
+P-FLC-0125,Elevator Hinge assembly,Flight Controls,Eastfield,20,7,15,7287.16
+P-FLC-0125,Elevator Hinge assembly,Flight Controls,Southport,20,5,41,7287.16
+P-FLC-0125,Elevator Hinge assembly,Flight Controls,Westmere,12,7,17,7287.16
+P-FLC-0125,Elevator Hinge assembly,Flight Controls,Highridge,13,9,42,7287.16
+P-FLC-0125,Elevator Hinge assembly,Flight Controls,Lakeview,15,2,19,7287.16
+P-ENG-0126,Compressor Blade Set assembly,Engine,Northgate,3,2,34,15467.96
+P-ENG-0126,Compressor Blade Set assembly,Engine,Eastfield,3,3,5,15467.96
+P-ENG-0126,Compressor Blade Set assembly,Engine,Southport,22,5,5,15467.96
+P-ENG-0126,Compressor Blade Set assembly,Engine,Westmere,9,2,29,15467.96
+P-ENG-0126,Compressor Blade Set assembly,Engine,Highridge,6,5,5,15467.96
+P-ENG-0126,Compressor Blade Set assembly,Engine,Lakeview,5,2,24,15467.96
+P-HYD-0127,Actuator Seal assembly,Hydraulics,Northgate,19,7,36,7614.93
+P-HYD-0127,Actuator Seal assembly,Hydraulics,Eastfield,2,8,25,7614.93
+P-HYD-0127,Actuator Seal assembly,Hydraulics,Southport,21,7,22,7614.93
+P-HYD-0127,Actuator Seal assembly,Hydraulics,Westmere,18,2,16,7614.93
+P-HYD-0127,Actuator Seal assembly,Hydraulics,Highridge,19,8,21,7614.93
+P-HYD-0127,Actuator Seal assembly,Hydraulics,Lakeview,11,9,27,7614.93
+P-AVI-0128,Air Data Probe assembly,Avionics,Northgate,24,6,34,9447.17
+P-AVI-0128,Air Data Probe assembly,Avionics,Eastfield,20,3,16,9447.17
+P-AVI-0128,Air Data Probe assembly,Avionics,Southport,23,5,17,9447.17
+P-AVI-0128,Air Data Probe assembly,Avionics,Westmere,3,5,43,9447.17
+P-AVI-0128,Air Data Probe assembly,Avionics,Highridge,22,7,31,9447.17
+P-AVI-0128,Air Data Probe assembly,Avionics,Lakeview,22,4,25,9447.17
+P-LDG-0129,Brake Assembly assembly,Landing Gear,Northgate,4,6,32,1844.56
+P-LDG-0129,Brake Assembly assembly,Landing Gear,Eastfield,17,3,30,1844.56
+P-LDG-0129,Brake Assembly assembly,Landing Gear,Southport,4,3,44,1844.56
+P-LDG-0129,Brake Assembly assembly,Landing Gear,Westmere,6,5,20,1844.56
+P-LDG-0129,Brake Assembly assembly,Landing Gear,Highridge,19,8,29,1844.56
+P-LDG-0129,Brake Assembly assembly,Landing Gear,Lakeview,0,3,42,1844.56
+P-FUE-0130,Crossfeed Valve assembly,Fuel,Northgate,12,6,32,513.16
+P-FUE-0130,Crossfeed Valve assembly,Fuel,Eastfield,14,7,36,513.16
+P-FUE-0130,Crossfeed Valve assembly,Fuel,Southport,9,3,38,513.16
+P-FUE-0130,Crossfeed Valve assembly,Fuel,Westmere,4,5,25,513.16
+P-FUE-0130,Crossfeed Valve assembly,Fuel,Highridge,14,7,26,513.16
+P-FUE-0130,Crossfeed Valve assembly,Fuel,Lakeview,22,5,12,513.16
+P-FLC-0131,Flap Track assembly,Flight Controls,Northgate,9,5,26,4340.22
+P-FLC-0131,Flap Track assembly,Flight Controls,Eastfield,4,2,42,4340.22
+P-FLC-0131,Flap Track assembly,Flight Controls,Southport,20,2,30,4340.22
+P-FLC-0131,Flap Track assembly,Flight Controls,Westmere,24,3,29,4340.22
+P-FLC-0131,Flap Track assembly,Flight Controls,Highridge,14,9,40,4340.22
+P-FLC-0131,Flap Track assembly,Flight Controls,Lakeview,10,4,18,4340.22
+P-ENG-0132,Oil Pump assembly,Engine,Northgate,14,2,12,8688.02
+P-ENG-0132,Oil Pump assembly,Engine,Eastfield,1,8,44,8688.02
+P-ENG-0132,Oil Pump assembly,Engine,Southport,0,7,37,8688.02
+P-ENG-0132,Oil Pump assembly,Engine,Westmere,17,3,6,8688.02
+P-ENG-0132,Oil Pump assembly,Engine,Highridge,16,3,39,8688.02
+P-ENG-0132,Oil Pump assembly,Engine,Lakeview,22,9,23,8688.02
+P-HYD-0133,Return Line Coupling assembly,Hydraulics,Northgate,21,4,11,6879.76
+P-HYD-0133,Return Line Coupling assembly,Hydraulics,Eastfield,23,4,18,6879.76
+P-HYD-0133,Return Line Coupling assembly,Hydraulics,Southport,22,2,26,6879.76
+P-HYD-0133,Return Line Coupling assembly,Hydraulics,Westmere,24,3,29,6879.76
+P-HYD-0133,Return Line Coupling assembly,Hydraulics,Highridge,22,3,23,6879.76
+P-HYD-0133,Return Line Coupling assembly,Hydraulics,Lakeview,15,4,44,6879.76
+P-AVI-0134,Radio Altimeter assembly,Avionics,Northgate,1,5,39,3363.79
+P-AVI-0134,Radio Altimeter assembly,Avionics,Eastfield,3,3,24,3363.79
+P-AVI-0134,Radio Altimeter assembly,Avionics,Southport,21,3,19,3363.79
+P-AVI-0134,Radio Altimeter assembly,Avionics,Westmere,20,3,19,3363.79
+P-AVI-0134,Radio Altimeter assembly,Avionics,Highridge,6,8,30,3363.79
+P-AVI-0134,Radio Altimeter assembly,Avionics,Lakeview,14,7,20,3363.79
+P-LDG-0135,Brake Assembly assembly,Landing Gear,Northgate,19,5,40,15926.53
+P-LDG-0135,Brake Assembly assembly,Landing Gear,Eastfield,13,3,41,15926.53
+P-LDG-0135,Brake Assembly assembly,Landing Gear,Southport,19,7,43,15926.53
+P-LDG-0135,Brake Assembly assembly,Landing Gear,Westmere,11,5,11,15926.53
+P-LDG-0135,Brake Assembly assembly,Landing Gear,Highridge,17,9,12,15926.53
+P-LDG-0135,Brake Assembly assembly,Landing Gear,Lakeview,14,2,31,15926.53
+P-FUE-0136,Fuel Filter assembly,Fuel,Northgate,20,2,10,6856.53
+P-FUE-0136,Fuel Filter assembly,Fuel,Eastfield,9,5,23,6856.53
+P-FUE-0136,Fuel Filter assembly,Fuel,Southport,4,6,9,6856.53
+P-FUE-0136,Fuel Filter assembly,Fuel,Westmere,23,2,26,6856.53
+P-FUE-0136,Fuel Filter assembly,Fuel,Highridge,20,9,36,6856.53
+P-FUE-0136,Fuel Filter assembly,Fuel,Lakeview,24,2,40,6856.53
+P-FLC-0137,Rudder Pedal Linkage assembly,Flight Controls,Northgate,15,2,39,5650.19
+P-FLC-0137,Rudder Pedal Linkage assembly,Flight Controls,Eastfield,11,4,38,5650.19
+P-FLC-0137,Rudder Pedal Linkage assembly,Flight Controls,Southport,7,5,33,5650.19
+P-FLC-0137,Rudder Pedal Linkage assembly,Flight Controls,Westmere,19,5,31,5650.19
+P-FLC-0137,Rudder Pedal Linkage assembly,Flight Controls,Highridge,16,8,23,5650.19
+P-FLC-0137,Rudder Pedal Linkage assembly,Flight Controls,Lakeview,15,4,14,5650.19
+P-ENG-0138,Compressor Blade Set assembly,Engine,Northgate,16,4,17,14018.55
+P-ENG-0138,Compressor Blade Set assembly,Engine,Eastfield,1,9,38,14018.55
+P-ENG-0138,Compressor Blade Set assembly,Engine,Southport,15,6,28,14018.55
+P-ENG-0138,Compressor Blade Set assembly,Engine,Westmere,14,2,12,14018.55
+P-ENG-0138,Compressor Blade Set assembly,Engine,Highridge,23,6,26,14018.55
+P-ENG-0138,Compressor Blade Set assembly,Engine,Lakeview,12,9,38,14018.55
+P-HYD-0139,Return Line Coupling assembly,Hydraulics,Northgate,3,4,23,8489.27
+P-HYD-0139,Return Line Coupling assembly,Hydraulics,Eastfield,1,6,16,8489.27
+P-HYD-0139,Return Line Coupling assembly,Hydraulics,Southport,23,8,9,8489.27
+P-HYD-0139,Return Line Coupling assembly,Hydraulics,Westmere,22,9,14,8489.27
+P-HYD-0139,Return Line Coupling assembly,Hydraulics,Highridge,17,9,9,8489.27
+P-HYD-0139,Return Line Coupling assembly,Hydraulics,Lakeview,1,9,19,8489.27
+P-AVI-0140,Flight Management Computer assembly,Avionics,Northgate,20,5,17,5545.7
+P-AVI-0140,Flight Management Computer assembly,Avionics,Eastfield,10,3,5,5545.7
+P-AVI-0140,Flight Management Computer assembly,Avionics,Southport,3,9,15,5545.7
+P-AVI-0140,Flight Management Computer assembly,Avionics,Westmere,3,9,20,5545.7
+P-AVI-0140,Flight Management Computer assembly,Avionics,Highridge,19,7,24,5545.7
+P-AVI-0140,Flight Management Computer assembly,Avionics,Lakeview,19,2,20,5545.7
+P-LDG-0141,Brake Assembly assembly,Landing Gear,Northgate,10,6,21,9578.91
+P-LDG-0141,Brake Assembly assembly,Landing Gear,Eastfield,6,9,8,9578.91
+P-LDG-0141,Brake Assembly assembly,Landing Gear,Southport,20,2,25,9578.91
+P-LDG-0141,Brake Assembly assembly,Landing Gear,Westmere,15,9,44,9578.91
+P-LDG-0141,Brake Assembly assembly,Landing Gear,Highridge,21,5,31,9578.91
+P-LDG-0141,Brake Assembly assembly,Landing Gear,Lakeview,5,6,16,9578.91
+P-FUE-0142,Crossfeed Valve assembly,Fuel,Northgate,9,3,44,8089.57
+P-FUE-0142,Crossfeed Valve assembly,Fuel,Eastfield,16,2,41,8089.57
+P-FUE-0142,Crossfeed Valve assembly,Fuel,Southport,20,2,31,8089.57
+P-FUE-0142,Crossfeed Valve assembly,Fuel,Westmere,8,5,27,8089.57
+P-FUE-0142,Crossfeed Valve assembly,Fuel,Highridge,8,4,39,8089.57
+P-FUE-0142,Crossfeed Valve assembly,Fuel,Lakeview,5,9,22,8089.57
+P-FLC-0143,Trim Motor assembly,Flight Controls,Northgate,13,6,12,13247.12
+P-FLC-0143,Trim Motor assembly,Flight Controls,Eastfield,19,8,13,13247.12
+P-FLC-0143,Trim Motor assembly,Flight Controls,Southport,17,8,20,13247.12
+P-FLC-0143,Trim Motor assembly,Flight Controls,Westmere,7,8,20,13247.12
+P-FLC-0143,Trim Motor assembly,Flight Controls,Highridge,22,6,20,13247.12
+P-FLC-0143,Trim Motor assembly,Flight Controls,Lakeview,19,8,37,13247.12
+P-ENG-0144,Turbine Disc assembly,Engine,Northgate,8,9,36,10721.81
+P-ENG-0144,Turbine Disc assembly,Engine,Eastfield,19,4,42,10721.81
+P-ENG-0144,Turbine Disc assembly,Engine,Southport,10,2,7,10721.81
+P-ENG-0144,Turbine Disc assembly,Engine,Westmere,10,5,41,10721.81
+P-ENG-0144,Turbine Disc assembly,Engine,Highridge,21,3,41,10721.81
+P-ENG-0144,Turbine Disc assembly,Engine,Lakeview,20,2,37,10721.81
+P-HYD-0145,Return Line Coupling assembly,Hydraulics,Northgate,21,4,15,8787.05
+P-HYD-0145,Return Line Coupling assembly,Hydraulics,Eastfield,11,3,25,8787.05
+P-HYD-0145,Return Line Coupling assembly,Hydraulics,Southport,13,6,16,8787.05
+P-HYD-0145,Return Line Coupling assembly,Hydraulics,Westmere,9,6,28,8787.05
+P-HYD-0145,Return Line Coupling assembly,Hydraulics,Highridge,21,4,37,8787.05
+P-HYD-0145,Return Line Coupling assembly,Hydraulics,Lakeview,6,7,22,8787.05
+P-AVI-0146,Data Bus Coupler assembly,Avionics,Northgate,18,4,9,6240.61
+P-AVI-0146,Data Bus Coupler assembly,Avionics,Eastfield,12,4,43,6240.61
+P-AVI-0146,Data Bus Coupler assembly,Avionics,Southport,21,7,5,6240.61
+P-AVI-0146,Data Bus Coupler assembly,Avionics,Westmere,12,6,39,6240.61
+P-AVI-0146,Data Bus Coupler assembly,Avionics,Highridge,4,2,25,6240.61
+P-AVI-0146,Data Bus Coupler assembly,Avionics,Lakeview,16,2,30,6240.61
+P-LDG-0147,Nose Steering Unit assembly,Landing Gear,Northgate,9,2,32,14771.85
+P-LDG-0147,Nose Steering Unit assembly,Landing Gear,Eastfield,16,4,12,14771.85
+P-LDG-0147,Nose Steering Unit assembly,Landing Gear,Southport,0,6,26,14771.85
+P-LDG-0147,Nose Steering Unit assembly,Landing Gear,Westmere,5,6,31,14771.85
+P-LDG-0147,Nose Steering Unit assembly,Landing Gear,Highridge,12,2,20,14771.85
+P-LDG-0147,Nose Steering Unit assembly,Landing Gear,Lakeview,3,7,35,14771.85
+P-FUE-0148,Fuel Filter assembly,Fuel,Northgate,22,8,41,15442.38
+P-FUE-0148,Fuel Filter assembly,Fuel,Eastfield,22,2,39,15442.38
+P-FUE-0148,Fuel Filter assembly,Fuel,Southport,3,3,25,15442.38
+P-FUE-0148,Fuel Filter assembly,Fuel,Westmere,9,6,34,15442.38
+P-FUE-0148,Fuel Filter assembly,Fuel,Highridge,1,5,37,15442.38
+P-FUE-0148,Fuel Filter assembly,Fuel,Lakeview,6,4,44,15442.38
+P-FLC-0149,Aileron Actuator assembly,Flight Controls,Northgate,12,6,35,2000.25
+P-FLC-0149,Aileron Actuator assembly,Flight Controls,Eastfield,18,8,30,2000.25
+P-FLC-0149,Aileron Actuator assembly,Flight Controls,Southport,16,4,35,2000.25
+P-FLC-0149,Aileron Actuator assembly,Flight Controls,Westmere,0,4,7,2000.25
+P-FLC-0149,Aileron Actuator assembly,Flight Controls,Highridge,9,4,28,2000.25
+P-FLC-0149,Aileron Actuator assembly,Flight Controls,Lakeview,16,5,16,2000.25
+P-ENG-0150,Oil Filter assembly,Engine,Northgate,17,2,36,996.73
+P-ENG-0150,Oil Filter assembly,Engine,Eastfield,11,4,29,996.73
+P-ENG-0150,Oil Filter assembly,Engine,Southport,2,4,33,996.73
+P-ENG-0150,Oil Filter assembly,Engine,Westmere,0,8,12,996.73
+P-ENG-0150,Oil Filter assembly,Engine,Highridge,22,2,19,996.73
+P-ENG-0150,Oil Filter assembly,Engine,Lakeview,13,2,6,996.73
+P-HYD-0151,Pressure Filter assembly,Hydraulics,Northgate,4,2,34,11538.96
+P-HYD-0151,Pressure Filter assembly,Hydraulics,Eastfield,1,9,41,11538.96
+P-HYD-0151,Pressure Filter assembly,Hydraulics,Southport,3,8,41,11538.96
+P-HYD-0151,Pressure Filter assembly,Hydraulics,Westmere,11,8,11,11538.96
+P-HYD-0151,Pressure Filter assembly,Hydraulics,Highridge,21,4,15,11538.96
+P-HYD-0151,Pressure Filter assembly,Hydraulics,Lakeview,1,5,8,11538.96
+P-AVI-0152,Radio Altimeter assembly,Avionics,Northgate,24,3,15,2395.64
+P-AVI-0152,Radio Altimeter assembly,Avionics,Eastfield,17,8,18,2395.64
+P-AVI-0152,Radio Altimeter assembly,Avionics,Southport,1,8,40,2395.64
+P-AVI-0152,Radio Altimeter assembly,Avionics,Westmere,16,8,5,2395.64
+P-AVI-0152,Radio Altimeter assembly,Avionics,Highridge,6,2,23,2395.64
+P-AVI-0152,Radio Altimeter assembly,Avionics,Lakeview,19,6,39,2395.64
+P-LDG-0153,Retraction Actuator assembly,Landing Gear,Northgate,17,9,28,678.28
+P-LDG-0153,Retraction Actuator assembly,Landing Gear,Eastfield,18,8,5,678.28
+P-LDG-0153,Retraction Actuator assembly,Landing Gear,Southport,1,6,32,678.28
+P-LDG-0153,Retraction Actuator assembly,Landing Gear,Westmere,0,5,20,678.28
+P-LDG-0153,Retraction Actuator assembly,Landing Gear,Highridge,6,4,35,678.28
+P-LDG-0153,Retraction Actuator assembly,Landing Gear,Lakeview,7,2,26,678.28
+P-FUE-0154,Fuel Filter assembly,Fuel,Northgate,12,2,39,9071.28
+P-FUE-0154,Fuel Filter assembly,Fuel,Eastfield,3,4,11,9071.28
+P-FUE-0154,Fuel Filter assembly,Fuel,Southport,3,3,17,9071.28
+P-FUE-0154,Fuel Filter assembly,Fuel,Westmere,10,2,37,9071.28
+P-FUE-0154,Fuel Filter assembly,Fuel,Highridge,20,6,33,9071.28
+P-FUE-0154,Fuel Filter assembly,Fuel,Lakeview,18,8,26,9071.28
+P-FLC-0155,Trim Motor assembly,Flight Controls,Northgate,24,5,22,16499.97
+P-FLC-0155,Trim Motor assembly,Flight Controls,Eastfield,16,9,5,16499.97
+P-FLC-0155,Trim Motor assembly,Flight Controls,Southport,3,9,9,16499.97
+P-FLC-0155,Trim Motor assembly,Flight Controls,Westmere,1,5,20,16499.97
+P-FLC-0155,Trim Motor assembly,Flight Controls,Highridge,6,4,31,16499.97
+P-FLC-0155,Trim Motor assembly,Flight Controls,Lakeview,4,7,32,16499.97
+P-ENG-0156,Fuel Nozzle assembly,Engine,Northgate,5,3,27,11710.39
+P-ENG-0156,Fuel Nozzle assembly,Engine,Eastfield,19,4,6,11710.39
+P-ENG-0156,Fuel Nozzle assembly,Engine,Southport,0,7,19,11710.39
+P-ENG-0156,Fuel Nozzle assembly,Engine,Westmere,3,5,24,11710.39
+P-ENG-0156,Fuel Nozzle assembly,Engine,Highridge,1,5,42,11710.39
+P-ENG-0156,Fuel Nozzle assembly,Engine,Lakeview,19,4,6,11710.39
+P-HYD-0157,Actuator Seal assembly,Hydraulics,Northgate,4,7,33,12413.62
+P-HYD-0157,Actuator Seal assembly,Hydraulics,Eastfield,21,3,24,12413.62
+P-HYD-0157,Actuator Seal assembly,Hydraulics,Southport,3,8,28,12413.62
+P-HYD-0157,Actuator Seal assembly,Hydraulics,Westmere,17,6,35,12413.62
+P-HYD-0157,Actuator Seal assembly,Hydraulics,Highridge,1,8,24,12413.62
+P-HYD-0157,Actuator Seal assembly,Hydraulics,Lakeview,23,9,10,12413.62
+P-AVI-0158,Inertial Measurement Unit assembly,Avionics,Northgate,19,9,18,179.08
+P-AVI-0158,Inertial Measurement Unit assembly,Avionics,Eastfield,14,3,22,179.08
+P-AVI-0158,Inertial Measurement Unit assembly,Avionics,Southport,9,5,28,179.08
+P-AVI-0158,Inertial Measurement Unit assembly,Avionics,Westmere,12,7,17,179.08
+P-AVI-0158,Inertial Measurement Unit assembly,Avionics,Highridge,22,8,30,179.08
+P-AVI-0158,Inertial Measurement Unit assembly,Avionics,Lakeview,16,4,20,179.08
+P-LDG-0159,Brake Assembly assembly,Landing Gear,Northgate,18,7,41,11890.42
+P-LDG-0159,Brake Assembly assembly,Landing Gear,Eastfield,17,2,10,11890.42
+P-LDG-0159,Brake Assembly assembly,Landing Gear,Southport,14,5,27,11890.42
+P-LDG-0159,Brake Assembly assembly,Landing Gear,Westmere,17,2,33,11890.42
+P-LDG-0159,Brake Assembly assembly,Landing Gear,Highridge,14,4,25,11890.42
+P-LDG-0159,Brake Assembly assembly,Landing Gear,Lakeview,0,3,16,11890.42
+P-FUE-0160,Fuel Filter assembly,Fuel,Northgate,15,4,31,9675.65
+P-FUE-0160,Fuel Filter assembly,Fuel,Eastfield,24,9,29,9675.65
+P-FUE-0160,Fuel Filter assembly,Fuel,Southport,11,7,14,9675.65
+P-FUE-0160,Fuel Filter assembly,Fuel,Westmere,18,5,27,9675.65
+P-FUE-0160,Fuel Filter assembly,Fuel,Highridge,15,6,20,9675.65
+P-FUE-0160,Fuel Filter assembly,Fuel,Lakeview,18,4,26,9675.65
+P-FLC-0161,Flap Track assembly,Flight Controls,Northgate,11,5,32,7458.6
+P-FLC-0161,Flap Track assembly,Flight Controls,Eastfield,22,8,11,7458.6
+P-FLC-0161,Flap Track assembly,Flight Controls,Southport,19,3,37,7458.6
+P-FLC-0161,Flap Track assembly,Flight Controls,Westmere,0,6,9,7458.6
+P-FLC-0161,Flap Track assembly,Flight Controls,Highridge,9,8,24,7458.6
+P-FLC-0161,Flap Track assembly,Flight Controls,Lakeview,1,7,13,7458.6
+P-ENG-0162,Compressor Blade Set assembly,Engine,Northgate,5,5,35,5336.45
+P-ENG-0162,Compressor Blade Set assembly,Engine,Eastfield,17,5,33,5336.45
+P-ENG-0162,Compressor Blade Set assembly,Engine,Southport,15,8,44,5336.45
+P-ENG-0162,Compressor Blade Set assembly,Engine,Westmere,9,7,39,5336.45
+P-ENG-0162,Compressor Blade Set assembly,Engine,Highridge,14,2,11,5336.45
+P-ENG-0162,Compressor Blade Set assembly,Engine,Lakeview,14,7,16,5336.45
+P-HYD-0163,Return Line Coupling assembly,Hydraulics,Northgate,6,8,8,13336.09
+P-HYD-0163,Return Line Coupling assembly,Hydraulics,Eastfield,10,8,42,13336.09
+P-HYD-0163,Return Line Coupling assembly,Hydraulics,Southport,23,3,38,13336.09
+P-HYD-0163,Return Line Coupling assembly,Hydraulics,Westmere,3,4,23,13336.09
+P-HYD-0163,Return Line Coupling assembly,Hydraulics,Highridge,11,5,28,13336.09
+P-HYD-0163,Return Line Coupling assembly,Hydraulics,Lakeview,15,7,44,13336.09
+P-AVI-0164,Data Bus Coupler assembly,Avionics,Northgate,20,8,30,15078.31
+P-AVI-0164,Data Bus Coupler assembly,Avionics,Eastfield,10,6,42,15078.31
+P-AVI-0164,Data Bus Coupler assembly,Avionics,Southport,4,2,8,15078.31
+P-AVI-0164,Data Bus Coupler assembly,Avionics,Westmere,11,5,10,15078.31
+P-AVI-0164,Data Bus Coupler assembly,Avionics,Highridge,3,2,35,15078.31
+P-AVI-0164,Data Bus Coupler assembly,Avionics,Lakeview,1,9,39,15078.31
+P-LDG-0165,Brake Assembly assembly,Landing Gear,Northgate,21,6,23,10490.39
+P-LDG-0165,Brake Assembly assembly,Landing Gear,Eastfield,0,9,39,10490.39
+P-LDG-0165,Brake Assembly assembly,Landing Gear,Southport,7,4,21,10490.39
+P-LDG-0165,Brake Assembly assembly,Landing Gear,Westmere,15,7,10,10490.39
+P-LDG-0165,Brake Assembly assembly,Landing Gear,Highridge,3,5,8,10490.39
+P-LDG-0165,Brake Assembly assembly,Landing Gear,Lakeview,11,8,24,10490.39
+P-FUE-0166,Tank Sensor Probe assembly,Fuel,Northgate,23,8,35,15228.62
+P-FUE-0166,Tank Sensor Probe assembly,Fuel,Eastfield,17,3,10,15228.62
+P-FUE-0166,Tank Sensor Probe assembly,Fuel,Southport,10,9,43,15228.62
+P-FUE-0166,Tank Sensor Probe assembly,Fuel,Westmere,13,4,24,15228.62
+P-FUE-0166,Tank Sensor Probe assembly,Fuel,Highridge,13,4,44,15228.62
+P-FUE-0166,Tank Sensor Probe assembly,Fuel,Lakeview,14,9,24,15228.62
+P-FLC-0167,Elevator Hinge assembly,Flight Controls,Northgate,11,5,26,13096.17
+P-FLC-0167,Elevator Hinge assembly,Flight Controls,Eastfield,17,5,11,13096.17
+P-FLC-0167,Elevator Hinge assembly,Flight Controls,Southport,15,2,27,13096.17
+P-FLC-0167,Elevator Hinge assembly,Flight Controls,Westmere,20,5,39,13096.17
+P-FLC-0167,Elevator Hinge assembly,Flight Controls,Highridge,2,3,15,13096.17
+P-FLC-0167,Elevator Hinge assembly,Flight Controls,Lakeview,15,7,9,13096.17
+P-ENG-0168,Oil Filter assembly,Engine,Northgate,19,9,29,8483.8
+P-ENG-0168,Oil Filter assembly,Engine,Eastfield,14,9,24,8483.8
+P-ENG-0168,Oil Filter assembly,Engine,Southport,23,4,38,8483.8
+P-ENG-0168,Oil Filter assembly,Engine,Westmere,6,4,7,8483.8
+P-ENG-0168,Oil Filter assembly,Engine,Highridge,16,4,30,8483.8
+P-ENG-0168,Oil Filter assembly,Engine,Lakeview,15,2,44,8483.8
+P-HYD-0169,Return Line Coupling assembly,Hydraulics,Northgate,6,9,11,17061.96
+P-HYD-0169,Return Line Coupling assembly,Hydraulics,Eastfield,4,9,41,17061.96
+P-HYD-0169,Return Line Coupling assembly,Hydraulics,Southport,22,6,37,17061.96
+P-HYD-0169,Return Line Coupling assembly,Hydraulics,Westmere,20,6,44,17061.96
+P-HYD-0169,Return Line Coupling assembly,Hydraulics,Highridge,24,5,9,17061.96
+P-HYD-0169,Return Line Coupling assembly,Hydraulics,Lakeview,7,2,34,17061.96
+P-AVI-0170,Inertial Measurement Unit assembly,Avionics,Northgate,7,6,36,8790.43
+P-AVI-0170,Inertial Measurement Unit assembly,Avionics,Eastfield,2,7,39,8790.43
+P-AVI-0170,Inertial Measurement Unit assembly,Avionics,Southport,3,7,17,8790.43
+P-AVI-0170,Inertial Measurement Unit assembly,Avionics,Westmere,19,9,14,8790.43
+P-AVI-0170,Inertial Measurement Unit assembly,Avionics,Highridge,5,5,41,8790.43
+P-AVI-0170,Inertial Measurement Unit assembly,Avionics,Lakeview,11,5,36,8790.43
+P-LDG-0171,Wheel Hub assembly,Landing Gear,Northgate,10,4,38,5312.83
+P-LDG-0171,Wheel Hub assembly,Landing Gear,Eastfield,18,7,15,5312.83
+P-LDG-0171,Wheel Hub assembly,Landing Gear,Southport,15,6,41,5312.83
+P-LDG-0171,Wheel Hub assembly,Landing Gear,Westmere,10,7,42,5312.83
+P-LDG-0171,Wheel Hub assembly,Landing Gear,Highridge,24,8,26,5312.83
+P-LDG-0171,Wheel Hub assembly,Landing Gear,Lakeview,8,3,7,5312.83
+P-FUE-0172,Tank Sensor Probe assembly,Fuel,Northgate,0,5,11,12990.6
+P-FUE-0172,Tank Sensor Probe assembly,Fuel,Eastfield,10,2,34,12990.6
+P-FUE-0172,Tank Sensor Probe assembly,Fuel,Southport,7,4,42,12990.6
+P-FUE-0172,Tank Sensor Probe assembly,Fuel,Westmere,6,9,31,12990.6
+P-FUE-0172,Tank Sensor Probe assembly,Fuel,Highridge,5,5,39,12990.6
+P-FUE-0172,Tank Sensor Probe assembly,Fuel,Lakeview,2,7,42,12990.6
+P-FLC-0173,Trim Motor assembly,Flight Controls,Northgate,9,2,38,16687.53
+P-FLC-0173,Trim Motor assembly,Flight Controls,Eastfield,22,2,37,16687.53
+P-FLC-0173,Trim Motor assembly,Flight Controls,Southport,1,8,42,16687.53
+P-FLC-0173,Trim Motor assembly,Flight Controls,Westmere,23,4,19,16687.53
+P-FLC-0173,Trim Motor assembly,Flight Controls,Highridge,9,3,13,16687.53
+P-FLC-0173,Trim Motor assembly,Flight Controls,Lakeview,10,9,44,16687.53
+P-ENG-0174,Fuel Nozzle assembly,Engine,Northgate,2,5,44,597.39
+P-ENG-0174,Fuel Nozzle assembly,Engine,Eastfield,10,3,16,597.39
+P-ENG-0174,Fuel Nozzle assembly,Engine,Southport,18,2,8,597.39
+P-ENG-0174,Fuel Nozzle assembly,Engine,Westmere,18,3,13,597.39
+P-ENG-0174,Fuel Nozzle assembly,Engine,Highridge,15,5,33,597.39
+P-ENG-0174,Fuel Nozzle assembly,Engine,Lakeview,16,7,20,597.39
+P-HYD-0175,Pressure Filter assembly,Hydraulics,Northgate,12,3,14,5892.25
+P-HYD-0175,Pressure Filter assembly,Hydraulics,Eastfield,11,8,29,5892.25
+P-HYD-0175,Pressure Filter assembly,Hydraulics,Southport,11,2,24,5892.25
+P-HYD-0175,Pressure Filter assembly,Hydraulics,Westmere,24,3,31,5892.25
+P-HYD-0175,Pressure Filter assembly,Hydraulics,Highridge,9,7,32,5892.25
+P-HYD-0175,Pressure Filter assembly,Hydraulics,Lakeview,22,5,29,5892.25
+P-AVI-0176,Air Data Probe assembly,Avionics,Northgate,24,6,18,6006.3
+P-AVI-0176,Air Data Probe assembly,Avionics,Eastfield,0,8,6,6006.3
+P-AVI-0176,Air Data Probe assembly,Avionics,Southport,0,7,39,6006.3
+P-AVI-0176,Air Data Probe assembly,Avionics,Westmere,22,7,35,6006.3
+P-AVI-0176,Air Data Probe assembly,Avionics,Highridge,8,7,23,6006.3
+P-AVI-0176,Air Data Probe assembly,Avionics,Lakeview,24,5,16,6006.3
+P-LDG-0177,Wheel Hub assembly,Landing Gear,Northgate,7,2,8,9342.1
+P-LDG-0177,Wheel Hub assembly,Landing Gear,Eastfield,10,9,21,9342.1
+P-LDG-0177,Wheel Hub assembly,Landing Gear,Southport,4,9,13,9342.1
+P-LDG-0177,Wheel Hub assembly,Landing Gear,Westmere,24,9,27,9342.1
+P-LDG-0177,Wheel Hub assembly,Landing Gear,Highridge,20,5,8,9342.1
+P-LDG-0177,Wheel Hub assembly,Landing Gear,Lakeview,1,4,7,9342.1
+P-FUE-0178,Tank Sensor Probe assembly,Fuel,Northgate,1,9,41,4587.31
+P-FUE-0178,Tank Sensor Probe assembly,Fuel,Eastfield,3,4,18,4587.31
+P-FUE-0178,Tank Sensor Probe assembly,Fuel,Southport,7,2,36,4587.31
+P-FUE-0178,Tank Sensor Probe assembly,Fuel,Westmere,24,6,21,4587.31
+P-FUE-0178,Tank Sensor Probe assembly,Fuel,Highridge,23,6,21,4587.31
+P-FUE-0178,Tank Sensor Probe assembly,Fuel,Lakeview,20,3,23,4587.31
+P-FLC-0179,Flap Track assembly,Flight Controls,Northgate,13,4,31,10302.93
+P-FLC-0179,Flap Track assembly,Flight Controls,Eastfield,8,6,14,10302.93
+P-FLC-0179,Flap Track assembly,Flight Controls,Southport,12,8,31,10302.93
+P-FLC-0179,Flap Track assembly,Flight Controls,Westmere,20,5,9,10302.93
+P-FLC-0179,Flap Track assembly,Flight Controls,Highridge,3,5,37,10302.93
+P-FLC-0179,Flap Track assembly,Flight Controls,Lakeview,22,8,9,10302.93
+P-ENG-0180,Oil Pump assembly,Engine,Northgate,19,2,37,13756.6
+P-ENG-0180,Oil Pump assembly,Engine,Eastfield,18,7,30,13756.6
+P-ENG-0180,Oil Pump assembly,Engine,Southport,10,5,17,13756.6
+P-ENG-0180,Oil Pump assembly,Engine,Westmere,16,6,15,13756.6
+P-ENG-0180,Oil Pump assembly,Engine,Highridge,2,7,8,13756.6
+P-ENG-0180,Oil Pump assembly,Engine,Lakeview,6,5,16,13756.6
+P-HYD-0181,Actuator Seal assembly,Hydraulics,Northgate,24,7,29,8794.97
+P-HYD-0181,Actuator Seal assembly,Hydraulics,Eastfield,12,6,34,8794.97
+P-HYD-0181,Actuator Seal assembly,Hydraulics,Southport,23,9,9,8794.97
+P-HYD-0181,Actuator Seal assembly,Hydraulics,Westmere,6,9,18,8794.97
+P-HYD-0181,Actuator Seal assembly,Hydraulics,Highridge,6,8,37,8794.97
+P-HYD-0181,Actuator Seal assembly,Hydraulics,Lakeview,1,2,17,8794.97
+P-AVI-0182,Data Bus Coupler assembly,Avionics,Northgate,21,9,42,5679.69
+P-AVI-0182,Data Bus Coupler assembly,Avionics,Eastfield,22,8,30,5679.69
+P-AVI-0182,Data Bus Coupler assembly,Avionics,Southport,19,7,27,5679.69
+P-AVI-0182,Data Bus Coupler assembly,Avionics,Westmere,3,4,27,5679.69
+P-AVI-0182,Data Bus Coupler assembly,Avionics,Highridge,14,9,34,5679.69
+P-AVI-0182,Data Bus Coupler assembly,Avionics,Lakeview,4,5,29,5679.69
+P-LDG-0183,Nose Steering Unit assembly,Landing Gear,Northgate,9,4,36,14325.42
+P-LDG-0183,Nose Steering Unit assembly,Landing Gear,Eastfield,5,3,31,14325.42
+P-LDG-0183,Nose Steering Unit assembly,Landing Gear,Southport,1,9,42,14325.42
+P-LDG-0183,Nose Steering Unit assembly,Landing Gear,Westmere,14,4,9,14325.42
+P-LDG-0183,Nose Steering Unit assembly,Landing Gear,Highridge,17,6,28,14325.42
+P-LDG-0183,Nose Steering Unit assembly,Landing Gear,Lakeview,9,6,37,14325.42
+P-FUE-0184,Fuel Filter assembly,Fuel,Northgate,2,6,40,10267.07
+P-FUE-0184,Fuel Filter assembly,Fuel,Eastfield,3,4,44,10267.07
+P-FUE-0184,Fuel Filter assembly,Fuel,Southport,24,9,10,10267.07
+P-FUE-0184,Fuel Filter assembly,Fuel,Westmere,24,6,29,10267.07
+P-FUE-0184,Fuel Filter assembly,Fuel,Highridge,18,7,21,10267.07
+P-FUE-0184,Fuel Filter assembly,Fuel,Lakeview,19,9,10,10267.07
+P-FLC-0185,Trim Motor assembly,Flight Controls,Northgate,19,2,32,1916.96
+P-FLC-0185,Trim Motor assembly,Flight Controls,Eastfield,13,2,5,1916.96
+P-FLC-0185,Trim Motor assembly,Flight Controls,Southport,24,5,40,1916.96
+P-FLC-0185,Trim Motor assembly,Flight Controls,Westmere,8,3,44,1916.96
+P-FLC-0185,Trim Motor assembly,Flight Controls,Highridge,6,7,37,1916.96
+P-FLC-0185,Trim Motor assembly,Flight Controls,Lakeview,10,7,40,1916.96
+P-ENG-0186,Oil Filter assembly,Engine,Northgate,9,8,23,11250.34
+P-ENG-0186,Oil Filter assembly,Engine,Eastfield,10,9,34,11250.34
+P-ENG-0186,Oil Filter assembly,Engine,Southport,24,5,22,11250.34
+P-ENG-0186,Oil Filter assembly,Engine,Westmere,18,2,33,11250.34
+P-ENG-0186,Oil Filter assembly,Engine,Highridge,5,6,12,11250.34
+P-ENG-0186,Oil Filter assembly,Engine,Lakeview,0,7,14,11250.34
+P-HYD-0187,Actuator Seal assembly,Hydraulics,Northgate,12,4,12,14833.74
+P-HYD-0187,Actuator Seal assembly,Hydraulics,Eastfield,19,5,33,14833.74
+P-HYD-0187,Actuator Seal assembly,Hydraulics,Southport,23,8,33,14833.74
+P-HYD-0187,Actuator Seal assembly,Hydraulics,Westmere,23,9,5,14833.74
+P-HYD-0187,Actuator Seal assembly,Hydraulics,Highridge,0,6,43,14833.74
+P-HYD-0187,Actuator Seal assembly,Hydraulics,Lakeview,14,4,5,14833.74
+P-AVI-0188,Data Bus Coupler assembly,Avionics,Northgate,24,9,24,8547.21
+P-AVI-0188,Data Bus Coupler assembly,Avionics,Eastfield,6,7,35,8547.21
+P-AVI-0188,Data Bus Coupler assembly,Avionics,Southport,9,9,18,8547.21
+P-AVI-0188,Data Bus Coupler assembly,Avionics,Westmere,23,4,30,8547.21
+P-AVI-0188,Data Bus Coupler assembly,Avionics,Highridge,20,2,5,8547.21
+P-AVI-0188,Data Bus Coupler assembly,Avionics,Lakeview,15,8,29,8547.21
+P-LDG-0189,Brake Assembly assembly,Landing Gear,Northgate,19,5,34,14325.8
+P-LDG-0189,Brake Assembly assembly,Landing Gear,Eastfield,24,7,25,14325.8
+P-LDG-0189,Brake Assembly assembly,Landing Gear,Southport,19,5,18,14325.8
+P-LDG-0189,Brake Assembly assembly,Landing Gear,Westmere,18,3,5,14325.8
+P-LDG-0189,Brake Assembly assembly,Landing Gear,Highridge,4,6,26,14325.8
+P-LDG-0189,Brake Assembly assembly,Landing Gear,Lakeview,7,8,25,14325.8
+P-FUE-0190,Crossfeed Valve assembly,Fuel,Northgate,1,7,36,13300.34
+P-FUE-0190,Crossfeed Valve assembly,Fuel,Eastfield,24,2,7,13300.34
+P-FUE-0190,Crossfeed Valve assembly,Fuel,Southport,18,2,30,13300.34
+P-FUE-0190,Crossfeed Valve assembly,Fuel,Westmere,17,4,30,13300.34
+P-FUE-0190,Crossfeed Valve assembly,Fuel,Highridge,20,6,21,13300.34
+P-FUE-0190,Crossfeed Valve assembly,Fuel,Lakeview,14,5,19,13300.34
+P-FLC-0191,Flap Track assembly,Flight Controls,Northgate,19,5,22,14227.82
+P-FLC-0191,Flap Track assembly,Flight Controls,Eastfield,2,4,40,14227.82
+P-FLC-0191,Flap Track assembly,Flight Controls,Southport,16,2,42,14227.82
+P-FLC-0191,Flap Track assembly,Flight Controls,Westmere,23,5,28,14227.82
+P-FLC-0191,Flap Track assembly,Flight Controls,Highridge,8,2,32,14227.82
+P-FLC-0191,Flap Track assembly,Flight Controls,Lakeview,5,9,34,14227.82
+P-ENG-0192,Fuel Nozzle assembly,Engine,Northgate,15,3,21,3570.08
+P-ENG-0192,Fuel Nozzle assembly,Engine,Eastfield,2,3,33,3570.08
+P-ENG-0192,Fuel Nozzle assembly,Engine,Southport,21,6,6,3570.08
+P-ENG-0192,Fuel Nozzle assembly,Engine,Westmere,11,6,21,3570.08
+P-ENG-0192,Fuel Nozzle assembly,Engine,Highridge,6,7,19,3570.08
+P-ENG-0192,Fuel Nozzle assembly,Engine,Lakeview,22,6,17,3570.08
+P-HYD-0193,Main Hydraulic Pump assembly,Hydraulics,Northgate,17,9,31,4690.29
+P-HYD-0193,Main Hydraulic Pump assembly,Hydraulics,Eastfield,8,4,24,4690.29
+P-HYD-0193,Main Hydraulic Pump assembly,Hydraulics,Southport,4,2,23,4690.29
+P-HYD-0193,Main Hydraulic Pump assembly,Hydraulics,Westmere,24,5,28,4690.29
+P-HYD-0193,Main Hydraulic Pump assembly,Hydraulics,Highridge,19,9,30,4690.29
+P-HYD-0193,Main Hydraulic Pump assembly,Hydraulics,Lakeview,9,5,44,4690.29
+P-AVI-0194,Radio Altimeter assembly,Avionics,Northgate,15,9,24,7817.37
+P-AVI-0194,Radio Altimeter assembly,Avionics,Eastfield,12,9,22,7817.37
+P-AVI-0194,Radio Altimeter assembly,Avionics,Southport,17,2,9,7817.37
+P-AVI-0194,Radio Altimeter assembly,Avionics,Westmere,4,9,41,7817.37
+P-AVI-0194,Radio Altimeter assembly,Avionics,Highridge,12,7,22,7817.37
+P-AVI-0194,Radio Altimeter assembly,Avionics,Lakeview,0,3,38,7817.37
+P-LDG-0195,Retraction Actuator assembly,Landing Gear,Northgate,24,7,37,4894.26
+P-LDG-0195,Retraction Actuator assembly,Landing Gear,Eastfield,6,7,41,4894.26
+P-LDG-0195,Retraction Actuator assembly,Landing Gear,Southport,15,9,7,4894.26
+P-LDG-0195,Retraction Actuator assembly,Landing Gear,Westmere,15,6,28,4894.26
+P-LDG-0195,Retraction Actuator assembly,Landing Gear,Highridge,5,5,7,4894.26
+P-LDG-0195,Retraction Actuator assembly,Landing Gear,Lakeview,2,3,9,4894.26
+P-FUE-0196,Boost Pump assembly,Fuel,Northgate,7,5,31,16793.63
+P-FUE-0196,Boost Pump assembly,Fuel,Eastfield,24,9,20,16793.63
+P-FUE-0196,Boost Pump assembly,Fuel,Southport,10,6,40,16793.63
+P-FUE-0196,Boost Pump assembly,Fuel,Westmere,17,9,5,16793.63
+P-FUE-0196,Boost Pump assembly,Fuel,Highridge,4,2,35,16793.63
+P-FUE-0196,Boost Pump assembly,Fuel,Lakeview,15,3,24,16793.63
+P-FLC-0197,Elevator Hinge assembly,Flight Controls,Northgate,16,8,24,1891.83
+P-FLC-0197,Elevator Hinge assembly,Flight Controls,Eastfield,24,7,40,1891.83
+P-FLC-0197,Elevator Hinge assembly,Flight Controls,Southport,6,9,11,1891.83
+P-FLC-0197,Elevator Hinge assembly,Flight Controls,Westmere,11,9,10,1891.83
+P-FLC-0197,Elevator Hinge assembly,Flight Controls,Highridge,21,8,16,1891.83
+P-FLC-0197,Elevator Hinge assembly,Flight Controls,Lakeview,9,2,37,1891.83
+P-ENG-0198,Oil Pump assembly,Engine,Northgate,0,8,24,14792.77
+P-ENG-0198,Oil Pump assembly,Engine,Eastfield,17,5,10,14792.77
+P-ENG-0198,Oil Pump assembly,Engine,Southport,19,6,16,14792.77
+P-ENG-0198,Oil Pump assembly,Engine,Westmere,0,8,9,14792.77
+P-ENG-0198,Oil Pump assembly,Engine,Highridge,23,6,6,14792.77
+P-ENG-0198,Oil Pump assembly,Engine,Lakeview,4,5,44,14792.77
+P-HYD-0199,Main Hydraulic Pump assembly,Hydraulics,Northgate,3,3,20,5334.14
+P-HYD-0199,Main Hydraulic Pump assembly,Hydraulics,Eastfield,9,3,38,5334.14
+P-HYD-0199,Main Hydraulic Pump assembly,Hydraulics,Southport,1,7,13,5334.14
+P-HYD-0199,Main Hydraulic Pump assembly,Hydraulics,Westmere,15,8,35,5334.14
+P-HYD-0199,Main Hydraulic Pump assembly,Hydraulics,Highridge,2,3,42,5334.14
+P-HYD-0199,Main Hydraulic Pump assembly,Hydraulics,Lakeview,11,4,9,5334.14
+P-AVI-0200,Data Bus Coupler assembly,Avionics,Northgate,6,2,23,5540.71
+P-AVI-0200,Data Bus Coupler assembly,Avionics,Eastfield,14,5,13,5540.71
+P-AVI-0200,Data Bus Coupler assembly,Avionics,Southport,24,8,16,5540.71
+P-AVI-0200,Data Bus Coupler assembly,Avionics,Westmere,15,9,18,5540.71
+P-AVI-0200,Data Bus Coupler assembly,Avionics,Highridge,12,4,12,5540.71
+P-AVI-0200,Data Bus Coupler assembly,Avionics,Lakeview,6,4,19,5540.71
+P-LDG-0201,Main Strut assembly,Landing Gear,Northgate,8,3,21,8584.97
+P-LDG-0201,Main Strut assembly,Landing Gear,Eastfield,14,6,23,8584.97
+P-LDG-0201,Main Strut assembly,Landing Gear,Southport,6,6,41,8584.97
+P-LDG-0201,Main Strut assembly,Landing Gear,Westmere,13,3,11,8584.97
+P-LDG-0201,Main Strut assembly,Landing Gear,Highridge,0,9,41,8584.97
+P-LDG-0201,Main Strut assembly,Landing Gear,Lakeview,14,2,21,8584.97
+P-FUE-0202,Crossfeed Valve assembly,Fuel,Northgate,17,9,24,17836.62
+P-FUE-0202,Crossfeed Valve assembly,Fuel,Eastfield,13,3,15,17836.62
+P-FUE-0202,Crossfeed Valve assembly,Fuel,Southport,6,2,18,17836.62
+P-FUE-0202,Crossfeed Valve assembly,Fuel,Westmere,17,9,13,17836.62
+P-FUE-0202,Crossfeed Valve assembly,Fuel,Highridge,15,6,23,17836.62
+P-FUE-0202,Crossfeed Valve assembly,Fuel,Lakeview,20,2,12,17836.62
+P-FLC-0203,Rudder Pedal Linkage assembly,Flight Controls,Northgate,23,4,32,4378.27
+P-FLC-0203,Rudder Pedal Linkage assembly,Flight Controls,Eastfield,21,6,33,4378.27
+P-FLC-0203,Rudder Pedal Linkage assembly,Flight Controls,Southport,20,3,14,4378.27
+P-FLC-0203,Rudder Pedal Linkage assembly,Flight Controls,Westmere,15,2,18,4378.27
+P-FLC-0203,Rudder Pedal Linkage assembly,Flight Controls,Highridge,20,9,27,4378.27
+P-FLC-0203,Rudder Pedal Linkage assembly,Flight Controls,Lakeview,13,8,18,4378.27
+P-ENG-0204,Turbine Disc assembly,Engine,Northgate,3,6,13,17201.7
+P-ENG-0204,Turbine Disc assembly,Engine,Eastfield,16,4,41,17201.7
+P-ENG-0204,Turbine Disc assembly,Engine,Southport,17,7,16,17201.7
+P-ENG-0204,Turbine Disc assembly,Engine,Westmere,21,8,16,17201.7
+P-ENG-0204,Turbine Disc assembly,Engine,Highridge,6,8,23,17201.7
+P-ENG-0204,Turbine Disc assembly,Engine,Lakeview,15,3,6,17201.7
+P-HYD-0205,Pressure Filter assembly,Hydraulics,Northgate,12,2,10,3896.63
+P-HYD-0205,Pressure Filter assembly,Hydraulics,Eastfield,2,8,33,3896.63
+P-HYD-0205,Pressure Filter assembly,Hydraulics,Southport,5,2,13,3896.63
+P-HYD-0205,Pressure Filter assembly,Hydraulics,Westmere,21,4,9,3896.63
+P-HYD-0205,Pressure Filter assembly,Hydraulics,Highridge,4,5,29,3896.63
+P-HYD-0205,Pressure Filter assembly,Hydraulics,Lakeview,8,4,41,3896.63
+P-AVI-0206,Data Bus Coupler assembly,Avionics,Northgate,18,3,32,4589.64
+P-AVI-0206,Data Bus Coupler assembly,Avionics,Eastfield,12,5,30,4589.64
+P-AVI-0206,Data Bus Coupler assembly,Avionics,Southport,6,6,44,4589.64
+P-AVI-0206,Data Bus Coupler assembly,Avionics,Westmere,24,9,38,4589.64
+P-AVI-0206,Data Bus Coupler assembly,Avionics,Highridge,8,4,5,4589.64
+P-AVI-0206,Data Bus Coupler assembly,Avionics,Lakeview,0,5,23,4589.64
+P-LDG-0207,Main Strut assembly,Landing Gear,Northgate,8,7,44,4693.54
+P-LDG-0207,Main Strut assembly,Landing Gear,Eastfield,19,5,32,4693.54
+P-LDG-0207,Main Strut assembly,Landing Gear,Southport,2,6,6,4693.54
+P-LDG-0207,Main Strut assembly,Landing Gear,Westmere,20,4,26,4693.54
+P-LDG-0207,Main Strut assembly,Landing Gear,Highridge,6,4,24,4693.54
+P-LDG-0207,Main Strut assembly,Landing Gear,Lakeview,0,5,40,4693.54
+P-FUE-0208,Crossfeed Valve assembly,Fuel,Northgate,13,6,7,17382.08
+P-FUE-0208,Crossfeed Valve assembly,Fuel,Eastfield,17,9,16,17382.08
+P-FUE-0208,Crossfeed Valve assembly,Fuel,Southport,0,8,14,17382.08
+P-FUE-0208,Crossfeed Valve assembly,Fuel,Westmere,17,7,33,17382.08
+P-FUE-0208,Crossfeed Valve assembly,Fuel,Highridge,21,2,19,17382.08
+P-FUE-0208,Crossfeed Valve assembly,Fuel,Lakeview,8,8,38,17382.08
+P-FLC-0209,Rudder Pedal Linkage assembly,Flight Controls,Northgate,12,8,27,9497.62
+P-FLC-0209,Rudder Pedal Linkage assembly,Flight Controls,Eastfield,13,5,21,9497.62
+P-FLC-0209,Rudder Pedal Linkage assembly,Flight Controls,Southport,22,8,18,9497.62
+P-FLC-0209,Rudder Pedal Linkage assembly,Flight Controls,Westmere,19,7,19,9497.62
+P-FLC-0209,Rudder Pedal Linkage assembly,Flight Controls,Highridge,2,6,14,9497.62
+P-FLC-0209,Rudder Pedal Linkage assembly,Flight Controls,Lakeview,23,2,38,9497.62
+P-ENG-0210,Compressor Blade Set assembly,Engine,Northgate,0,6,14,636.46
+P-ENG-0210,Compressor Blade Set assembly,Engine,Eastfield,20,4,38,636.46
+P-ENG-0210,Compressor Blade Set assembly,Engine,Southport,23,5,13,636.46
+P-ENG-0210,Compressor Blade Set assembly,Engine,Westmere,16,4,37,636.46
+P-ENG-0210,Compressor Blade Set assembly,Engine,Highridge,7,5,12,636.46
+P-ENG-0210,Compressor Blade Set assembly,Engine,Lakeview,23,7,6,636.46
+P-HYD-0211,Pressure Filter assembly,Hydraulics,Northgate,15,7,33,2287.32
+P-HYD-0211,Pressure Filter assembly,Hydraulics,Eastfield,11,9,19,2287.32
+P-HYD-0211,Pressure Filter assembly,Hydraulics,Southport,0,4,31,2287.32
+P-HYD-0211,Pressure Filter assembly,Hydraulics,Westmere,24,7,40,2287.32
+P-HYD-0211,Pressure Filter assembly,Hydraulics,Highridge,14,9,34,2287.32
+P-HYD-0211,Pressure Filter assembly,Hydraulics,Lakeview,10,7,41,2287.32
+P-AVI-0212,Radio Altimeter assembly,Avionics,Northgate,9,4,11,4461.38
+P-AVI-0212,Radio Altimeter assembly,Avionics,Eastfield,7,2,10,4461.38
+P-AVI-0212,Radio Altimeter assembly,Avionics,Southport,4,6,12,4461.38
+P-AVI-0212,Radio Altimeter assembly,Avionics,Westmere,20,9,39,4461.38
+P-AVI-0212,Radio Altimeter assembly,Avionics,Highridge,10,9,20,4461.38
+P-AVI-0212,Radio Altimeter assembly,Avionics,Lakeview,7,8,7,4461.38
+P-LDG-0213,Main Strut assembly,Landing Gear,Northgate,9,9,41,12143.84
+P-LDG-0213,Main Strut assembly,Landing Gear,Eastfield,14,6,23,12143.84
+P-LDG-0213,Main Strut assembly,Landing Gear,Southport,13,8,18,12143.84
+P-LDG-0213,Main Strut assembly,Landing Gear,Westmere,19,3,43,12143.84
+P-LDG-0213,Main Strut assembly,Landing Gear,Highridge,20,5,13,12143.84
+P-LDG-0213,Main Strut assembly,Landing Gear,Lakeview,19,5,9,12143.84
+P-FUE-0214,Tank Sensor Probe assembly,Fuel,Northgate,9,6,26,13760.57
+P-FUE-0214,Tank Sensor Probe assembly,Fuel,Eastfield,23,2,22,13760.57
+P-FUE-0214,Tank Sensor Probe assembly,Fuel,Southport,20,8,19,13760.57
+P-FUE-0214,Tank Sensor Probe assembly,Fuel,Westmere,20,9,26,13760.57
+P-FUE-0214,Tank Sensor Probe assembly,Fuel,Highridge,5,6,22,13760.57
+P-FUE-0214,Tank Sensor Probe assembly,Fuel,Lakeview,10,7,25,13760.57
+P-FLC-0215,Rudder Pedal Linkage assembly,Flight Controls,Northgate,8,5,17,6401.14
+P-FLC-0215,Rudder Pedal Linkage assembly,Flight Controls,Eastfield,1,3,40,6401.14
+P-FLC-0215,Rudder Pedal Linkage assembly,Flight Controls,Southport,8,6,37,6401.14
+P-FLC-0215,Rudder Pedal Linkage assembly,Flight Controls,Westmere,0,9,29,6401.14
+P-FLC-0215,Rudder Pedal Linkage assembly,Flight Controls,Highridge,6,4,24,6401.14
+P-FLC-0215,Rudder Pedal Linkage assembly,Flight Controls,Lakeview,3,9,14,6401.14
+P-ENG-0216,Oil Filter assembly,Engine,Northgate,18,3,43,3707.52
+P-ENG-0216,Oil Filter assembly,Engine,Eastfield,22,2,41,3707.52
+P-ENG-0216,Oil Filter assembly,Engine,Southport,4,9,36,3707.52
+P-ENG-0216,Oil Filter assembly,Engine,Westmere,6,2,5,3707.52
+P-ENG-0216,Oil Filter assembly,Engine,Highridge,16,4,42,3707.52
+P-ENG-0216,Oil Filter assembly,Engine,Lakeview,19,5,35,3707.52
+P-HYD-0217,Return Line Coupling assembly,Hydraulics,Northgate,13,5,27,9603.1
+P-HYD-0217,Return Line Coupling assembly,Hydraulics,Eastfield,21,6,29,9603.1
+P-HYD-0217,Return Line Coupling assembly,Hydraulics,Southport,1,8,22,9603.1
+P-HYD-0217,Return Line Coupling assembly,Hydraulics,Westmere,13,9,30,9603.1
+P-HYD-0217,Return Line Coupling assembly,Hydraulics,Highridge,11,3,29,9603.1
+P-HYD-0217,Return Line Coupling assembly,Hydraulics,Lakeview,6,8,17,9603.1
+P-AVI-0218,Radio Altimeter assembly,Avionics,Northgate,9,7,19,14332.21
+P-AVI-0218,Radio Altimeter assembly,Avionics,Eastfield,17,3,27,14332.21
+P-AVI-0218,Radio Altimeter assembly,Avionics,Southport,0,7,26,14332.21
+P-AVI-0218,Radio Altimeter assembly,Avionics,Westmere,1,4,6,14332.21
+P-AVI-0218,Radio Altimeter assembly,Avionics,Highridge,2,2,38,14332.21
+P-AVI-0218,Radio Altimeter assembly,Avionics,Lakeview,15,3,27,14332.21
+P-LDG-0219,Brake Assembly assembly,Landing Gear,Northgate,17,7,43,5730.33
+P-LDG-0219,Brake Assembly assembly,Landing Gear,Eastfield,10,6,39,5730.33
+P-LDG-0219,Brake Assembly assembly,Landing Gear,Southport,2,5,22,5730.33
+P-LDG-0219,Brake Assembly assembly,Landing Gear,Westmere,21,3,11,5730.33
+P-LDG-0219,Brake Assembly assembly,Landing Gear,Highridge,4,5,37,5730.33
+P-LDG-0219,Brake Assembly assembly,Landing Gear,Lakeview,6,6,21,5730.33
+P-FUE-0220,Boost Pump assembly,Fuel,Northgate,24,7,8,4708.5
+P-FUE-0220,Boost Pump assembly,Fuel,Eastfield,14,6,39,4708.5
+P-FUE-0220,Boost Pump assembly,Fuel,Southport,15,7,16,4708.5
+P-FUE-0220,Boost Pump assembly,Fuel,Westmere,1,2,32,4708.5
+P-FUE-0220,Boost Pump assembly,Fuel,Highridge,12,7,39,4708.5
+P-FUE-0220,Boost Pump assembly,Fuel,Lakeview,17,7,27,4708.5
+P-FLC-0221,Flap Track assembly,Flight Controls,Northgate,18,4,29,2742.32
+P-FLC-0221,Flap Track assembly,Flight Controls,Eastfield,0,2,12,2742.32
+P-FLC-0221,Flap Track assembly,Flight Controls,Southport,17,7,30,2742.32
+P-FLC-0221,Flap Track assembly,Flight Controls,Westmere,1,7,12,2742.32
+P-FLC-0221,Flap Track assembly,Flight Controls,Highridge,24,2,27,2742.32
+P-FLC-0221,Flap Track assembly,Flight Controls,Lakeview,2,4,17,2742.32
+P-ENG-0222,Oil Pump assembly,Engine,Northgate,22,3,21,14316.67
+P-ENG-0222,Oil Pump assembly,Engine,Eastfield,14,2,18,14316.67
+P-ENG-0222,Oil Pump assembly,Engine,Southport,21,6,17,14316.67
+P-ENG-0222,Oil Pump assembly,Engine,Westmere,9,9,25,14316.67
+P-ENG-0222,Oil Pump assembly,Engine,Highridge,18,7,16,14316.67
+P-ENG-0222,Oil Pump assembly,Engine,Lakeview,18,9,23,14316.67
+P-HYD-0223,Actuator Seal assembly,Hydraulics,Northgate,12,2,9,7954.16
+P-HYD-0223,Actuator Seal assembly,Hydraulics,Eastfield,2,2,11,7954.16
+P-HYD-0223,Actuator Seal assembly,Hydraulics,Southport,19,8,34,7954.16
+P-HYD-0223,Actuator Seal assembly,Hydraulics,Westmere,13,9,23,7954.16
+P-HYD-0223,Actuator Seal assembly,Hydraulics,Highridge,5,6,8,7954.16
+P-HYD-0223,Actuator Seal assembly,Hydraulics,Lakeview,22,3,14,7954.16
+P-AVI-0224,Air Data Probe assembly,Avionics,Northgate,24,2,9,16993.51
+P-AVI-0224,Air Data Probe assembly,Avionics,Eastfield,17,8,21,16993.51
+P-AVI-0224,Air Data Probe assembly,Avionics,Southport,5,2,6,16993.51
+P-AVI-0224,Air Data Probe assembly,Avionics,Westmere,4,6,28,16993.51
+P-AVI-0224,Air Data Probe assembly,Avionics,Highridge,9,2,10,16993.51
+P-AVI-0224,Air Data Probe assembly,Avionics,Lakeview,21,7,25,16993.51
+P-LDG-0225,Main Strut assembly,Landing Gear,Northgate,9,6,7,16577.69
+P-LDG-0225,Main Strut assembly,Landing Gear,Eastfield,13,7,42,16577.69
+P-LDG-0225,Main Strut assembly,Landing Gear,Southport,23,2,24,16577.69
+P-LDG-0225,Main Strut assembly,Landing Gear,Westmere,2,2,28,16577.69
+P-LDG-0225,Main Strut assembly,Landing Gear,Highridge,10,5,18,16577.69
+P-LDG-0225,Main Strut assembly,Landing Gear,Lakeview,18,4,31,16577.69
+P-FUE-0226,Fuel Line Clamp assembly,Fuel,Northgate,19,9,41,8795.07
+P-FUE-0226,Fuel Line Clamp assembly,Fuel,Eastfield,6,6,21,8795.07
+P-FUE-0226,Fuel Line Clamp assembly,Fuel,Southport,9,7,22,8795.07
+P-FUE-0226,Fuel Line Clamp assembly,Fuel,Westmere,15,4,22,8795.07
+P-FUE-0226,Fuel Line Clamp assembly,Fuel,Highridge,22,5,39,8795.07
+P-FUE-0226,Fuel Line Clamp assembly,Fuel,Lakeview,6,3,22,8795.07
+P-FLC-0227,Elevator Hinge assembly,Flight Controls,Northgate,16,4,36,11863.18
+P-FLC-0227,Elevator Hinge assembly,Flight Controls,Eastfield,7,7,7,11863.18
+P-FLC-0227,Elevator Hinge assembly,Flight Controls,Southport,19,9,21,11863.18
+P-FLC-0227,Elevator Hinge assembly,Flight Controls,Westmere,5,5,10,11863.18
+P-FLC-0227,Elevator Hinge assembly,Flight Controls,Highridge,10,2,22,11863.18
+P-FLC-0227,Elevator Hinge assembly,Flight Controls,Lakeview,3,6,30,11863.18
+P-ENG-0228,Main Bearing assembly,Engine,Northgate,18,3,7,6284.82
+P-ENG-0228,Main Bearing assembly,Engine,Eastfield,13,4,9,6284.82
+P-ENG-0228,Main Bearing assembly,Engine,Southport,5,6,5,6284.82
+P-ENG-0228,Main Bearing assembly,Engine,Westmere,20,9,11,6284.82
+P-ENG-0228,Main Bearing assembly,Engine,Highridge,15,2,24,6284.82
+P-ENG-0228,Main Bearing assembly,Engine,Lakeview,23,2,40,6284.82
+P-HYD-0229,Actuator Seal assembly,Hydraulics,Northgate,2,8,25,16444.03
+P-HYD-0229,Actuator Seal assembly,Hydraulics,Eastfield,5,3,5,16444.03
+P-HYD-0229,Actuator Seal assembly,Hydraulics,Southport,3,7,29,16444.03
+P-HYD-0229,Actuator Seal assembly,Hydraulics,Westmere,19,5,17,16444.03
+P-HYD-0229,Actuator Seal assembly,Hydraulics,Highridge,23,8,28,16444.03
+P-HYD-0229,Actuator Seal assembly,Hydraulics,Lakeview,19,7,15,16444.03
+P-AVI-0230,Flight Management Computer assembly,Avionics,Northgate,4,5,29,4361.96
+P-AVI-0230,Flight Management Computer assembly,Avionics,Eastfield,19,4,12,4361.96
+P-AVI-0230,Flight Management Computer assembly,Avionics,Southport,18,2,17,4361.96
+P-AVI-0230,Flight Management Computer assembly,Avionics,Westmere,14,7,5,4361.96
+P-AVI-0230,Flight Management Computer assembly,Avionics,Highridge,10,6,16,4361.96
+P-AVI-0230,Flight Management Computer assembly,Avionics,Lakeview,17,6,18,4361.96
+P-LDG-0231,Retraction Actuator assembly,Landing Gear,Northgate,18,5,33,13691.32
+P-LDG-0231,Retraction Actuator assembly,Landing Gear,Eastfield,20,9,31,13691.32
+P-LDG-0231,Retraction Actuator assembly,Landing Gear,Southport,2,3,25,13691.32
+P-LDG-0231,Retraction Actuator assembly,Landing Gear,Westmere,18,6,39,13691.32
+P-LDG-0231,Retraction Actuator assembly,Landing Gear,Highridge,23,4,36,13691.32
+P-LDG-0231,Retraction Actuator assembly,Landing Gear,Lakeview,0,9,17,13691.32
+P-FUE-0232,Tank Sensor Probe assembly,Fuel,Northgate,1,7,39,3583.59
+P-FUE-0232,Tank Sensor Probe assembly,Fuel,Eastfield,22,4,42,3583.59
+P-FUE-0232,Tank Sensor Probe assembly,Fuel,Southport,11,4,27,3583.59
+P-FUE-0232,Tank Sensor Probe assembly,Fuel,Westmere,8,7,27,3583.59
+P-FUE-0232,Tank Sensor Probe assembly,Fuel,Highridge,24,8,18,3583.59
+P-FUE-0232,Tank Sensor Probe assembly,Fuel,Lakeview,21,8,7,3583.59
+P-FLC-0233,Trim Motor assembly,Flight Controls,Northgate,6,8,35,5272.31
+P-FLC-0233,Trim Motor assembly,Flight Controls,Eastfield,14,5,43,5272.31
+P-FLC-0233,Trim Motor assembly,Flight Controls,Southport,5,5,18,5272.31
+P-FLC-0233,Trim Motor assembly,Flight Controls,Westmere,8,6,36,5272.31
+P-FLC-0233,Trim Motor assembly,Flight Controls,Highridge,15,5,21,5272.31
+P-FLC-0233,Trim Motor assembly,Flight Controls,Lakeview,3,2,22,5272.31
+P-ENG-0234,Main Bearing assembly,Engine,Northgate,17,2,5,822.2
+P-ENG-0234,Main Bearing assembly,Engine,Eastfield,24,7,17,822.2
+P-ENG-0234,Main Bearing assembly,Engine,Southport,2,8,29,822.2
+P-ENG-0234,Main Bearing assembly,Engine,Westmere,16,3,27,822.2
+P-ENG-0234,Main Bearing assembly,Engine,Highridge,12,4,19,822.2
+P-ENG-0234,Main Bearing assembly,Engine,Lakeview,10,2,39,822.2
+P-HYD-0235,Main Hydraulic Pump assembly,Hydraulics,Northgate,0,5,18,2905.62
+P-HYD-0235,Main Hydraulic Pump assembly,Hydraulics,Eastfield,7,8,8,2905.62
+P-HYD-0235,Main Hydraulic Pump assembly,Hydraulics,Southport,12,6,31,2905.62
+P-HYD-0235,Main Hydraulic Pump assembly,Hydraulics,Westmere,7,9,16,2905.62
+P-HYD-0235,Main Hydraulic Pump assembly,Hydraulics,Highridge,16,5,19,2905.62
+P-HYD-0235,Main Hydraulic Pump assembly,Hydraulics,Lakeview,20,6,16,2905.62
+P-AVI-0236,Inertial Measurement Unit assembly,Avionics,Northgate,22,3,24,6213.15
+P-AVI-0236,Inertial Measurement Unit assembly,Avionics,Eastfield,20,7,12,6213.15
+P-AVI-0236,Inertial Measurement Unit assembly,Avionics,Southport,3,5,29,6213.15
+P-AVI-0236,Inertial Measurement Unit assembly,Avionics,Westmere,3,3,39,6213.15
+P-AVI-0236,Inertial Measurement Unit assembly,Avionics,Highridge,8,8,41,6213.15
+P-AVI-0236,Inertial Measurement Unit assembly,Avionics,Lakeview,17,2,14,6213.15
+P-LDG-0237,Nose Steering Unit assembly,Landing Gear,Northgate,11,2,6,12117.15
+P-LDG-0237,Nose Steering Unit assembly,Landing Gear,Eastfield,4,7,20,12117.15
+P-LDG-0237,Nose Steering Unit assembly,Landing Gear,Southport,12,5,25,12117.15
+P-LDG-0237,Nose Steering Unit assembly,Landing Gear,Westmere,2,2,5,12117.15
+P-LDG-0237,Nose Steering Unit assembly,Landing Gear,Highridge,23,5,18,12117.15
+P-LDG-0237,Nose Steering Unit assembly,Landing Gear,Lakeview,14,2,43,12117.15
+P-FUE-0238,Fuel Filter assembly,Fuel,Northgate,12,5,43,6869.36
+P-FUE-0238,Fuel Filter assembly,Fuel,Eastfield,20,5,39,6869.36
+P-FUE-0238,Fuel Filter assembly,Fuel,Southport,13,5,37,6869.36
+P-FUE-0238,Fuel Filter assembly,Fuel,Westmere,6,4,31,6869.36
+P-FUE-0238,Fuel Filter assembly,Fuel,Highridge,17,6,34,6869.36
+P-FUE-0238,Fuel Filter assembly,Fuel,Lakeview,21,4,14,6869.36
+P-FLC-0239,Aileron Actuator assembly,Flight Controls,Northgate,12,2,23,15621.03
+P-FLC-0239,Aileron Actuator assembly,Flight Controls,Eastfield,21,4,14,15621.03
+P-FLC-0239,Aileron Actuator assembly,Flight Controls,Southport,1,5,42,15621.03
+P-FLC-0239,Aileron Actuator assembly,Flight Controls,Westmere,17,9,17,15621.03
+P-FLC-0239,Aileron Actuator assembly,Flight Controls,Highridge,10,8,20,15621.03
+P-FLC-0239,Aileron Actuator assembly,Flight Controls,Lakeview,17,4,23,15621.03
+P-ENG-0240,Main Bearing assembly,Engine,Northgate,14,3,33,4853.65
+P-ENG-0240,Main Bearing assembly,Engine,Eastfield,14,9,17,4853.65
+P-ENG-0240,Main Bearing assembly,Engine,Southport,11,8,12,4853.65
+P-ENG-0240,Main Bearing assembly,Engine,Westmere,0,4,31,4853.65
+P-ENG-0240,Main Bearing assembly,Engine,Highridge,1,9,24,4853.65
+P-ENG-0240,Main Bearing assembly,Engine,Lakeview,24,8,25,4853.65
+P-HYD-0241,Actuator Seal assembly,Hydraulics,Northgate,20,3,26,2608.96
+P-HYD-0241,Actuator Seal assembly,Hydraulics,Eastfield,10,2,42,2608.96
+P-HYD-0241,Actuator Seal assembly,Hydraulics,Southport,14,5,8,2608.96
+P-HYD-0241,Actuator Seal assembly,Hydraulics,Westmere,17,5,28,2608.96
+P-HYD-0241,Actuator Seal assembly,Hydraulics,Highridge,19,5,25,2608.96
+P-HYD-0241,Actuator Seal assembly,Hydraulics,Lakeview,15,7,34,2608.96
+P-AVI-0242,Radio Altimeter assembly,Avionics,Northgate,12,3,6,17536.84
+P-AVI-0242,Radio Altimeter assembly,Avionics,Eastfield,2,7,17,17536.84
+P-AVI-0242,Radio Altimeter assembly,Avionics,Southport,3,2,26,17536.84
+P-AVI-0242,Radio Altimeter assembly,Avionics,Westmere,2,8,18,17536.84
+P-AVI-0242,Radio Altimeter assembly,Avionics,Highridge,1,4,7,17536.84
+P-AVI-0242,Radio Altimeter assembly,Avionics,Lakeview,4,8,34,17536.84
+P-LDG-0243,Brake Assembly assembly,Landing Gear,Northgate,23,2,41,11933.47
+P-LDG-0243,Brake Assembly assembly,Landing Gear,Eastfield,16,6,13,11933.47
+P-LDG-0243,Brake Assembly assembly,Landing Gear,Southport,16,2,22,11933.47
+P-LDG-0243,Brake Assembly assembly,Landing Gear,Westmere,2,9,44,11933.47
+P-LDG-0243,Brake Assembly assembly,Landing Gear,Highridge,11,6,20,11933.47
+P-LDG-0243,Brake Assembly assembly,Landing Gear,Lakeview,14,5,22,11933.47
+P-FUE-0244,Fuel Line Clamp assembly,Fuel,Northgate,13,2,5,2299.94
+P-FUE-0244,Fuel Line Clamp assembly,Fuel,Eastfield,6,7,44,2299.94
+P-FUE-0244,Fuel Line Clamp assembly,Fuel,Southport,14,7,28,2299.94
+P-FUE-0244,Fuel Line Clamp assembly,Fuel,Westmere,7,7,30,2299.94
+P-FUE-0244,Fuel Line Clamp assembly,Fuel,Highridge,9,3,42,2299.94
+P-FUE-0244,Fuel Line Clamp assembly,Fuel,Lakeview,16,7,33,2299.94
+P-FLC-0245,Aileron Actuator assembly,Flight Controls,Northgate,19,7,36,12997.31
+P-FLC-0245,Aileron Actuator assembly,Flight Controls,Eastfield,19,8,24,12997.31
+P-FLC-0245,Aileron Actuator assembly,Flight Controls,Southport,19,5,40,12997.31
+P-FLC-0245,Aileron Actuator assembly,Flight Controls,Westmere,5,5,36,12997.31
+P-FLC-0245,Aileron Actuator assembly,Flight Controls,Highridge,3,4,23,12997.31
+P-FLC-0245,Aileron Actuator assembly,Flight Controls,Lakeview,18,6,16,12997.31
+P-ENG-0246,Turbine Disc assembly,Engine,Northgate,18,4,27,13033.88
+P-ENG-0246,Turbine Disc assembly,Engine,Eastfield,2,2,22,13033.88
+P-ENG-0246,Turbine Disc assembly,Engine,Southport,13,6,36,13033.88
+P-ENG-0246,Turbine Disc assembly,Engine,Westmere,5,5,43,13033.88
+P-ENG-0246,Turbine Disc assembly,Engine,Highridge,0,2,26,13033.88
+P-ENG-0246,Turbine Disc assembly,Engine,Lakeview,11,3,31,13033.88
+P-HYD-0247,Actuator Seal assembly,Hydraulics,Northgate,12,7,44,9933.84
+P-HYD-0247,Actuator Seal assembly,Hydraulics,Eastfield,2,6,10,9933.84
+P-HYD-0247,Actuator Seal assembly,Hydraulics,Southport,21,7,7,9933.84
+P-HYD-0247,Actuator Seal assembly,Hydraulics,Westmere,9,3,24,9933.84
+P-HYD-0247,Actuator Seal assembly,Hydraulics,Highridge,20,2,27,9933.84
+P-HYD-0247,Actuator Seal assembly,Hydraulics,Lakeview,19,5,5,9933.84
+P-AVI-0248,Radio Altimeter assembly,Avionics,Northgate,20,7,31,17767.03
+P-AVI-0248,Radio Altimeter assembly,Avionics,Eastfield,10,6,34,17767.03
+P-AVI-0248,Radio Altimeter assembly,Avionics,Southport,16,6,16,17767.03
+P-AVI-0248,Radio Altimeter assembly,Avionics,Westmere,10,5,29,17767.03
+P-AVI-0248,Radio Altimeter assembly,Avionics,Highridge,23,3,14,17767.03
+P-AVI-0248,Radio Altimeter assembly,Avionics,Lakeview,9,5,44,17767.03
+P-LDG-0249,Brake Assembly assembly,Landing Gear,Northgate,3,9,24,7489.59
+P-LDG-0249,Brake Assembly assembly,Landing Gear,Eastfield,6,4,41,7489.59
+P-LDG-0249,Brake Assembly assembly,Landing Gear,Southport,20,8,35,7489.59
+P-LDG-0249,Brake Assembly assembly,Landing Gear,Westmere,0,4,30,7489.59
+P-LDG-0249,Brake Assembly assembly,Landing Gear,Highridge,16,6,34,7489.59
+P-LDG-0249,Brake Assembly assembly,Landing Gear,Lakeview,23,3,13,7489.59
+P-FUE-0250,Tank Sensor Probe assembly,Fuel,Northgate,0,6,31,7132.59
+P-FUE-0250,Tank Sensor Probe assembly,Fuel,Eastfield,15,9,18,7132.59
+P-FUE-0250,Tank Sensor Probe assembly,Fuel,Southport,22,4,8,7132.59
+P-FUE-0250,Tank Sensor Probe assembly,Fuel,Westmere,24,2,17,7132.59
+P-FUE-0250,Tank Sensor Probe assembly,Fuel,Highridge,22,9,14,7132.59
+P-FUE-0250,Tank Sensor Probe assembly,Fuel,Lakeview,10,2,28,7132.59
+P-FLC-0251,Aileron Actuator assembly,Flight Controls,Northgate,1,2,11,17520.41
+P-FLC-0251,Aileron Actuator assembly,Flight Controls,Eastfield,20,7,38,17520.41
+P-FLC-0251,Aileron Actuator assembly,Flight Controls,Southport,8,6,19,17520.41
+P-FLC-0251,Aileron Actuator assembly,Flight Controls,Westmere,12,8,37,17520.41
+P-FLC-0251,Aileron Actuator assembly,Flight Controls,Highridge,2,6,42,17520.41
+P-FLC-0251,Aileron Actuator assembly,Flight Controls,Lakeview,16,4,31,17520.41
+P-ENG-0252,Main Bearing assembly,Engine,Northgate,22,8,30,4015.92
+P-ENG-0252,Main Bearing assembly,Engine,Eastfield,4,2,18,4015.92
+P-ENG-0252,Main Bearing assembly,Engine,Southport,3,4,9,4015.92
+P-ENG-0252,Main Bearing assembly,Engine,Westmere,7,4,5,4015.92
+P-ENG-0252,Main Bearing assembly,Engine,Highridge,17,8,15,4015.92
+P-ENG-0252,Main Bearing assembly,Engine,Lakeview,15,5,35,4015.92
+P-HYD-0253,Actuator Seal assembly,Hydraulics,Northgate,20,9,28,1194.49
+P-HYD-0253,Actuator Seal assembly,Hydraulics,Eastfield,10,3,20,1194.49
+P-HYD-0253,Actuator Seal assembly,Hydraulics,Southport,10,8,39,1194.49
+P-HYD-0253,Actuator Seal assembly,Hydraulics,Westmere,18,4,24,1194.49
+P-HYD-0253,Actuator Seal assembly,Hydraulics,Highridge,0,7,30,1194.49
+P-HYD-0253,Actuator Seal assembly,Hydraulics,Lakeview,17,3,6,1194.49
+P-AVI-0254,Radio Altimeter assembly,Avionics,Northgate,15,8,33,1180.03
+P-AVI-0254,Radio Altimeter assembly,Avionics,Eastfield,1,2,10,1180.03
+P-AVI-0254,Radio Altimeter assembly,Avionics,Southport,10,7,14,1180.03
+P-AVI-0254,Radio Altimeter assembly,Avionics,Westmere,21,7,30,1180.03
+P-AVI-0254,Radio Altimeter assembly,Avionics,Highridge,13,2,8,1180.03
+P-AVI-0254,Radio Altimeter assembly,Avionics,Lakeview,16,2,21,1180.03
+P-LDG-0255,Brake Assembly assembly,Landing Gear,Northgate,8,9,9,5012.71
+P-LDG-0255,Brake Assembly assembly,Landing Gear,Eastfield,10,5,35,5012.71
+P-LDG-0255,Brake Assembly assembly,Landing Gear,Southport,21,8,12,5012.71
+P-LDG-0255,Brake Assembly assembly,Landing Gear,Westmere,17,2,14,5012.71
+P-LDG-0255,Brake Assembly assembly,Landing Gear,Highridge,11,2,18,5012.71
+P-LDG-0255,Brake Assembly assembly,Landing Gear,Lakeview,4,9,19,5012.71
+P-FUE-0256,Crossfeed Valve assembly,Fuel,Northgate,5,5,9,10959.87
+P-FUE-0256,Crossfeed Valve assembly,Fuel,Eastfield,22,6,41,10959.87
+P-FUE-0256,Crossfeed Valve assembly,Fuel,Southport,21,9,19,10959.87
+P-FUE-0256,Crossfeed Valve assembly,Fuel,Westmere,11,6,24,10959.87
+P-FUE-0256,Crossfeed Valve assembly,Fuel,Highridge,10,7,34,10959.87
+P-FUE-0256,Crossfeed Valve assembly,Fuel,Lakeview,12,4,7,10959.87
+P-FLC-0257,Trim Motor assembly,Flight Controls,Northgate,1,8,10,7758.97
+P-FLC-0257,Trim Motor assembly,Flight Controls,Eastfield,23,5,30,7758.97
+P-FLC-0257,Trim Motor assembly,Flight Controls,Southport,15,6,44,7758.97
+P-FLC-0257,Trim Motor assembly,Flight Controls,Westmere,18,5,33,7758.97
+P-FLC-0257,Trim Motor assembly,Flight Controls,Highridge,0,6,43,7758.97
+P-FLC-0257,Trim Motor assembly,Flight Controls,Lakeview,10,8,6,7758.97
+P-ENG-0258,Turbine Disc assembly,Engine,Northgate,8,2,12,4987.02
+P-ENG-0258,Turbine Disc assembly,Engine,Eastfield,0,4,24,4987.02
+P-ENG-0258,Turbine Disc assembly,Engine,Southport,22,8,21,4987.02
+P-ENG-0258,Turbine Disc assembly,Engine,Westmere,24,6,44,4987.02
+P-ENG-0258,Turbine Disc assembly,Engine,Highridge,4,5,29,4987.02
+P-ENG-0258,Turbine Disc assembly,Engine,Lakeview,21,9,27,4987.02
+P-HYD-0259,Return Line Coupling assembly,Hydraulics,Northgate,11,5,41,4483.92
+P-HYD-0259,Return Line Coupling assembly,Hydraulics,Eastfield,24,8,44,4483.92
+P-HYD-0259,Return Line Coupling assembly,Hydraulics,Southport,8,2,15,4483.92
+P-HYD-0259,Return Line Coupling assembly,Hydraulics,Westmere,6,2,33,4483.92
+P-HYD-0259,Return Line Coupling assembly,Hydraulics,Highridge,21,6,10,4483.92
+P-HYD-0259,Return Line Coupling assembly,Hydraulics,Lakeview,12,6,6,4483.92
+P-AVI-0260,Inertial Measurement Unit assembly,Avionics,Northgate,10,4,12,2985.37
+P-AVI-0260,Inertial Measurement Unit assembly,Avionics,Eastfield,7,4,38,2985.37
+P-AVI-0260,Inertial Measurement Unit assembly,Avionics,Southport,11,3,25,2985.37
+P-AVI-0260,Inertial Measurement Unit assembly,Avionics,Westmere,14,3,37,2985.37
+P-AVI-0260,Inertial Measurement Unit assembly,Avionics,Highridge,22,5,44,2985.37
+P-AVI-0260,Inertial Measurement Unit assembly,Avionics,Lakeview,18,7,29,2985.37
+P-LDG-0261,Retraction Actuator assembly,Landing Gear,Northgate,3,9,20,14712.88
+P-LDG-0261,Retraction Actuator assembly,Landing Gear,Eastfield,24,9,38,14712.88
+P-LDG-0261,Retraction Actuator assembly,Landing Gear,Southport,9,3,38,14712.88
+P-LDG-0261,Retraction Actuator assembly,Landing Gear,Westmere,4,3,44,14712.88
+P-LDG-0261,Retraction Actuator assembly,Landing Gear,Highridge,6,4,14,14712.88
+P-LDG-0261,Retraction Actuator assembly,Landing Gear,Lakeview,16,6,38,14712.88
+P-FUE-0262,Tank Sensor Probe assembly,Fuel,Northgate,17,8,29,17100.58
+P-FUE-0262,Tank Sensor Probe assembly,Fuel,Eastfield,4,3,18,17100.58
+P-FUE-0262,Tank Sensor Probe assembly,Fuel,Southport,9,4,11,17100.58
+P-FUE-0262,Tank Sensor Probe assembly,Fuel,Westmere,21,8,12,17100.58
+P-FUE-0262,Tank Sensor Probe assembly,Fuel,Highridge,17,4,23,17100.58
+P-FUE-0262,Tank Sensor Probe assembly,Fuel,Lakeview,0,7,42,17100.58
+P-FLC-0263,Aileron Actuator assembly,Flight Controls,Northgate,19,2,28,5601.24
+P-FLC-0263,Aileron Actuator assembly,Flight Controls,Eastfield,10,5,30,5601.24
+P-FLC-0263,Aileron Actuator assembly,Flight Controls,Southport,3,7,27,5601.24
+P-FLC-0263,Aileron Actuator assembly,Flight Controls,Westmere,6,5,20,5601.24
+P-FLC-0263,Aileron Actuator assembly,Flight Controls,Highridge,20,3,25,5601.24
+P-FLC-0263,Aileron Actuator assembly,Flight Controls,Lakeview,22,7,31,5601.24
+P-ENG-0264,Fuel Nozzle assembly,Engine,Northgate,19,4,25,7504.44
+P-ENG-0264,Fuel Nozzle assembly,Engine,Eastfield,20,4,37,7504.44
+P-ENG-0264,Fuel Nozzle assembly,Engine,Southport,10,7,22,7504.44
+P-ENG-0264,Fuel Nozzle assembly,Engine,Westmere,8,8,5,7504.44
+P-ENG-0264,Fuel Nozzle assembly,Engine,Highridge,11,5,20,7504.44
+P-ENG-0264,Fuel Nozzle assembly,Engine,Lakeview,11,4,16,7504.44
+P-HYD-0265,Return Line Coupling assembly,Hydraulics,Northgate,15,3,24,7868.8
+P-HYD-0265,Return Line Coupling assembly,Hydraulics,Eastfield,19,3,23,7868.8
+P-HYD-0265,Return Line Coupling assembly,Hydraulics,Southport,0,3,18,7868.8
+P-HYD-0265,Return Line Coupling assembly,Hydraulics,Westmere,18,5,14,7868.8
+P-HYD-0265,Return Line Coupling assembly,Hydraulics,Highridge,12,5,23,7868.8
+P-HYD-0265,Return Line Coupling assembly,Hydraulics,Lakeview,23,8,11,7868.8
+P-AVI-0266,Data Bus Coupler assembly,Avionics,Northgate,12,3,11,7949.19
+P-AVI-0266,Data Bus Coupler assembly,Avionics,Eastfield,18,9,14,7949.19
+P-AVI-0266,Data Bus Coupler assembly,Avionics,Southport,9,6,26,7949.19
+P-AVI-0266,Data Bus Coupler assembly,Avionics,Westmere,16,6,9,7949.19
+P-AVI-0266,Data Bus Coupler assembly,Avionics,Highridge,18,5,38,7949.19
+P-AVI-0266,Data Bus Coupler assembly,Avionics,Lakeview,0,8,29,7949.19
+P-LDG-0267,Main Strut assembly,Landing Gear,Northgate,5,3,34,612.84
+P-LDG-0267,Main Strut assembly,Landing Gear,Eastfield,13,9,27,612.84
+P-LDG-0267,Main Strut assembly,Landing Gear,Southport,0,7,16,612.84
+P-LDG-0267,Main Strut assembly,Landing Gear,Westmere,24,4,15,612.84
+P-LDG-0267,Main Strut assembly,Landing Gear,Highridge,24,7,38,612.84
+P-LDG-0267,Main Strut assembly,Landing Gear,Lakeview,24,8,11,612.84
+P-FUE-0268,Crossfeed Valve assembly,Fuel,Northgate,16,4,8,17196.25
+P-FUE-0268,Crossfeed Valve assembly,Fuel,Eastfield,15,8,34,17196.25
+P-FUE-0268,Crossfeed Valve assembly,Fuel,Southport,5,5,20,17196.25
+P-FUE-0268,Crossfeed Valve assembly,Fuel,Westmere,4,6,15,17196.25
+P-FUE-0268,Crossfeed Valve assembly,Fuel,Highridge,11,7,15,17196.25
+P-FUE-0268,Crossfeed Valve assembly,Fuel,Lakeview,22,4,19,17196.25
+P-FLC-0269,Rudder Pedal Linkage assembly,Flight Controls,Northgate,18,5,6,17131.37
+P-FLC-0269,Rudder Pedal Linkage assembly,Flight Controls,Eastfield,3,5,17,17131.37
+P-FLC-0269,Rudder Pedal Linkage assembly,Flight Controls,Southport,20,6,7,17131.37
+P-FLC-0269,Rudder Pedal Linkage assembly,Flight Controls,Westmere,0,2,13,17131.37
+P-FLC-0269,Rudder Pedal Linkage assembly,Flight Controls,Highridge,20,3,43,17131.37
+P-FLC-0269,Rudder Pedal Linkage assembly,Flight Controls,Lakeview,20,4,13,17131.37
+P-ENG-0270,Fuel Nozzle assembly,Engine,Northgate,12,6,6,11059.28
+P-ENG-0270,Fuel Nozzle assembly,Engine,Eastfield,23,8,10,11059.28
+P-ENG-0270,Fuel Nozzle assembly,Engine,Southport,0,4,7,11059.28
+P-ENG-0270,Fuel Nozzle assembly,Engine,Westmere,17,9,42,11059.28
+P-ENG-0270,Fuel Nozzle assembly,Engine,Highridge,1,6,29,11059.28
+P-ENG-0270,Fuel Nozzle assembly,Engine,Lakeview,8,3,20,11059.28
+P-HYD-0271,Accumulator assembly,Hydraulics,Northgate,13,4,11,12745.26
+P-HYD-0271,Accumulator assembly,Hydraulics,Eastfield,24,4,19,12745.26
+P-HYD-0271,Accumulator assembly,Hydraulics,Southport,13,3,12,12745.26
+P-HYD-0271,Accumulator assembly,Hydraulics,Westmere,4,3,41,12745.26
+P-HYD-0271,Accumulator assembly,Hydraulics,Highridge,16,9,12,12745.26
+P-HYD-0271,Accumulator assembly,Hydraulics,Lakeview,5,4,9,12745.26
+P-AVI-0272,Flight Management Computer assembly,Avionics,Northgate,18,4,43,6747.33
+P-AVI-0272,Flight Management Computer assembly,Avionics,Eastfield,7,9,24,6747.33
+P-AVI-0272,Flight Management Computer assembly,Avionics,Southport,16,7,36,6747.33
+P-AVI-0272,Flight Management Computer assembly,Avionics,Westmere,22,9,41,6747.33
+P-AVI-0272,Flight Management Computer assembly,Avionics,Highridge,11,2,42,6747.33
+P-AVI-0272,Flight Management Computer assembly,Avionics,Lakeview,3,4,42,6747.33
+P-LDG-0273,Brake Assembly assembly,Landing Gear,Northgate,18,6,28,4912.18
+P-LDG-0273,Brake Assembly assembly,Landing Gear,Eastfield,15,5,39,4912.18
+P-LDG-0273,Brake Assembly assembly,Landing Gear,Southport,19,5,16,4912.18
+P-LDG-0273,Brake Assembly assembly,Landing Gear,Westmere,17,5,30,4912.18
+P-LDG-0273,Brake Assembly assembly,Landing Gear,Highridge,4,6,36,4912.18
+P-LDG-0273,Brake Assembly assembly,Landing Gear,Lakeview,24,9,36,4912.18
+P-FUE-0274,Crossfeed Valve assembly,Fuel,Northgate,14,6,30,14938.8
+P-FUE-0274,Crossfeed Valve assembly,Fuel,Eastfield,11,2,35,14938.8
+P-FUE-0274,Crossfeed Valve assembly,Fuel,Southport,16,9,37,14938.8
+P-FUE-0274,Crossfeed Valve assembly,Fuel,Westmere,8,9,8,14938.8
+P-FUE-0274,Crossfeed Valve assembly,Fuel,Highridge,2,2,22,14938.8
+P-FUE-0274,Crossfeed Valve assembly,Fuel,Lakeview,22,3,18,14938.8
+P-FLC-0275,Flap Track assembly,Flight Controls,Northgate,3,9,26,2970.83
+P-FLC-0275,Flap Track assembly,Flight Controls,Eastfield,1,9,24,2970.83
+P-FLC-0275,Flap Track assembly,Flight Controls,Southport,8,3,37,2970.83
+P-FLC-0275,Flap Track assembly,Flight Controls,Westmere,20,8,24,2970.83
+P-FLC-0275,Flap Track assembly,Flight Controls,Highridge,17,7,32,2970.83
+P-FLC-0275,Flap Track assembly,Flight Controls,Lakeview,24,9,24,2970.83
+P-ENG-0276,Turbine Disc assembly,Engine,Northgate,0,3,26,8116.68
+P-ENG-0276,Turbine Disc assembly,Engine,Eastfield,15,7,26,8116.68
+P-ENG-0276,Turbine Disc assembly,Engine,Southport,3,4,13,8116.68
+P-ENG-0276,Turbine Disc assembly,Engine,Westmere,17,8,44,8116.68
+P-ENG-0276,Turbine Disc assembly,Engine,Highridge,14,2,33,8116.68
+P-ENG-0276,Turbine Disc assembly,Engine,Lakeview,24,5,28,8116.68
+P-HYD-0277,Main Hydraulic Pump assembly,Hydraulics,Northgate,19,6,31,8570.54
+P-HYD-0277,Main Hydraulic Pump assembly,Hydraulics,Eastfield,16,6,35,8570.54
+P-HYD-0277,Main Hydraulic Pump assembly,Hydraulics,Southport,1,3,15,8570.54
+P-HYD-0277,Main Hydraulic Pump assembly,Hydraulics,Westmere,5,6,26,8570.54
+P-HYD-0277,Main Hydraulic Pump assembly,Hydraulics,Highridge,10,6,12,8570.54
+P-HYD-0277,Main Hydraulic Pump assembly,Hydraulics,Lakeview,6,9,21,8570.54
+P-AVI-0278,Inertial Measurement Unit assembly,Avionics,Northgate,12,5,32,1548.79
+P-AVI-0278,Inertial Measurement Unit assembly,Avionics,Eastfield,16,9,23,1548.79
+P-AVI-0278,Inertial Measurement Unit assembly,Avionics,Southport,1,6,5,1548.79
+P-AVI-0278,Inertial Measurement Unit assembly,Avionics,Westmere,17,8,18,1548.79
+P-AVI-0278,Inertial Measurement Unit assembly,Avionics,Highridge,2,8,32,1548.79
+P-AVI-0278,Inertial Measurement Unit assembly,Avionics,Lakeview,11,2,20,1548.79
+P-LDG-0279,Retraction Actuator assembly,Landing Gear,Northgate,17,4,25,4278.49
+P-LDG-0279,Retraction Actuator assembly,Landing Gear,Eastfield,7,7,30,4278.49
+P-LDG-0279,Retraction Actuator assembly,Landing Gear,Southport,20,2,25,4278.49
+P-LDG-0279,Retraction Actuator assembly,Landing Gear,Westmere,17,2,44,4278.49
+P-LDG-0279,Retraction Actuator assembly,Landing Gear,Highridge,13,9,38,4278.49
+P-LDG-0279,Retraction Actuator assembly,Landing Gear,Lakeview,6,6,13,4278.49
+P-FUE-0280,Fuel Filter assembly,Fuel,Northgate,5,5,40,9307.11
+P-FUE-0280,Fuel Filter assembly,Fuel,Eastfield,9,8,34,9307.11
+P-FUE-0280,Fuel Filter assembly,Fuel,Southport,2,6,8,9307.11
+P-FUE-0280,Fuel Filter assembly,Fuel,Westmere,13,8,21,9307.11
+P-FUE-0280,Fuel Filter assembly,Fuel,Highridge,0,3,24,9307.11
+P-FUE-0280,Fuel Filter assembly,Fuel,Lakeview,24,9,17,9307.11
+P-FLC-0281,Elevator Hinge assembly,Flight Controls,Northgate,6,9,18,679.58
+P-FLC-0281,Elevator Hinge assembly,Flight Controls,Eastfield,0,3,40,679.58
+P-FLC-0281,Elevator Hinge assembly,Flight Controls,Southport,8,4,36,679.58
+P-FLC-0281,Elevator Hinge assembly,Flight Controls,Westmere,5,6,15,679.58
+P-FLC-0281,Elevator Hinge assembly,Flight Controls,Highridge,15,5,15,679.58
+P-FLC-0281,Elevator Hinge assembly,Flight Controls,Lakeview,23,6,26,679.58
+P-ENG-0282,Main Bearing assembly,Engine,Northgate,10,6,43,11735.49
+P-ENG-0282,Main Bearing assembly,Engine,Eastfield,1,8,11,11735.49
+P-ENG-0282,Main Bearing assembly,Engine,Southport,19,5,26,11735.49
+P-ENG-0282,Main Bearing assembly,Engine,Westmere,24,3,26,11735.49
+P-ENG-0282,Main Bearing assembly,Engine,Highridge,16,7,43,11735.49
+P-ENG-0282,Main Bearing assembly,Engine,Lakeview,16,4,43,11735.49
+P-HYD-0283,Main Hydraulic Pump assembly,Hydraulics,Northgate,22,4,10,157.48
+P-HYD-0283,Main Hydraulic Pump assembly,Hydraulics,Eastfield,8,6,31,157.48
+P-HYD-0283,Main Hydraulic Pump assembly,Hydraulics,Southport,13,9,22,157.48
+P-HYD-0283,Main Hydraulic Pump assembly,Hydraulics,Westmere,5,2,44,157.48
+P-HYD-0283,Main Hydraulic Pump assembly,Hydraulics,Highridge,21,4,35,157.48
+P-HYD-0283,Main Hydraulic Pump assembly,Hydraulics,Lakeview,15,4,17,157.48
+P-AVI-0284,Radio Altimeter assembly,Avionics,Northgate,12,8,30,4569.99
+P-AVI-0284,Radio Altimeter assembly,Avionics,Eastfield,8,3,29,4569.99
+P-AVI-0284,Radio Altimeter assembly,Avionics,Southport,3,8,21,4569.99
+P-AVI-0284,Radio Altimeter assembly,Avionics,Westmere,15,9,30,4569.99
+P-AVI-0284,Radio Altimeter assembly,Avionics,Highridge,8,6,43,4569.99
+P-AVI-0284,Radio Altimeter assembly,Avionics,Lakeview,7,2,23,4569.99
+P-LDG-0285,Wheel Hub assembly,Landing Gear,Northgate,4,5,33,3521.22
+P-LDG-0285,Wheel Hub assembly,Landing Gear,Eastfield,9,9,6,3521.22
+P-LDG-0285,Wheel Hub assembly,Landing Gear,Southport,23,8,9,3521.22
+P-LDG-0285,Wheel Hub assembly,Landing Gear,Westmere,23,5,40,3521.22
+P-LDG-0285,Wheel Hub assembly,Landing Gear,Highridge,16,2,19,3521.22
+P-LDG-0285,Wheel Hub assembly,Landing Gear,Lakeview,12,9,20,3521.22
+P-FUE-0286,Tank Sensor Probe assembly,Fuel,Northgate,11,3,21,9335.55
+P-FUE-0286,Tank Sensor Probe assembly,Fuel,Eastfield,9,7,19,9335.55
+P-FUE-0286,Tank Sensor Probe assembly,Fuel,Southport,21,2,9,9335.55
+P-FUE-0286,Tank Sensor Probe assembly,Fuel,Westmere,24,5,25,9335.55
+P-FUE-0286,Tank Sensor Probe assembly,Fuel,Highridge,1,2,14,9335.55
+P-FUE-0286,Tank Sensor Probe assembly,Fuel,Lakeview,3,4,19,9335.55
+P-FLC-0287,Elevator Hinge assembly,Flight Controls,Northgate,9,6,13,15584.12
+P-FLC-0287,Elevator Hinge assembly,Flight Controls,Eastfield,19,6,8,15584.12
+P-FLC-0287,Elevator Hinge assembly,Flight Controls,Southport,6,4,44,15584.12
+P-FLC-0287,Elevator Hinge assembly,Flight Controls,Westmere,4,8,35,15584.12
+P-FLC-0287,Elevator Hinge assembly,Flight Controls,Highridge,0,4,11,15584.12
+P-FLC-0287,Elevator Hinge assembly,Flight Controls,Lakeview,19,8,30,15584.12
+P-ENG-0288,Oil Filter assembly,Engine,Northgate,20,2,11,9943.71
+P-ENG-0288,Oil Filter assembly,Engine,Eastfield,13,4,21,9943.71
+P-ENG-0288,Oil Filter assembly,Engine,Southport,3,4,12,9943.71
+P-ENG-0288,Oil Filter assembly,Engine,Westmere,0,4,5,9943.71
+P-ENG-0288,Oil Filter assembly,Engine,Highridge,9,8,31,9943.71
+P-ENG-0288,Oil Filter assembly,Engine,Lakeview,6,5,43,9943.71
+P-HYD-0289,Main Hydraulic Pump assembly,Hydraulics,Northgate,5,6,38,4149.73
+P-HYD-0289,Main Hydraulic Pump assembly,Hydraulics,Eastfield,10,5,14,4149.73
+P-HYD-0289,Main Hydraulic Pump assembly,Hydraulics,Southport,16,4,25,4149.73
+P-HYD-0289,Main Hydraulic Pump assembly,Hydraulics,Westmere,15,9,32,4149.73
+P-HYD-0289,Main Hydraulic Pump assembly,Hydraulics,Highridge,15,5,20,4149.73
+P-HYD-0289,Main Hydraulic Pump assembly,Hydraulics,Lakeview,24,5,27,4149.73
+P-AVI-0290,Data Bus Coupler assembly,Avionics,Northgate,22,5,17,670.25
+P-AVI-0290,Data Bus Coupler assembly,Avionics,Eastfield,15,7,10,670.25
+P-AVI-0290,Data Bus Coupler assembly,Avionics,Southport,5,5,39,670.25
+P-AVI-0290,Data Bus Coupler assembly,Avionics,Westmere,13,3,14,670.25
+P-AVI-0290,Data Bus Coupler assembly,Avionics,Highridge,3,8,40,670.25
+P-AVI-0290,Data Bus Coupler assembly,Avionics,Lakeview,12,5,9,670.25
+P-LDG-0291,Brake Assembly assembly,Landing Gear,Northgate,7,6,10,3023.3
+P-LDG-0291,Brake Assembly assembly,Landing Gear,Eastfield,2,5,5,3023.3
+P-LDG-0291,Brake Assembly assembly,Landing Gear,Southport,24,9,7,3023.3
+P-LDG-0291,Brake Assembly assembly,Landing Gear,Westmere,11,8,33,3023.3
+P-LDG-0291,Brake Assembly assembly,Landing Gear,Highridge,6,5,21,3023.3
+P-LDG-0291,Brake Assembly assembly,Landing Gear,Lakeview,14,2,11,3023.3
+P-FUE-0292,Fuel Line Clamp assembly,Fuel,Northgate,12,5,5,5892.09
+P-FUE-0292,Fuel Line Clamp assembly,Fuel,Eastfield,13,6,26,5892.09
+P-FUE-0292,Fuel Line Clamp assembly,Fuel,Southport,22,7,7,5892.09
+P-FUE-0292,Fuel Line Clamp assembly,Fuel,Westmere,10,3,35,5892.09
+P-FUE-0292,Fuel Line Clamp assembly,Fuel,Highridge,8,6,13,5892.09
+P-FUE-0292,Fuel Line Clamp assembly,Fuel,Lakeview,14,4,32,5892.09
+P-FLC-0293,Elevator Hinge assembly,Flight Controls,Northgate,17,9,20,8246.35
+P-FLC-0293,Elevator Hinge assembly,Flight Controls,Eastfield,20,2,16,8246.35
+P-FLC-0293,Elevator Hinge assembly,Flight Controls,Southport,2,9,30,8246.35
+P-FLC-0293,Elevator Hinge assembly,Flight Controls,Westmere,12,4,42,8246.35
+P-FLC-0293,Elevator Hinge assembly,Flight Controls,Highridge,13,2,27,8246.35
+P-FLC-0293,Elevator Hinge assembly,Flight Controls,Lakeview,17,7,6,8246.35
+P-ENG-0294,Oil Filter assembly,Engine,Northgate,11,2,19,3677.75
+P-ENG-0294,Oil Filter assembly,Engine,Eastfield,9,5,28,3677.75
+P-ENG-0294,Oil Filter assembly,Engine,Southport,3,3,24,3677.75
+P-ENG-0294,Oil Filter assembly,Engine,Westmere,15,7,22,3677.75
+P-ENG-0294,Oil Filter assembly,Engine,Highridge,0,3,25,3677.75
+P-ENG-0294,Oil Filter assembly,Engine,Lakeview,10,5,32,3677.75
+P-HYD-0295,Main Hydraulic Pump assembly,Hydraulics,Northgate,23,4,19,548.48
+P-HYD-0295,Main Hydraulic Pump assembly,Hydraulics,Eastfield,15,6,40,548.48
+P-HYD-0295,Main Hydraulic Pump assembly,Hydraulics,Southport,22,6,8,548.48
+P-HYD-0295,Main Hydraulic Pump assembly,Hydraulics,Westmere,0,9,15,548.48
+P-HYD-0295,Main Hydraulic Pump assembly,Hydraulics,Highridge,17,9,43,548.48
+P-HYD-0295,Main Hydraulic Pump assembly,Hydraulics,Lakeview,23,3,23,548.48
+P-AVI-0296,Air Data Probe assembly,Avionics,Northgate,6,2,31,2110.06
+P-AVI-0296,Air Data Probe assembly,Avionics,Eastfield,15,8,19,2110.06
+P-AVI-0296,Air Data Probe assembly,Avionics,Southport,21,7,34,2110.06
+P-AVI-0296,Air Data Probe assembly,Avionics,Westmere,0,8,31,2110.06
+P-AVI-0296,Air Data Probe assembly,Avionics,Highridge,0,9,22,2110.06
+P-AVI-0296,Air Data Probe assembly,Avionics,Lakeview,15,4,39,2110.06
+P-LDG-0297,Main Strut assembly,Landing Gear,Northgate,0,7,24,3070.62
+P-LDG-0297,Main Strut assembly,Landing Gear,Eastfield,13,7,40,3070.62
+P-LDG-0297,Main Strut assembly,Landing Gear,Southport,20,7,41,3070.62
+P-LDG-0297,Main Strut assembly,Landing Gear,Westmere,16,3,6,3070.62
+P-LDG-0297,Main Strut assembly,Landing Gear,Highridge,3,7,6,3070.62
+P-LDG-0297,Main Strut assembly,Landing Gear,Lakeview,21,8,29,3070.62
+P-FUE-0298,Crossfeed Valve assembly,Fuel,Northgate,10,5,37,11823.02
+P-FUE-0298,Crossfeed Valve assembly,Fuel,Eastfield,11,7,16,11823.02
+P-FUE-0298,Crossfeed Valve assembly,Fuel,Southport,19,4,25,11823.02
+P-FUE-0298,Crossfeed Valve assembly,Fuel,Westmere,18,6,7,11823.02
+P-FUE-0298,Crossfeed Valve assembly,Fuel,Highridge,7,3,41,11823.02
+P-FUE-0298,Crossfeed Valve assembly,Fuel,Lakeview,24,3,27,11823.02
+P-FLC-0299,Flap Track assembly,Flight Controls,Northgate,9,9,23,16324.31
+P-FLC-0299,Flap Track assembly,Flight Controls,Eastfield,6,9,23,16324.31
+P-FLC-0299,Flap Track assembly,Flight Controls,Southport,21,4,44,16324.31
+P-FLC-0299,Flap Track assembly,Flight Controls,Westmere,1,6,34,16324.31
+P-FLC-0299,Flap Track assembly,Flight Controls,Highridge,18,4,36,16324.31
+P-FLC-0299,Flap Track assembly,Flight Controls,Lakeview,9,2,13,16324.31
+P-ENG-0300,Oil Pump assembly,Engine,Northgate,6,8,38,1892.59
+P-ENG-0300,Oil Pump assembly,Engine,Eastfield,23,8,39,1892.59
+P-ENG-0300,Oil Pump assembly,Engine,Southport,12,4,11,1892.59
+P-ENG-0300,Oil Pump assembly,Engine,Westmere,16,9,33,1892.59
+P-ENG-0300,Oil Pump assembly,Engine,Highridge,22,8,17,1892.59
+P-ENG-0300,Oil Pump assembly,Engine,Lakeview,1,8,37,1892.59
+P-HYD-0301,Return Line Coupling assembly,Hydraulics,Northgate,23,2,35,11220.04
+P-HYD-0301,Return Line Coupling assembly,Hydraulics,Eastfield,21,5,31,11220.04
+P-HYD-0301,Return Line Coupling assembly,Hydraulics,Southport,12,7,39,11220.04
+P-HYD-0301,Return Line Coupling assembly,Hydraulics,Westmere,18,2,8,11220.04
+P-HYD-0301,Return Line Coupling assembly,Hydraulics,Highridge,6,2,41,11220.04
+P-HYD-0301,Return Line Coupling assembly,Hydraulics,Lakeview,16,4,25,11220.04
+P-AVI-0302,Air Data Probe assembly,Avionics,Northgate,3,8,6,12153.84
+P-AVI-0302,Air Data Probe assembly,Avionics,Eastfield,17,8,28,12153.84
+P-AVI-0302,Air Data Probe assembly,Avionics,Southport,1,5,38,12153.84
+P-AVI-0302,Air Data Probe assembly,Avionics,Westmere,23,8,12,12153.84
+P-AVI-0302,Air Data Probe assembly,Avionics,Highridge,9,8,31,12153.84
+P-AVI-0302,Air Data Probe assembly,Avionics,Lakeview,14,4,6,12153.84
+P-LDG-0303,Brake Assembly assembly,Landing Gear,Northgate,13,4,13,1476.25
+P-LDG-0303,Brake Assembly assembly,Landing Gear,Eastfield,6,4,29,1476.25
+P-LDG-0303,Brake Assembly assembly,Landing Gear,Southport,7,8,35,1476.25
+P-LDG-0303,Brake Assembly assembly,Landing Gear,Westmere,5,2,32,1476.25
+P-LDG-0303,Brake Assembly assembly,Landing Gear,Highridge,8,8,8,1476.25
+P-LDG-0303,Brake Assembly assembly,Landing Gear,Lakeview,1,8,38,1476.25
+P-FUE-0304,Tank Sensor Probe assembly,Fuel,Northgate,2,2,36,3746.31
+P-FUE-0304,Tank Sensor Probe assembly,Fuel,Eastfield,9,4,40,3746.31
+P-FUE-0304,Tank Sensor Probe assembly,Fuel,Southport,9,9,8,3746.31
+P-FUE-0304,Tank Sensor Probe assembly,Fuel,Westmere,22,6,26,3746.31
+P-FUE-0304,Tank Sensor Probe assembly,Fuel,Highridge,21,8,39,3746.31
+P-FUE-0304,Tank Sensor Probe assembly,Fuel,Lakeview,19,5,21,3746.31
+P-FLC-0305,Elevator Hinge assembly,Flight Controls,Northgate,5,3,34,7919.1
+P-FLC-0305,Elevator Hinge assembly,Flight Controls,Eastfield,18,4,27,7919.1
+P-FLC-0305,Elevator Hinge assembly,Flight Controls,Southport,9,7,44,7919.1
+P-FLC-0305,Elevator Hinge assembly,Flight Controls,Westmere,13,4,7,7919.1
+P-FLC-0305,Elevator Hinge assembly,Flight Controls,Highridge,3,6,24,7919.1
+P-FLC-0305,Elevator Hinge assembly,Flight Controls,Lakeview,23,2,29,7919.1
+P-ENG-0306,Fuel Nozzle assembly,Engine,Northgate,22,9,30,11893.14
+P-ENG-0306,Fuel Nozzle assembly,Engine,Eastfield,13,8,30,11893.14
+P-ENG-0306,Fuel Nozzle assembly,Engine,Southport,14,9,8,11893.14
+P-ENG-0306,Fuel Nozzle assembly,Engine,Westmere,15,5,7,11893.14
+P-ENG-0306,Fuel Nozzle assembly,Engine,Highridge,13,5,19,11893.14
+P-ENG-0306,Fuel Nozzle assembly,Engine,Lakeview,7,8,6,11893.14
+P-HYD-0307,Actuator Seal assembly,Hydraulics,Northgate,20,7,36,6223.51
+P-HYD-0307,Actuator Seal assembly,Hydraulics,Eastfield,0,9,36,6223.51
+P-HYD-0307,Actuator Seal assembly,Hydraulics,Southport,16,2,18,6223.51
+P-HYD-0307,Actuator Seal assembly,Hydraulics,Westmere,9,6,24,6223.51
+P-HYD-0307,Actuator Seal assembly,Hydraulics,Highridge,6,8,24,6223.51
+P-HYD-0307,Actuator Seal assembly,Hydraulics,Lakeview,11,8,39,6223.51
+P-AVI-0308,Data Bus Coupler assembly,Avionics,Northgate,18,2,19,7010.46
+P-AVI-0308,Data Bus Coupler assembly,Avionics,Eastfield,1,2,34,7010.46
+P-AVI-0308,Data Bus Coupler assembly,Avionics,Southport,18,3,32,7010.46
+P-AVI-0308,Data Bus Coupler assembly,Avionics,Westmere,18,8,44,7010.46
+P-AVI-0308,Data Bus Coupler assembly,Avionics,Highridge,18,2,44,7010.46
+P-AVI-0308,Data Bus Coupler assembly,Avionics,Lakeview,15,7,28,7010.46
+P-LDG-0309,Wheel Hub assembly,Landing Gear,Northgate,6,9,44,11468.73
+P-LDG-0309,Wheel Hub assembly,Landing Gear,Eastfield,9,2,38,11468.73
+P-LDG-0309,Wheel Hub assembly,Landing Gear,Southport,24,9,10,11468.73
+P-LDG-0309,Wheel Hub assembly,Landing Gear,Westmere,7,6,25,11468.73
+P-LDG-0309,Wheel Hub assembly,Landing Gear,Highridge,13,8,21,11468.73
+P-LDG-0309,Wheel Hub assembly,Landing Gear,Lakeview,9,3,39,11468.73
+P-FUE-0310,Crossfeed Valve assembly,Fuel,Northgate,7,4,27,1950.34
+P-FUE-0310,Crossfeed Valve assembly,Fuel,Eastfield,6,4,25,1950.34
+P-FUE-0310,Crossfeed Valve assembly,Fuel,Southport,21,4,6,1950.34
+P-FUE-0310,Crossfeed Valve assembly,Fuel,Westmere,13,4,8,1950.34
+P-FUE-0310,Crossfeed Valve assembly,Fuel,Highridge,20,3,23,1950.34
+P-FUE-0310,Crossfeed Valve assembly,Fuel,Lakeview,21,9,40,1950.34
+P-FLC-0311,Aileron Actuator assembly,Flight Controls,Northgate,15,9,15,17379.37
+P-FLC-0311,Aileron Actuator assembly,Flight Controls,Eastfield,23,6,37,17379.37
+P-FLC-0311,Aileron Actuator assembly,Flight Controls,Southport,20,4,29,17379.37
+P-FLC-0311,Aileron Actuator assembly,Flight Controls,Westmere,18,5,17,17379.37
+P-FLC-0311,Aileron Actuator assembly,Flight Controls,Highridge,18,4,11,17379.37
+P-FLC-0311,Aileron Actuator assembly,Flight Controls,Lakeview,1,5,6,17379.37
+P-ENG-0312,Turbine Disc assembly,Engine,Northgate,10,7,7,14703.47
+P-ENG-0312,Turbine Disc assembly,Engine,Eastfield,6,4,18,14703.47
+P-ENG-0312,Turbine Disc assembly,Engine,Southport,18,2,27,14703.47
+P-ENG-0312,Turbine Disc assembly,Engine,Westmere,17,3,23,14703.47
+P-ENG-0312,Turbine Disc assembly,Engine,Highridge,13,6,10,14703.47
+P-ENG-0312,Turbine Disc assembly,Engine,Lakeview,11,6,20,14703.47
+P-HYD-0313,Actuator Seal assembly,Hydraulics,Northgate,7,4,40,1434.25
+P-HYD-0313,Actuator Seal assembly,Hydraulics,Eastfield,22,9,7,1434.25
+P-HYD-0313,Actuator Seal assembly,Hydraulics,Southport,22,2,22,1434.25
+P-HYD-0313,Actuator Seal assembly,Hydraulics,Westmere,0,3,27,1434.25
+P-HYD-0313,Actuator Seal assembly,Hydraulics,Highridge,7,4,22,1434.25
+P-HYD-0313,Actuator Seal assembly,Hydraulics,Lakeview,4,5,37,1434.25
+P-AVI-0314,Flight Management Computer assembly,Avionics,Northgate,4,3,23,8270.47
+P-AVI-0314,Flight Management Computer assembly,Avionics,Eastfield,18,8,12,8270.47
+P-AVI-0314,Flight Management Computer assembly,Avionics,Southport,23,9,43,8270.47
+P-AVI-0314,Flight Management Computer assembly,Avionics,Westmere,0,5,23,8270.47
+P-AVI-0314,Flight Management Computer assembly,Avionics,Highridge,22,5,16,8270.47
+P-AVI-0314,Flight Management Computer assembly,Avionics,Lakeview,20,7,35,8270.47
+P-LDG-0315,Wheel Hub assembly,Landing Gear,Northgate,6,8,44,11662.38
+P-LDG-0315,Wheel Hub assembly,Landing Gear,Eastfield,7,9,31,11662.38
+P-LDG-0315,Wheel Hub assembly,Landing Gear,Southport,24,6,22,11662.38
+P-LDG-0315,Wheel Hub assembly,Landing Gear,Westmere,14,9,40,11662.38
+P-LDG-0315,Wheel Hub assembly,Landing Gear,Highridge,9,8,10,11662.38
+P-LDG-0315,Wheel Hub assembly,Landing Gear,Lakeview,8,6,37,11662.38
+P-FUE-0316,Fuel Line Clamp assembly,Fuel,Northgate,7,4,39,17177.05
+P-FUE-0316,Fuel Line Clamp assembly,Fuel,Eastfield,15,7,28,17177.05
+P-FUE-0316,Fuel Line Clamp assembly,Fuel,Southport,6,4,5,17177.05
+P-FUE-0316,Fuel Line Clamp assembly,Fuel,Westmere,19,8,25,17177.05
+P-FUE-0316,Fuel Line Clamp assembly,Fuel,Highridge,3,4,36,17177.05
+P-FUE-0316,Fuel Line Clamp assembly,Fuel,Lakeview,6,2,7,17177.05
+P-FLC-0317,Flap Track assembly,Flight Controls,Northgate,3,3,16,15321.9
+P-FLC-0317,Flap Track assembly,Flight Controls,Eastfield,13,3,6,15321.9
+P-FLC-0317,Flap Track assembly,Flight Controls,Southport,5,9,33,15321.9
+P-FLC-0317,Flap Track assembly,Flight Controls,Westmere,17,8,20,15321.9
+P-FLC-0317,Flap Track assembly,Flight Controls,Highridge,0,4,40,15321.9
+P-FLC-0317,Flap Track assembly,Flight Controls,Lakeview,16,7,22,15321.9
+P-ENG-0318,Compressor Blade Set assembly,Engine,Northgate,14,7,44,10782.16
+P-ENG-0318,Compressor Blade Set assembly,Engine,Eastfield,11,5,26,10782.16
+P-ENG-0318,Compressor Blade Set assembly,Engine,Southport,16,8,11,10782.16
+P-ENG-0318,Compressor Blade Set assembly,Engine,Westmere,14,6,43,10782.16
+P-ENG-0318,Compressor Blade Set assembly,Engine,Highridge,16,3,40,10782.16
+P-ENG-0318,Compressor Blade Set assembly,Engine,Lakeview,1,2,32,10782.16
+P-HYD-0319,Pressure Filter assembly,Hydraulics,Northgate,16,3,12,9664.18
+P-HYD-0319,Pressure Filter assembly,Hydraulics,Eastfield,8,3,30,9664.18
+P-HYD-0319,Pressure Filter assembly,Hydraulics,Southport,17,6,28,9664.18
+P-HYD-0319,Pressure Filter assembly,Hydraulics,Westmere,19,4,38,9664.18
+P-HYD-0319,Pressure Filter assembly,Hydraulics,Highridge,24,9,34,9664.18
+P-HYD-0319,Pressure Filter assembly,Hydraulics,Lakeview,0,2,26,9664.18
+P-AVI-0320,Flight Management Computer assembly,Avionics,Northgate,8,8,7,11080.31
+P-AVI-0320,Flight Management Computer assembly,Avionics,Eastfield,9,6,27,11080.31
+P-AVI-0320,Flight Management Computer assembly,Avionics,Southport,16,3,41,11080.31
+P-AVI-0320,Flight Management Computer assembly,Avionics,Westmere,6,3,18,11080.31
+P-AVI-0320,Flight Management Computer assembly,Avionics,Highridge,9,4,33,11080.31
+P-AVI-0320,Flight Management Computer assembly,Avionics,Lakeview,13,3,13,11080.31
+P-LDG-0321,Main Strut assembly,Landing Gear,Northgate,20,8,38,10512.83
+P-LDG-0321,Main Strut assembly,Landing Gear,Eastfield,24,3,43,10512.83
+P-LDG-0321,Main Strut assembly,Landing Gear,Southport,12,8,42,10512.83
+P-LDG-0321,Main Strut assembly,Landing Gear,Westmere,8,4,41,10512.83
+P-LDG-0321,Main Strut assembly,Landing Gear,Highridge,9,9,19,10512.83
+P-LDG-0321,Main Strut assembly,Landing Gear,Lakeview,16,8,38,10512.83
+P-FUE-0322,Tank Sensor Probe assembly,Fuel,Northgate,7,5,30,15676.16
+P-FUE-0322,Tank Sensor Probe assembly,Fuel,Eastfield,23,8,30,15676.16
+P-FUE-0322,Tank Sensor Probe assembly,Fuel,Southport,7,7,32,15676.16
+P-FUE-0322,Tank Sensor Probe assembly,Fuel,Westmere,16,2,26,15676.16
+P-FUE-0322,Tank Sensor Probe assembly,Fuel,Highridge,5,7,12,15676.16
+P-FUE-0322,Tank Sensor Probe assembly,Fuel,Lakeview,7,8,32,15676.16
+P-FLC-0323,Rudder Pedal Linkage assembly,Flight Controls,Northgate,18,2,42,902.1
+P-FLC-0323,Rudder Pedal Linkage assembly,Flight Controls,Eastfield,5,3,35,902.1
+P-FLC-0323,Rudder Pedal Linkage assembly,Flight Controls,Southport,4,3,19,902.1
+P-FLC-0323,Rudder Pedal Linkage assembly,Flight Controls,Westmere,20,5,8,902.1
+P-FLC-0323,Rudder Pedal Linkage assembly,Flight Controls,Highridge,16,6,7,902.1
+P-FLC-0323,Rudder Pedal Linkage assembly,Flight Controls,Lakeview,2,4,10,902.1
+P-ENG-0324,Fuel Nozzle assembly,Engine,Northgate,14,8,44,4950.41
+P-ENG-0324,Fuel Nozzle assembly,Engine,Eastfield,11,2,44,4950.41
+P-ENG-0324,Fuel Nozzle assembly,Engine,Southport,20,9,41,4950.41
+P-ENG-0324,Fuel Nozzle assembly,Engine,Westmere,13,2,13,4950.41
+P-ENG-0324,Fuel Nozzle assembly,Engine,Highridge,19,2,44,4950.41
+P-ENG-0324,Fuel Nozzle assembly,Engine,Lakeview,24,4,14,4950.41
+P-HYD-0325,Actuator Seal assembly,Hydraulics,Northgate,5,7,25,9682.44
+P-HYD-0325,Actuator Seal assembly,Hydraulics,Eastfield,24,2,20,9682.44
+P-HYD-0325,Actuator Seal assembly,Hydraulics,Southport,13,6,18,9682.44
+P-HYD-0325,Actuator Seal assembly,Hydraulics,Westmere,4,7,22,9682.44
+P-HYD-0325,Actuator Seal assembly,Hydraulics,Highridge,2,7,24,9682.44
+P-HYD-0325,Actuator Seal assembly,Hydraulics,Lakeview,23,3,14,9682.44
+P-AVI-0326,Air Data Probe assembly,Avionics,Northgate,4,5,26,10388.33
+P-AVI-0326,Air Data Probe assembly,Avionics,Eastfield,10,9,35,10388.33
+P-AVI-0326,Air Data Probe assembly,Avionics,Southport,24,4,25,10388.33
+P-AVI-0326,Air Data Probe assembly,Avionics,Westmere,7,7,24,10388.33
+P-AVI-0326,Air Data Probe assembly,Avionics,Highridge,16,9,13,10388.33
+P-AVI-0326,Air Data Probe assembly,Avionics,Lakeview,21,2,44,10388.33
+P-LDG-0327,Retraction Actuator assembly,Landing Gear,Northgate,21,8,41,1454.6
+P-LDG-0327,Retraction Actuator assembly,Landing Gear,Eastfield,10,3,23,1454.6
+P-LDG-0327,Retraction Actuator assembly,Landing Gear,Southport,9,6,11,1454.6
+P-LDG-0327,Retraction Actuator assembly,Landing Gear,Westmere,4,4,11,1454.6
+P-LDG-0327,Retraction Actuator assembly,Landing Gear,Highridge,22,7,15,1454.6
+P-LDG-0327,Retraction Actuator assembly,Landing Gear,Lakeview,13,7,16,1454.6
+P-FUE-0328,Crossfeed Valve assembly,Fuel,Northgate,9,6,8,17602.17
+P-FUE-0328,Crossfeed Valve assembly,Fuel,Eastfield,1,7,19,17602.17
+P-FUE-0328,Crossfeed Valve assembly,Fuel,Southport,3,7,14,17602.17
+P-FUE-0328,Crossfeed Valve assembly,Fuel,Westmere,16,7,29,17602.17
+P-FUE-0328,Crossfeed Valve assembly,Fuel,Highridge,1,5,31,17602.17
+P-FUE-0328,Crossfeed Valve assembly,Fuel,Lakeview,3,5,21,17602.17
+P-FLC-0329,Trim Motor assembly,Flight Controls,Northgate,18,5,43,10166.11
+P-FLC-0329,Trim Motor assembly,Flight Controls,Eastfield,20,3,23,10166.11
+P-FLC-0329,Trim Motor assembly,Flight Controls,Southport,24,2,29,10166.11
+P-FLC-0329,Trim Motor assembly,Flight Controls,Westmere,2,7,6,10166.11
+P-FLC-0329,Trim Motor assembly,Flight Controls,Highridge,17,2,32,10166.11
+P-FLC-0329,Trim Motor assembly,Flight Controls,Lakeview,23,4,10,10166.11
+P-ENG-0330,Turbine Disc assembly,Engine,Northgate,23,2,10,4268.88
+P-ENG-0330,Turbine Disc assembly,Engine,Eastfield,7,8,43,4268.88
+P-ENG-0330,Turbine Disc assembly,Engine,Southport,8,5,35,4268.88
+P-ENG-0330,Turbine Disc assembly,Engine,Westmere,11,7,7,4268.88
+P-ENG-0330,Turbine Disc assembly,Engine,Highridge,8,6,10,4268.88
+P-ENG-0330,Turbine Disc assembly,Engine,Lakeview,22,5,16,4268.88
+P-HYD-0331,Accumulator assembly,Hydraulics,Northgate,0,7,11,17958.8
+P-HYD-0331,Accumulator assembly,Hydraulics,Eastfield,10,4,23,17958.8
+P-HYD-0331,Accumulator assembly,Hydraulics,Southport,13,6,15,17958.8
+P-HYD-0331,Accumulator assembly,Hydraulics,Westmere,20,7,29,17958.8
+P-HYD-0331,Accumulator assembly,Hydraulics,Highridge,4,9,6,17958.8
+P-HYD-0331,Accumulator assembly,Hydraulics,Lakeview,14,6,40,17958.8
+P-AVI-0332,Data Bus Coupler assembly,Avionics,Northgate,7,5,31,15347.18
+P-AVI-0332,Data Bus Coupler assembly,Avionics,Eastfield,2,9,44,15347.18
+P-AVI-0332,Data Bus Coupler assembly,Avionics,Southport,20,7,29,15347.18
+P-AVI-0332,Data Bus Coupler assembly,Avionics,Westmere,4,8,11,15347.18
+P-AVI-0332,Data Bus Coupler assembly,Avionics,Highridge,23,8,32,15347.18
+P-AVI-0332,Data Bus Coupler assembly,Avionics,Lakeview,7,7,41,15347.18
+P-LDG-0333,Nose Steering Unit assembly,Landing Gear,Northgate,7,5,37,8686.0
+P-LDG-0333,Nose Steering Unit assembly,Landing Gear,Eastfield,0,5,44,8686.0
+P-LDG-0333,Nose Steering Unit assembly,Landing Gear,Southport,5,8,9,8686.0
+P-LDG-0333,Nose Steering Unit assembly,Landing Gear,Westmere,9,7,42,8686.0
+P-LDG-0333,Nose Steering Unit assembly,Landing Gear,Highridge,1,3,33,8686.0
+P-LDG-0333,Nose Steering Unit assembly,Landing Gear,Lakeview,22,6,35,8686.0
+P-FUE-0334,Boost Pump assembly,Fuel,Northgate,21,3,35,17614.36
+P-FUE-0334,Boost Pump assembly,Fuel,Eastfield,1,5,42,17614.36
+P-FUE-0334,Boost Pump assembly,Fuel,Southport,20,8,32,17614.36
+P-FUE-0334,Boost Pump assembly,Fuel,Westmere,9,7,24,17614.36
+P-FUE-0334,Boost Pump assembly,Fuel,Highridge,4,2,9,17614.36
+P-FUE-0334,Boost Pump assembly,Fuel,Lakeview,21,3,8,17614.36
+P-FLC-0335,Trim Motor assembly,Flight Controls,Northgate,9,5,35,10155.39
+P-FLC-0335,Trim Motor assembly,Flight Controls,Eastfield,6,6,33,10155.39
+P-FLC-0335,Trim Motor assembly,Flight Controls,Southport,6,7,17,10155.39
+P-FLC-0335,Trim Motor assembly,Flight Controls,Westmere,0,2,32,10155.39
+P-FLC-0335,Trim Motor assembly,Flight Controls,Highridge,12,8,11,10155.39
+P-FLC-0335,Trim Motor assembly,Flight Controls,Lakeview,6,6,38,10155.39
+P-ENG-0336,Fuel Nozzle assembly,Engine,Northgate,10,7,41,4266.19
+P-ENG-0336,Fuel Nozzle assembly,Engine,Eastfield,8,2,32,4266.19
+P-ENG-0336,Fuel Nozzle assembly,Engine,Southport,9,3,19,4266.19
+P-ENG-0336,Fuel Nozzle assembly,Engine,Westmere,15,7,43,4266.19
+P-ENG-0336,Fuel Nozzle assembly,Engine,Highridge,13,9,32,4266.19
+P-ENG-0336,Fuel Nozzle assembly,Engine,Lakeview,3,9,23,4266.19
+P-HYD-0337,Main Hydraulic Pump assembly,Hydraulics,Northgate,20,5,31,2293.04
+P-HYD-0337,Main Hydraulic Pump assembly,Hydraulics,Eastfield,1,9,24,2293.04
+P-HYD-0337,Main Hydraulic Pump assembly,Hydraulics,Southport,16,2,40,2293.04
+P-HYD-0337,Main Hydraulic Pump assembly,Hydraulics,Westmere,7,5,20,2293.04
+P-HYD-0337,Main Hydraulic Pump assembly,Hydraulics,Highridge,23,8,44,2293.04
+P-HYD-0337,Main Hydraulic Pump assembly,Hydraulics,Lakeview,15,6,28,2293.04
+P-AVI-0338,Data Bus Coupler assembly,Avionics,Northgate,9,8,33,720.91
+P-AVI-0338,Data Bus Coupler assembly,Avionics,Eastfield,5,5,36,720.91
+P-AVI-0338,Data Bus Coupler assembly,Avionics,Southport,21,4,9,720.91
+P-AVI-0338,Data Bus Coupler assembly,Avionics,Westmere,22,6,38,720.91
+P-AVI-0338,Data Bus Coupler assembly,Avionics,Highridge,17,7,36,720.91
+P-AVI-0338,Data Bus Coupler assembly,Avionics,Lakeview,23,5,22,720.91
+P-LDG-0339,Main Strut assembly,Landing Gear,Northgate,10,7,41,1094.02
+P-LDG-0339,Main Strut assembly,Landing Gear,Eastfield,14,6,8,1094.02
+P-LDG-0339,Main Strut assembly,Landing Gear,Southport,12,2,5,1094.02
+P-LDG-0339,Main Strut assembly,Landing Gear,Westmere,23,9,43,1094.02
+P-LDG-0339,Main Strut assembly,Landing Gear,Highridge,3,2,32,1094.02
+P-LDG-0339,Main Strut assembly,Landing Gear,Lakeview,4,7,23,1094.02
+P-FUE-0340,Boost Pump assembly,Fuel,Northgate,19,8,30,6878.99
+P-FUE-0340,Boost Pump assembly,Fuel,Eastfield,24,6,44,6878.99
+P-FUE-0340,Boost Pump assembly,Fuel,Southport,9,7,16,6878.99
+P-FUE-0340,Boost Pump assembly,Fuel,Westmere,10,9,39,6878.99
+P-FUE-0340,Boost Pump assembly,Fuel,Highridge,16,3,12,6878.99
+P-FUE-0340,Boost Pump assembly,Fuel,Lakeview,18,4,22,6878.99
+P-FLC-0341,Elevator Hinge assembly,Flight Controls,Northgate,0,5,40,3734.31
+P-FLC-0341,Elevator Hinge assembly,Flight Controls,Eastfield,5,8,31,3734.31
+P-FLC-0341,Elevator Hinge assembly,Flight Controls,Southport,1,3,39,3734.31
+P-FLC-0341,Elevator Hinge assembly,Flight Controls,Westmere,15,2,14,3734.31
+P-FLC-0341,Elevator Hinge assembly,Flight Controls,Highridge,1,3,11,3734.31
+P-FLC-0341,Elevator Hinge assembly,Flight Controls,Lakeview,24,5,34,3734.31
+P-ENG-0342,Turbine Disc assembly,Engine,Northgate,6,7,33,6804.67
+P-ENG-0342,Turbine Disc assembly,Engine,Eastfield,10,7,23,6804.67
+P-ENG-0342,Turbine Disc assembly,Engine,Southport,20,6,12,6804.67
+P-ENG-0342,Turbine Disc assembly,Engine,Westmere,18,6,16,6804.67
+P-ENG-0342,Turbine Disc assembly,Engine,Highridge,23,5,17,6804.67
+P-ENG-0342,Turbine Disc assembly,Engine,Lakeview,10,4,18,6804.67
+P-HYD-0343,Main Hydraulic Pump assembly,Hydraulics,Northgate,15,8,18,12045.03
+P-HYD-0343,Main Hydraulic Pump assembly,Hydraulics,Eastfield,7,6,21,12045.03
+P-HYD-0343,Main Hydraulic Pump assembly,Hydraulics,Southport,10,3,29,12045.03
+P-HYD-0343,Main Hydraulic Pump assembly,Hydraulics,Westmere,14,3,5,12045.03
+P-HYD-0343,Main Hydraulic Pump assembly,Hydraulics,Highridge,15,8,20,12045.03
+P-HYD-0343,Main Hydraulic Pump assembly,Hydraulics,Lakeview,7,9,40,12045.03
+P-AVI-0344,Data Bus Coupler assembly,Avionics,Northgate,23,9,44,15686.49
+P-AVI-0344,Data Bus Coupler assembly,Avionics,Eastfield,13,5,38,15686.49
+P-AVI-0344,Data Bus Coupler assembly,Avionics,Southport,9,7,22,15686.49
+P-AVI-0344,Data Bus Coupler assembly,Avionics,Westmere,19,6,5,15686.49
+P-AVI-0344,Data Bus Coupler assembly,Avionics,Highridge,24,7,31,15686.49
+P-AVI-0344,Data Bus Coupler assembly,Avionics,Lakeview,15,4,22,15686.49
+P-LDG-0345,Nose Steering Unit assembly,Landing Gear,Northgate,17,9,10,7731.09
+P-LDG-0345,Nose Steering Unit assembly,Landing Gear,Eastfield,19,8,10,7731.09
+P-LDG-0345,Nose Steering Unit assembly,Landing Gear,Southport,1,2,11,7731.09
+P-LDG-0345,Nose Steering Unit assembly,Landing Gear,Westmere,13,6,15,7731.09
+P-LDG-0345,Nose Steering Unit assembly,Landing Gear,Highridge,14,2,33,7731.09
+P-LDG-0345,Nose Steering Unit assembly,Landing Gear,Lakeview,8,2,17,7731.09
+P-FUE-0346,Crossfeed Valve assembly,Fuel,Northgate,14,6,28,14226.07
+P-FUE-0346,Crossfeed Valve assembly,Fuel,Eastfield,21,6,24,14226.07
+P-FUE-0346,Crossfeed Valve assembly,Fuel,Southport,6,5,17,14226.07
+P-FUE-0346,Crossfeed Valve assembly,Fuel,Westmere,2,8,19,14226.07
+P-FUE-0346,Crossfeed Valve assembly,Fuel,Highridge,4,7,18,14226.07
+P-FUE-0346,Crossfeed Valve assembly,Fuel,Lakeview,6,8,20,14226.07
+P-FLC-0347,Rudder Pedal Linkage assembly,Flight Controls,Northgate,11,8,22,11961.86
+P-FLC-0347,Rudder Pedal Linkage assembly,Flight Controls,Eastfield,4,5,15,11961.86
+P-FLC-0347,Rudder Pedal Linkage assembly,Flight Controls,Southport,1,7,9,11961.86
+P-FLC-0347,Rudder Pedal Linkage assembly,Flight Controls,Westmere,1,9,44,11961.86
+P-FLC-0347,Rudder Pedal Linkage assembly,Flight Controls,Highridge,18,2,20,11961.86
+P-FLC-0347,Rudder Pedal Linkage assembly,Flight Controls,Lakeview,16,8,23,11961.86
+P-ENG-0348,Main Bearing assembly,Engine,Northgate,20,3,43,12344.71
+P-ENG-0348,Main Bearing assembly,Engine,Eastfield,6,3,44,12344.71
+P-ENG-0348,Main Bearing assembly,Engine,Southport,20,9,43,12344.71
+P-ENG-0348,Main Bearing assembly,Engine,Westmere,14,3,40,12344.71
+P-ENG-0348,Main Bearing assembly,Engine,Highridge,21,3,29,12344.71
+P-ENG-0348,Main Bearing assembly,Engine,Lakeview,15,6,23,12344.71
+P-HYD-0349,Return Line Coupling assembly,Hydraulics,Northgate,4,3,5,17270.65
+P-HYD-0349,Return Line Coupling assembly,Hydraulics,Eastfield,9,7,6,17270.65
+P-HYD-0349,Return Line Coupling assembly,Hydraulics,Southport,6,3,11,17270.65
+P-HYD-0349,Return Line Coupling assembly,Hydraulics,Westmere,22,4,31,17270.65
+P-HYD-0349,Return Line Coupling assembly,Hydraulics,Highridge,14,2,21,17270.65
+P-HYD-0349,Return Line Coupling assembly,Hydraulics,Lakeview,22,9,40,17270.65
+P-AVI-0350,Inertial Measurement Unit assembly,Avionics,Northgate,0,3,28,3344.02
+P-AVI-0350,Inertial Measurement Unit assembly,Avionics,Eastfield,13,6,18,3344.02
+P-AVI-0350,Inertial Measurement Unit assembly,Avionics,Southport,20,8,29,3344.02
+P-AVI-0350,Inertial Measurement Unit assembly,Avionics,Westmere,7,2,13,3344.02
+P-AVI-0350,Inertial Measurement Unit assembly,Avionics,Highridge,5,6,14,3344.02
+P-AVI-0350,Inertial Measurement Unit assembly,Avionics,Lakeview,6,2,12,3344.02
+P-LDG-0351,Wheel Hub assembly,Landing Gear,Northgate,18,6,38,11109.87
+P-LDG-0351,Wheel Hub assembly,Landing Gear,Eastfield,18,4,43,11109.87
+P-LDG-0351,Wheel Hub assembly,Landing Gear,Southport,7,2,26,11109.87
+P-LDG-0351,Wheel Hub assembly,Landing Gear,Westmere,5,5,21,11109.87
+P-LDG-0351,Wheel Hub assembly,Landing Gear,Highridge,12,4,32,11109.87
+P-LDG-0351,Wheel Hub assembly,Landing Gear,Lakeview,17,4,10,11109.87
+P-FUE-0352,Fuel Filter assembly,Fuel,Northgate,5,8,43,3216.26
+P-FUE-0352,Fuel Filter assembly,Fuel,Eastfield,0,6,29,3216.26
+P-FUE-0352,Fuel Filter assembly,Fuel,Southport,21,8,40,3216.26
+P-FUE-0352,Fuel Filter assembly,Fuel,Westmere,5,4,29,3216.26
+P-FUE-0352,Fuel Filter assembly,Fuel,Highridge,18,4,14,3216.26
+P-FUE-0352,Fuel Filter assembly,Fuel,Lakeview,13,2,23,3216.26
+P-FLC-0353,Trim Motor assembly,Flight Controls,Northgate,7,2,34,17838.45
+P-FLC-0353,Trim Motor assembly,Flight Controls,Eastfield,16,5,25,17838.45
+P-FLC-0353,Trim Motor assembly,Flight Controls,Southport,15,3,8,17838.45
+P-FLC-0353,Trim Motor assembly,Flight Controls,Westmere,0,9,13,17838.45
+P-FLC-0353,Trim Motor assembly,Flight Controls,Highridge,23,2,31,17838.45
+P-FLC-0353,Trim Motor assembly,Flight Controls,Lakeview,12,7,20,17838.45
+P-ENG-0354,Oil Filter assembly,Engine,Northgate,17,2,22,12674.73
+P-ENG-0354,Oil Filter assembly,Engine,Eastfield,8,8,33,12674.73
+P-ENG-0354,Oil Filter assembly,Engine,Southport,6,5,28,12674.73
+P-ENG-0354,Oil Filter assembly,Engine,Westmere,7,9,32,12674.73
+P-ENG-0354,Oil Filter assembly,Engine,Highridge,12,7,6,12674.73
+P-ENG-0354,Oil Filter assembly,Engine,Lakeview,3,7,43,12674.73
+P-HYD-0355,Actuator Seal assembly,Hydraulics,Northgate,11,7,43,15015.92
+P-HYD-0355,Actuator Seal assembly,Hydraulics,Eastfield,9,9,27,15015.92
+P-HYD-0355,Actuator Seal assembly,Hydraulics,Southport,24,4,9,15015.92
+P-HYD-0355,Actuator Seal assembly,Hydraulics,Westmere,3,3,31,15015.92
+P-HYD-0355,Actuator Seal assembly,Hydraulics,Highridge,6,9,33,15015.92
+P-HYD-0355,Actuator Seal assembly,Hydraulics,Lakeview,17,8,20,15015.92
+P-AVI-0356,Flight Management Computer assembly,Avionics,Northgate,20,8,7,4730.32
+P-AVI-0356,Flight Management Computer assembly,Avionics,Eastfield,9,5,20,4730.32
+P-AVI-0356,Flight Management Computer assembly,Avionics,Southport,22,6,22,4730.32
+P-AVI-0356,Flight Management Computer assembly,Avionics,Westmere,1,2,33,4730.32
+P-AVI-0356,Flight Management Computer assembly,Avionics,Highridge,10,8,42,4730.32
+P-AVI-0356,Flight Management Computer assembly,Avionics,Lakeview,4,9,41,4730.32
+P-LDG-0357,Nose Steering Unit assembly,Landing Gear,Northgate,8,3,16,10443.69
+P-LDG-0357,Nose Steering Unit assembly,Landing Gear,Eastfield,16,2,12,10443.69
+P-LDG-0357,Nose Steering Unit assembly,Landing Gear,Southport,14,8,7,10443.69
+P-LDG-0357,Nose Steering Unit assembly,Landing Gear,Westmere,18,4,15,10443.69
+P-LDG-0357,Nose Steering Unit assembly,Landing Gear,Highridge,0,4,24,10443.69
+P-LDG-0357,Nose Steering Unit assembly,Landing Gear,Lakeview,21,4,44,10443.69
+P-FUE-0358,Fuel Filter assembly,Fuel,Northgate,21,4,10,9899.79
+P-FUE-0358,Fuel Filter assembly,Fuel,Eastfield,4,6,15,9899.79
+P-FUE-0358,Fuel Filter assembly,Fuel,Southport,9,5,21,9899.79
+P-FUE-0358,Fuel Filter assembly,Fuel,Westmere,16,9,27,9899.79
+P-FUE-0358,Fuel Filter assembly,Fuel,Highridge,24,5,22,9899.79
+P-FUE-0358,Fuel Filter assembly,Fuel,Lakeview,20,9,40,9899.79
+P-FLC-0359,Trim Motor assembly,Flight Controls,Northgate,21,3,13,12625.19
+P-FLC-0359,Trim Motor assembly,Flight Controls,Eastfield,10,3,40,12625.19
+P-FLC-0359,Trim Motor assembly,Flight Controls,Southport,17,2,33,12625.19
+P-FLC-0359,Trim Motor assembly,Flight Controls,Westmere,0,2,16,12625.19
+P-FLC-0359,Trim Motor assembly,Flight Controls,Highridge,8,3,23,12625.19
+P-FLC-0359,Trim Motor assembly,Flight Controls,Lakeview,13,9,21,12625.19
+P-ENG-0360,Turbine Disc assembly,Engine,Northgate,4,6,8,17182.15
+P-ENG-0360,Turbine Disc assembly,Engine,Eastfield,18,8,8,17182.15
+P-ENG-0360,Turbine Disc assembly,Engine,Southport,19,6,16,17182.15
+P-ENG-0360,Turbine Disc assembly,Engine,Westmere,1,3,43,17182.15
+P-ENG-0360,Turbine Disc assembly,Engine,Highridge,19,4,39,17182.15
+P-ENG-0360,Turbine Disc assembly,Engine,Lakeview,9,3,20,17182.15
+P-HYD-0361,Accumulator assembly,Hydraulics,Northgate,7,9,33,9341.68
+P-HYD-0361,Accumulator assembly,Hydraulics,Eastfield,23,4,10,9341.68
+P-HYD-0361,Accumulator assembly,Hydraulics,Southport,2,5,17,9341.68
+P-HYD-0361,Accumulator assembly,Hydraulics,Westmere,17,7,12,9341.68
+P-HYD-0361,Accumulator assembly,Hydraulics,Highridge,2,2,16,9341.68
+P-HYD-0361,Accumulator assembly,Hydraulics,Lakeview,6,9,36,9341.68
+P-AVI-0362,Radio Altimeter assembly,Avionics,Northgate,14,6,33,6576.15
+P-AVI-0362,Radio Altimeter assembly,Avionics,Eastfield,18,8,23,6576.15
+P-AVI-0362,Radio Altimeter assembly,Avionics,Southport,13,5,28,6576.15
+P-AVI-0362,Radio Altimeter assembly,Avionics,Westmere,12,9,22,6576.15
+P-AVI-0362,Radio Altimeter assembly,Avionics,Highridge,2,3,29,6576.15
+P-AVI-0362,Radio Altimeter assembly,Avionics,Lakeview,18,4,15,6576.15
+P-LDG-0363,Main Strut assembly,Landing Gear,Northgate,14,6,14,9070.23
+P-LDG-0363,Main Strut assembly,Landing Gear,Eastfield,19,7,43,9070.23
+P-LDG-0363,Main Strut assembly,Landing Gear,Southport,19,7,40,9070.23
+P-LDG-0363,Main Strut assembly,Landing Gear,Westmere,18,4,21,9070.23
+P-LDG-0363,Main Strut assembly,Landing Gear,Highridge,6,2,38,9070.23
+P-LDG-0363,Main Strut assembly,Landing Gear,Lakeview,14,4,31,9070.23
+P-FUE-0364,Fuel Line Clamp assembly,Fuel,Northgate,3,8,11,5443.58
+P-FUE-0364,Fuel Line Clamp assembly,Fuel,Eastfield,1,6,20,5443.58
+P-FUE-0364,Fuel Line Clamp assembly,Fuel,Southport,0,9,5,5443.58
+P-FUE-0364,Fuel Line Clamp assembly,Fuel,Westmere,10,2,11,5443.58
+P-FUE-0364,Fuel Line Clamp assembly,Fuel,Highridge,14,9,33,5443.58
+P-FUE-0364,Fuel Line Clamp assembly,Fuel,Lakeview,18,9,31,5443.58
+P-FLC-0365,Elevator Hinge assembly,Flight Controls,Northgate,18,7,43,10600.99
+P-FLC-0365,Elevator Hinge assembly,Flight Controls,Eastfield,17,2,38,10600.99
+P-FLC-0365,Elevator Hinge assembly,Flight Controls,Southport,22,5,41,10600.99
+P-FLC-0365,Elevator Hinge assembly,Flight Controls,Westmere,2,2,35,10600.99
+P-FLC-0365,Elevator Hinge assembly,Flight Controls,Highridge,6,4,29,10600.99
+P-FLC-0365,Elevator Hinge assembly,Flight Controls,Lakeview,12,5,20,10600.99
+P-ENG-0366,Fuel Nozzle assembly,Engine,Northgate,11,6,6,4580.26
+P-ENG-0366,Fuel Nozzle assembly,Engine,Eastfield,13,4,5,4580.26
+P-ENG-0366,Fuel Nozzle assembly,Engine,Southport,22,8,14,4580.26
+P-ENG-0366,Fuel Nozzle assembly,Engine,Westmere,3,5,16,4580.26
+P-ENG-0366,Fuel Nozzle assembly,Engine,Highridge,4,2,36,4580.26
+P-ENG-0366,Fuel Nozzle assembly,Engine,Lakeview,22,6,32,4580.26
+P-HYD-0367,Main Hydraulic Pump assembly,Hydraulics,Northgate,14,2,14,9902.13
+P-HYD-0367,Main Hydraulic Pump assembly,Hydraulics,Eastfield,7,7,32,9902.13
+P-HYD-0367,Main Hydraulic Pump assembly,Hydraulics,Southport,14,8,25,9902.13
+P-HYD-0367,Main Hydraulic Pump assembly,Hydraulics,Westmere,19,6,13,9902.13
+P-HYD-0367,Main Hydraulic Pump assembly,Hydraulics,Highridge,11,4,43,9902.13
+P-HYD-0367,Main Hydraulic Pump assembly,Hydraulics,Lakeview,0,8,41,9902.13
+P-AVI-0368,Flight Management Computer assembly,Avionics,Northgate,22,8,17,8441.18
+P-AVI-0368,Flight Management Computer assembly,Avionics,Eastfield,18,7,6,8441.18
+P-AVI-0368,Flight Management Computer assembly,Avionics,Southport,4,8,35,8441.18
+P-AVI-0368,Flight Management Computer assembly,Avionics,Westmere,11,8,27,8441.18
+P-AVI-0368,Flight Management Computer assembly,Avionics,Highridge,5,4,41,8441.18
+P-AVI-0368,Flight Management Computer assembly,Avionics,Lakeview,13,3,37,8441.18
+P-LDG-0369,Nose Steering Unit assembly,Landing Gear,Northgate,11,6,35,5333.41
+P-LDG-0369,Nose Steering Unit assembly,Landing Gear,Eastfield,4,8,13,5333.41
+P-LDG-0369,Nose Steering Unit assembly,Landing Gear,Southport,23,7,43,5333.41
+P-LDG-0369,Nose Steering Unit assembly,Landing Gear,Westmere,2,2,24,5333.41
+P-LDG-0369,Nose Steering Unit assembly,Landing Gear,Highridge,3,8,34,5333.41
+P-LDG-0369,Nose Steering Unit assembly,Landing Gear,Lakeview,10,6,27,5333.41
+P-FUE-0370,Crossfeed Valve assembly,Fuel,Northgate,9,6,28,10169.94
+P-FUE-0370,Crossfeed Valve assembly,Fuel,Eastfield,23,6,28,10169.94
+P-FUE-0370,Crossfeed Valve assembly,Fuel,Southport,22,6,23,10169.94
+P-FUE-0370,Crossfeed Valve assembly,Fuel,Westmere,21,9,8,10169.94
+P-FUE-0370,Crossfeed Valve assembly,Fuel,Highridge,7,5,11,10169.94
+P-FUE-0370,Crossfeed Valve assembly,Fuel,Lakeview,11,9,22,10169.94
+P-FLC-0371,Trim Motor assembly,Flight Controls,Northgate,4,5,42,8434.54
+P-FLC-0371,Trim Motor assembly,Flight Controls,Eastfield,2,2,8,8434.54
+P-FLC-0371,Trim Motor assembly,Flight Controls,Southport,18,6,25,8434.54
+P-FLC-0371,Trim Motor assembly,Flight Controls,Westmere,1,7,24,8434.54
+P-FLC-0371,Trim Motor assembly,Flight Controls,Highridge,16,7,25,8434.54
+P-FLC-0371,Trim Motor assembly,Flight Controls,Lakeview,6,8,16,8434.54
+P-ENG-0372,Main Bearing assembly,Engine,Northgate,23,3,19,16292.26
+P-ENG-0372,Main Bearing assembly,Engine,Eastfield,18,6,31,16292.26
+P-ENG-0372,Main Bearing assembly,Engine,Southport,11,8,5,16292.26
+P-ENG-0372,Main Bearing assembly,Engine,Westmere,5,5,34,16292.26
+P-ENG-0372,Main Bearing assembly,Engine,Highridge,12,3,23,16292.26
+P-ENG-0372,Main Bearing assembly,Engine,Lakeview,2,8,38,16292.26
+P-HYD-0373,Actuator Seal assembly,Hydraulics,Northgate,4,3,23,9499.01
+P-HYD-0373,Actuator Seal assembly,Hydraulics,Eastfield,21,2,39,9499.01
+P-HYD-0373,Actuator Seal assembly,Hydraulics,Southport,0,4,21,9499.01
+P-HYD-0373,Actuator Seal assembly,Hydraulics,Westmere,22,9,13,9499.01
+P-HYD-0373,Actuator Seal assembly,Hydraulics,Highridge,17,3,28,9499.01
+P-HYD-0373,Actuator Seal assembly,Hydraulics,Lakeview,10,2,26,9499.01
+P-AVI-0374,Inertial Measurement Unit assembly,Avionics,Northgate,16,3,42,7992.77
+P-AVI-0374,Inertial Measurement Unit assembly,Avionics,Eastfield,14,8,21,7992.77
+P-AVI-0374,Inertial Measurement Unit assembly,Avionics,Southport,18,5,30,7992.77
+P-AVI-0374,Inertial Measurement Unit assembly,Avionics,Westmere,15,9,15,7992.77
+P-AVI-0374,Inertial Measurement Unit assembly,Avionics,Highridge,5,6,39,7992.77
+P-AVI-0374,Inertial Measurement Unit assembly,Avionics,Lakeview,20,9,25,7992.77
+P-LDG-0375,Wheel Hub assembly,Landing Gear,Northgate,23,5,8,9236.9
+P-LDG-0375,Wheel Hub assembly,Landing Gear,Eastfield,11,9,31,9236.9
+P-LDG-0375,Wheel Hub assembly,Landing Gear,Southport,18,5,5,9236.9
+P-LDG-0375,Wheel Hub assembly,Landing Gear,Westmere,10,5,19,9236.9
+P-LDG-0375,Wheel Hub assembly,Landing Gear,Highridge,10,2,39,9236.9
+P-LDG-0375,Wheel Hub assembly,Landing Gear,Lakeview,15,5,26,9236.9
+P-FUE-0376,Boost Pump assembly,Fuel,Northgate,12,4,21,1601.39
+P-FUE-0376,Boost Pump assembly,Fuel,Eastfield,0,8,7,1601.39
+P-FUE-0376,Boost Pump assembly,Fuel,Southport,4,6,29,1601.39
+P-FUE-0376,Boost Pump assembly,Fuel,Westmere,14,4,15,1601.39
+P-FUE-0376,Boost Pump assembly,Fuel,Highridge,0,3,35,1601.39
+P-FUE-0376,Boost Pump assembly,Fuel,Lakeview,12,4,33,1601.39
+P-FLC-0377,Flap Track assembly,Flight Controls,Northgate,19,2,37,9488.21
+P-FLC-0377,Flap Track assembly,Flight Controls,Eastfield,8,2,33,9488.21
+P-FLC-0377,Flap Track assembly,Flight Controls,Southport,7,3,20,9488.21
+P-FLC-0377,Flap Track assembly,Flight Controls,Westmere,9,8,7,9488.21
+P-FLC-0377,Flap Track assembly,Flight Controls,Highridge,8,2,44,9488.21
+P-FLC-0377,Flap Track assembly,Flight Controls,Lakeview,23,7,29,9488.21
+P-ENG-0378,Turbine Disc assembly,Engine,Northgate,10,8,24,1258.43
+P-ENG-0378,Turbine Disc assembly,Engine,Eastfield,8,3,14,1258.43
+P-ENG-0378,Turbine Disc assembly,Engine,Southport,9,5,38,1258.43
+P-ENG-0378,Turbine Disc assembly,Engine,Westmere,5,5,33,1258.43
+P-ENG-0378,Turbine Disc assembly,Engine,Highridge,21,3,35,1258.43
+P-ENG-0378,Turbine Disc assembly,Engine,Lakeview,15,8,8,1258.43
+P-HYD-0379,Pressure Filter assembly,Hydraulics,Northgate,11,9,18,10490.01
+P-HYD-0379,Pressure Filter assembly,Hydraulics,Eastfield,14,5,17,10490.01
+P-HYD-0379,Pressure Filter assembly,Hydraulics,Southport,8,5,20,10490.01
+P-HYD-0379,Pressure Filter assembly,Hydraulics,Westmere,21,4,39,10490.01
+P-HYD-0379,Pressure Filter assembly,Hydraulics,Highridge,5,4,13,10490.01
+P-HYD-0379,Pressure Filter assembly,Hydraulics,Lakeview,5,8,36,10490.01
+P-AVI-0380,Radio Altimeter assembly,Avionics,Northgate,7,8,28,11100.98
+P-AVI-0380,Radio Altimeter assembly,Avionics,Eastfield,5,7,20,11100.98
+P-AVI-0380,Radio Altimeter assembly,Avionics,Southport,11,4,7,11100.98
+P-AVI-0380,Radio Altimeter assembly,Avionics,Westmere,10,7,28,11100.98
+P-AVI-0380,Radio Altimeter assembly,Avionics,Highridge,18,9,23,11100.98
+P-AVI-0380,Radio Altimeter assembly,Avionics,Lakeview,24,2,5,11100.98
+P-LDG-0381,Wheel Hub assembly,Landing Gear,Northgate,24,4,29,8963.3
+P-LDG-0381,Wheel Hub assembly,Landing Gear,Eastfield,3,3,9,8963.3
+P-LDG-0381,Wheel Hub assembly,Landing Gear,Southport,22,5,31,8963.3
+P-LDG-0381,Wheel Hub assembly,Landing Gear,Westmere,1,4,18,8963.3
+P-LDG-0381,Wheel Hub assembly,Landing Gear,Highridge,20,4,26,8963.3
+P-LDG-0381,Wheel Hub assembly,Landing Gear,Lakeview,11,4,8,8963.3
+P-FUE-0382,Boost Pump assembly,Fuel,Northgate,13,2,40,16847.12
+P-FUE-0382,Boost Pump assembly,Fuel,Eastfield,7,3,41,16847.12
+P-FUE-0382,Boost Pump assembly,Fuel,Southport,19,4,21,16847.12
+P-FUE-0382,Boost Pump assembly,Fuel,Westmere,4,4,7,16847.12
+P-FUE-0382,Boost Pump assembly,Fuel,Highridge,7,2,31,16847.12
+P-FUE-0382,Boost Pump assembly,Fuel,Lakeview,3,2,42,16847.12
+P-FLC-0383,Elevator Hinge assembly,Flight Controls,Northgate,17,2,42,10318.32
+P-FLC-0383,Elevator Hinge assembly,Flight Controls,Eastfield,15,2,18,10318.32
+P-FLC-0383,Elevator Hinge assembly,Flight Controls,Southport,0,9,35,10318.32
+P-FLC-0383,Elevator Hinge assembly,Flight Controls,Westmere,5,6,23,10318.32
+P-FLC-0383,Elevator Hinge assembly,Flight Controls,Highridge,12,8,7,10318.32
+P-FLC-0383,Elevator Hinge assembly,Flight Controls,Lakeview,14,5,23,10318.32
+P-ENG-0384,Compressor Blade Set assembly,Engine,Northgate,15,5,25,2169.84
+P-ENG-0384,Compressor Blade Set assembly,Engine,Eastfield,20,8,22,2169.84
+P-ENG-0384,Compressor Blade Set assembly,Engine,Southport,20,4,12,2169.84
+P-ENG-0384,Compressor Blade Set assembly,Engine,Westmere,12,7,26,2169.84
+P-ENG-0384,Compressor Blade Set assembly,Engine,Highridge,11,6,21,2169.84
+P-ENG-0384,Compressor Blade Set assembly,Engine,Lakeview,21,5,34,2169.84
+P-HYD-0385,Actuator Seal assembly,Hydraulics,Northgate,19,6,24,12026.18
+P-HYD-0385,Actuator Seal assembly,Hydraulics,Eastfield,15,2,29,12026.18
+P-HYD-0385,Actuator Seal assembly,Hydraulics,Southport,7,8,12,12026.18
+P-HYD-0385,Actuator Seal assembly,Hydraulics,Westmere,6,3,42,12026.18
+P-HYD-0385,Actuator Seal assembly,Hydraulics,Highridge,16,6,34,12026.18
+P-HYD-0385,Actuator Seal assembly,Hydraulics,Lakeview,20,3,17,12026.18
+P-AVI-0386,Data Bus Coupler assembly,Avionics,Northgate,13,5,5,1628.78
+P-AVI-0386,Data Bus Coupler assembly,Avionics,Eastfield,19,7,39,1628.78
+P-AVI-0386,Data Bus Coupler assembly,Avionics,Southport,24,9,44,1628.78
+P-AVI-0386,Data Bus Coupler assembly,Avionics,Westmere,9,6,10,1628.78
+P-AVI-0386,Data Bus Coupler assembly,Avionics,Highridge,10,6,44,1628.78
+P-AVI-0386,Data Bus Coupler assembly,Avionics,Lakeview,21,3,16,1628.78
+P-LDG-0387,Main Strut assembly,Landing Gear,Northgate,15,7,25,12406.44
+P-LDG-0387,Main Strut assembly,Landing Gear,Eastfield,13,2,31,12406.44
+P-LDG-0387,Main Strut assembly,Landing Gear,Southport,20,5,23,12406.44
+P-LDG-0387,Main Strut assembly,Landing Gear,Westmere,2,2,33,12406.44
+P-LDG-0387,Main Strut assembly,Landing Gear,Highridge,6,7,8,12406.44
+P-LDG-0387,Main Strut assembly,Landing Gear,Lakeview,6,8,14,12406.44
+P-FUE-0388,Tank Sensor Probe assembly,Fuel,Northgate,3,2,43,17953.75
+P-FUE-0388,Tank Sensor Probe assembly,Fuel,Eastfield,24,9,34,17953.75
+P-FUE-0388,Tank Sensor Probe assembly,Fuel,Southport,15,4,10,17953.75
+P-FUE-0388,Tank Sensor Probe assembly,Fuel,Westmere,5,3,31,17953.75
+P-FUE-0388,Tank Sensor Probe assembly,Fuel,Highridge,2,7,5,17953.75
+P-FUE-0388,Tank Sensor Probe assembly,Fuel,Lakeview,9,3,13,17953.75
+P-FLC-0389,Rudder Pedal Linkage assembly,Flight Controls,Northgate,22,4,18,5378.56
+P-FLC-0389,Rudder Pedal Linkage assembly,Flight Controls,Eastfield,14,5,11,5378.56
+P-FLC-0389,Rudder Pedal Linkage assembly,Flight Controls,Southport,24,5,31,5378.56
+P-FLC-0389,Rudder Pedal Linkage assembly,Flight Controls,Westmere,17,8,26,5378.56
+P-FLC-0389,Rudder Pedal Linkage assembly,Flight Controls,Highridge,19,5,43,5378.56
+P-FLC-0389,Rudder Pedal Linkage assembly,Flight Controls,Lakeview,17,9,35,5378.56
+P-ENG-0390,Oil Pump assembly,Engine,Northgate,19,2,44,17740.04
+P-ENG-0390,Oil Pump assembly,Engine,Eastfield,2,5,24,17740.04
+P-ENG-0390,Oil Pump assembly,Engine,Southport,20,6,17,17740.04
+P-ENG-0390,Oil Pump assembly,Engine,Westmere,19,9,5,17740.04
+P-ENG-0390,Oil Pump assembly,Engine,Highridge,4,5,25,17740.04
+P-ENG-0390,Oil Pump assembly,Engine,Lakeview,12,7,33,17740.04
+P-HYD-0391,Main Hydraulic Pump assembly,Hydraulics,Northgate,19,8,6,1629.62
+P-HYD-0391,Main Hydraulic Pump assembly,Hydraulics,Eastfield,9,7,24,1629.62
+P-HYD-0391,Main Hydraulic Pump assembly,Hydraulics,Southport,10,4,31,1629.62
+P-HYD-0391,Main Hydraulic Pump assembly,Hydraulics,Westmere,15,9,12,1629.62
+P-HYD-0391,Main Hydraulic Pump assembly,Hydraulics,Highridge,16,8,27,1629.62
+P-HYD-0391,Main Hydraulic Pump assembly,Hydraulics,Lakeview,19,4,38,1629.62
+P-AVI-0392,Radio Altimeter assembly,Avionics,Northgate,19,9,22,2804.4
+P-AVI-0392,Radio Altimeter assembly,Avionics,Eastfield,24,4,6,2804.4
+P-AVI-0392,Radio Altimeter assembly,Avionics,Southport,11,4,21,2804.4
+P-AVI-0392,Radio Altimeter assembly,Avionics,Westmere,23,9,5,2804.4
+P-AVI-0392,Radio Altimeter assembly,Avionics,Highridge,17,3,15,2804.4
+P-AVI-0392,Radio Altimeter assembly,Avionics,Lakeview,1,7,16,2804.4
+P-LDG-0393,Nose Steering Unit assembly,Landing Gear,Northgate,10,5,11,12380.83
+P-LDG-0393,Nose Steering Unit assembly,Landing Gear,Eastfield,19,8,20,12380.83
+P-LDG-0393,Nose Steering Unit assembly,Landing Gear,Southport,21,4,15,12380.83
+P-LDG-0393,Nose Steering Unit assembly,Landing Gear,Westmere,7,8,23,12380.83
+P-LDG-0393,Nose Steering Unit assembly,Landing Gear,Highridge,6,8,32,12380.83
+P-LDG-0393,Nose Steering Unit assembly,Landing Gear,Lakeview,7,7,15,12380.83
+P-FUE-0394,Fuel Line Clamp assembly,Fuel,Northgate,6,2,10,7603.16
+P-FUE-0394,Fuel Line Clamp assembly,Fuel,Eastfield,23,3,37,7603.16
+P-FUE-0394,Fuel Line Clamp assembly,Fuel,Southport,7,7,11,7603.16
+P-FUE-0394,Fuel Line Clamp assembly,Fuel,Westmere,14,3,23,7603.16
+P-FUE-0394,Fuel Line Clamp assembly,Fuel,Highridge,6,4,10,7603.16
+P-FUE-0394,Fuel Line Clamp assembly,Fuel,Lakeview,10,5,19,7603.16
+P-FLC-0395,Trim Motor assembly,Flight Controls,Northgate,13,9,44,5485.7
+P-FLC-0395,Trim Motor assembly,Flight Controls,Eastfield,6,7,31,5485.7
+P-FLC-0395,Trim Motor assembly,Flight Controls,Southport,5,5,42,5485.7
+P-FLC-0395,Trim Motor assembly,Flight Controls,Westmere,7,8,41,5485.7
+P-FLC-0395,Trim Motor assembly,Flight Controls,Highridge,14,9,27,5485.7
+P-FLC-0395,Trim Motor assembly,Flight Controls,Lakeview,12,4,39,5485.7
+P-ENG-0396,Oil Filter assembly,Engine,Northgate,15,8,18,14295.83
+P-ENG-0396,Oil Filter assembly,Engine,Eastfield,22,9,40,14295.83
+P-ENG-0396,Oil Filter assembly,Engine,Southport,14,7,40,14295.83
+P-ENG-0396,Oil Filter assembly,Engine,Westmere,8,4,34,14295.83
+P-ENG-0396,Oil Filter assembly,Engine,Highridge,24,8,8,14295.83
+P-ENG-0396,Oil Filter assembly,Engine,Lakeview,7,4,15,14295.83
+P-HYD-0397,Pressure Filter assembly,Hydraulics,Northgate,4,9,21,697.79
+P-HYD-0397,Pressure Filter assembly,Hydraulics,Eastfield,19,4,20,697.79
+P-HYD-0397,Pressure Filter assembly,Hydraulics,Southport,6,6,27,697.79
+P-HYD-0397,Pressure Filter assembly,Hydraulics,Westmere,19,5,26,697.79
+P-HYD-0397,Pressure Filter assembly,Hydraulics,Highridge,10,9,13,697.79
+P-HYD-0397,Pressure Filter assembly,Hydraulics,Lakeview,12,6,39,697.79
+P-AVI-0398,Air Data Probe assembly,Avionics,Northgate,22,2,11,1733.59
+P-AVI-0398,Air Data Probe assembly,Avionics,Eastfield,19,5,37,1733.59
+P-AVI-0398,Air Data Probe assembly,Avionics,Southport,17,3,39,1733.59
+P-AVI-0398,Air Data Probe assembly,Avionics,Westmere,13,3,15,1733.59
+P-AVI-0398,Air Data Probe assembly,Avionics,Highridge,7,3,12,1733.59
+P-AVI-0398,Air Data Probe assembly,Avionics,Lakeview,0,3,33,1733.59
+P-LDG-0399,Wheel Hub assembly,Landing Gear,Northgate,20,9,16,11833.58
+P-LDG-0399,Wheel Hub assembly,Landing Gear,Eastfield,22,5,36,11833.58
+P-LDG-0399,Wheel Hub assembly,Landing Gear,Southport,21,2,14,11833.58
+P-LDG-0399,Wheel Hub assembly,Landing Gear,Westmere,14,9,23,11833.58
+P-LDG-0399,Wheel Hub assembly,Landing Gear,Highridge,14,2,33,11833.58
+P-LDG-0399,Wheel Hub assembly,Landing Gear,Lakeview,7,4,28,11833.58
+P-FUE-0400,Crossfeed Valve assembly,Fuel,Northgate,24,3,23,3374.83
+P-FUE-0400,Crossfeed Valve assembly,Fuel,Eastfield,16,2,15,3374.83
+P-FUE-0400,Crossfeed Valve assembly,Fuel,Southport,8,4,29,3374.83
+P-FUE-0400,Crossfeed Valve assembly,Fuel,Westmere,15,5,21,3374.83
+P-FUE-0400,Crossfeed Valve assembly,Fuel,Highridge,21,4,9,3374.83
+P-FUE-0400,Crossfeed Valve assembly,Fuel,Lakeview,13,2,6,3374.83
+P-HYD-0412,Hydraulic pressure filter element (WX-200),Hydraulics,Northgate,0,8,23,640.0
+P-HYD-0412,Hydraulic pressure filter element (WX-200),Hydraulics,Eastfield,0,4,21,640.0
+P-HYD-0412,Hydraulic pressure filter element (WX-200),Hydraulics,Southport,10,3,16,640.0
+P-HYD-0412,Hydraulic pressure filter element (WX-200),Hydraulics,Westmere,3,4,21,640.0
+P-HYD-0412,Hydraulic pressure filter element (WX-200),Hydraulics,Highridge,5,7,37,640.0
+P-HYD-0412,Hydraulic pressure filter element (WX-200),Hydraulics,Lakeview,9,6,36,640.0
+P-ENG-0231,Engine oil filter (WX-200),Engine,Northgate,21,8,36,310.0
+P-ENG-0231,Engine oil filter (WX-200),Engine,Eastfield,6,3,14,310.0
+P-ENG-0231,Engine oil filter (WX-200),Engine,Southport,5,6,12,310.0
+P-ENG-0231,Engine oil filter (WX-200),Engine,Westmere,7,6,37,310.0
+P-ENG-0231,Engine oil filter (WX-200),Engine,Highridge,7,6,25,310.0
+P-ENG-0231,Engine oil filter (WX-200),Engine,Lakeview,8,7,33,310.0

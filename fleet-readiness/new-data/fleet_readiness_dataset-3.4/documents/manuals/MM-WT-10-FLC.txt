@@ -1,0 +1,46 @@
+# WT-10 Maintenance Manual - Flight Controls
+Document: MM-WT-10-FLC   Effective: 2025-03-01   Classification: INTERNAL
+
+This chapter covers the flight controls system of the WT-10 trainer. All maintenance shall be carried out by authorised personnel using calibrated tools and approved data only.
+
+Record every deviation from the published procedure in the work order and notify the duty engineer.
+
+The aileron actuator of the WT-10 shall be inspected every 600 flight hours. Inspect for wear, corrosion, leakage and security.
+
+The flange studs of the aileron actuator on the WT-10 shall be tightened to 47 Nm using a calibrated torque wrench. Do not reuse locking devices.
+
+The aileron actuator on the WT-10 has a life limit of 3000 flight hours, after which it must be replaced regardless of condition.
+
+Parts removed from service shall be tagged, bagged and returned to the quarantine store for disposition.
+
+The elevator hinge of the WT-10 shall be inspected every 50 flight hours. Inspect for wear, corrosion, leakage and security.
+
+The retaining nut of the elevator hinge on the WT-10 shall be tightened to 124 Nm using a calibrated torque wrench. Do not reuse locking devices.
+
+The elevator hinge on the WT-10 has a life limit of 10000 flight hours, after which it must be replaced regardless of condition.
+
+All maintenance shall be carried out by authorised personnel using calibrated tools and approved data only.
+
+The rudder pedal linkage of the WT-10 shall be inspected every 50 flight hours. Inspect for wear, corrosion, leakage and security.
+
+The clamp screws of the rudder pedal linkage on the WT-10 shall be tightened to 21 Nm using a calibrated torque wrench. Do not reuse locking devices.
+
+The rudder pedal linkage on the WT-10 has a life limit of 1500 flight hours, after which it must be replaced regardless of condition.
+
+Cleanliness is essential. Cap all open lines and ports immediately after disconnecting.
+
+The trim motor of the WT-10 shall be inspected every 50 flight hours. Inspect for wear, corrosion, leakage and security.
+
+The flange studs of the trim motor on the WT-10 shall be tightened to 18 Nm using a calibrated torque wrench. Do not reuse locking devices.
+
+The trim motor on the WT-10 has a life limit of 2000 flight hours, after which it must be replaced regardless of condition.
+
+After completion, perform a functional check and a leak check, and complete the duplicate inspection where required.
+
+The flap track of the WT-10 shall be inspected every 200 flight hours. Inspect for wear, corrosion, leakage and security.
+
+The flange studs of the flap track on the WT-10 shall be tightened to 120 Nm using a calibrated torque wrench. Do not reuse locking devices.
+
+The flap track on the WT-10 has a life limit of 6000 flight hours, after which it must be replaced regardless of condition.
+
+Parts removed from service shall be tagged, bagged and returned to the quarantine store for disposition.

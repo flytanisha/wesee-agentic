@@ -1,0 +1,226 @@
+doc_id,title,path,doc_type,model,system,classification,allowed_roles,effective_date
+MM-WX-200-ENG,WX-200 Maintenance Manual - Engine,documents/manuals/MM-WX-200-ENG.txt,MANUAL,WX-200,Engine,INTERNAL,ALL,2025-03-01
+MM-WX-200-HYD,WX-200 Maintenance Manual - Hydraulics,documents/manuals/MM-WX-200-HYD.txt,MANUAL,WX-200,Hydraulics,INTERNAL,ALL,2025-03-01
+MM-WX-200-AVI,WX-200 Maintenance Manual - Avionics,documents/manuals/MM-WX-200-AVI.txt,MANUAL,WX-200,Avionics,RESTRICTED,maintenance_engineer|fleet_commander,2025-03-01
+MM-WX-200-LDG,WX-200 Maintenance Manual - Landing Gear,documents/manuals/MM-WX-200-LDG.txt,MANUAL,WX-200,Landing Gear,INTERNAL,ALL,2025-03-01
+MM-WX-200-FUE,WX-200 Maintenance Manual - Fuel,documents/manuals/MM-WX-200-FUE.txt,MANUAL,WX-200,Fuel,INTERNAL,ALL,2025-03-01
+MM-WX-200-FLC,WX-200 Maintenance Manual - Flight Controls,documents/manuals/MM-WX-200-FLC.txt,MANUAL,WX-200,Flight Controls,INTERNAL,ALL,2025-03-01
+MM-WH-60-ENG,WH-60 Maintenance Manual - Engine,documents/manuals/MM-WH-60-ENG.txt,MANUAL,WH-60,Engine,INTERNAL,ALL,2025-03-01
+MM-WH-60-HYD,WH-60 Maintenance Manual - Hydraulics,documents/manuals/MM-WH-60-HYD.txt,MANUAL,WH-60,Hydraulics,INTERNAL,ALL,2025-03-01
+MM-WH-60-AVI,WH-60 Maintenance Manual - Avionics,documents/manuals/MM-WH-60-AVI.txt,MANUAL,WH-60,Avionics,RESTRICTED,maintenance_engineer|fleet_commander,2025-03-01
+MM-WH-60-LDG,WH-60 Maintenance Manual - Landing Gear,documents/manuals/MM-WH-60-LDG.txt,MANUAL,WH-60,Landing Gear,INTERNAL,ALL,2025-03-01
+MM-WH-60-FUE,WH-60 Maintenance Manual - Fuel,documents/manuals/MM-WH-60-FUE.txt,MANUAL,WH-60,Fuel,INTERNAL,ALL,2025-03-01
+MM-WH-60-FLC,WH-60 Maintenance Manual - Flight Controls,documents/manuals/MM-WH-60-FLC.txt,MANUAL,WH-60,Flight Controls,INTERNAL,ALL,2025-03-01
+MM-WT-10-ENG,WT-10 Maintenance Manual - Engine,documents/manuals/MM-WT-10-ENG.txt,MANUAL,WT-10,Engine,INTERNAL,ALL,2025-03-01
+MM-WT-10-HYD,WT-10 Maintenance Manual - Hydraulics,documents/manuals/MM-WT-10-HYD.txt,MANUAL,WT-10,Hydraulics,INTERNAL,ALL,2025-03-01
+MM-WT-10-AVI,WT-10 Maintenance Manual - Avionics,documents/manuals/MM-WT-10-AVI.txt,MANUAL,WT-10,Avionics,RESTRICTED,maintenance_engineer|fleet_commander,2025-03-01
+MM-WT-10-LDG,WT-10 Maintenance Manual - Landing Gear,documents/manuals/MM-WT-10-LDG.txt,MANUAL,WT-10,Landing Gear,INTERNAL,ALL,2025-03-01
+MM-WT-10-FUE,WT-10 Maintenance Manual - Fuel,documents/manuals/MM-WT-10-FUE.txt,MANUAL,WT-10,Fuel,INTERNAL,ALL,2025-03-01
+MM-WT-10-FLC,WT-10 Maintenance Manual - Flight Controls,documents/manuals/MM-WT-10-FLC.txt,MANUAL,WT-10,Flight Controls,INTERNAL,ALL,2025-03-01
+SB-2026-014,Service Bulletin SB-2026-014,documents/bulletins/SB-2026-014.txt,BULLETIN,WX-200,Engine,INTERNAL,ALL,2026-09-15
+SB-2026-009,Service Bulletin SB-2026-009,documents/bulletins/SB-2026-009.txt,BULLETIN,WH-60,Hydraulics,INTERNAL,ALL,2026-06-10
+SB-2026-011,Service Bulletin SB-2026-011,documents/bulletins/SB-2026-011.txt,BULLETIN,WT-10,Landing Gear,INTERNAL,ALL,2026-07-22
+SB-2026-017,Service Bulletin SB-2026-017,documents/bulletins/SB-2026-017.txt,BULLETIN,WX-200,Fuel,INTERNAL,ALL,2026-10-02
+SOP-READY-001,Mission Readiness Determination,documents/sops/SOP-READY-001.txt,SOP,ALL,ALL,INTERNAL,ALL,2026-01-15
+SOP-LOG-002,Spare Parts Reorder and Transfer,documents/sops/SOP-LOG-002.txt,SOP,ALL,ALL,INTERNAL,ALL,2026-01-15
+POSTURE-2026,Surge Readiness Posture 2026,documents/restricted/POSTURE-2026.txt,RESTRICTED_POLICY,ALL,ALL,RESTRICTED,fleet_commander,2026-08-01
+TN-0001,Technician note TN-0001,documents/tech_notes/TN-0001.txt,TECH_NOTE,ALL,ALL,INTERNAL,ALL,2026-08-19
+TN-0002,Technician note TN-0002,documents/tech_notes/TN-0002.txt,TECH_NOTE,ALL,ALL,INTERNAL,ALL,2026-08-27
+TN-0003,Technician note TN-0003,documents/tech_notes/TN-0003.txt,TECH_NOTE,ALL,ALL,INTERNAL,ALL,2026-09-23
+TN-0004,Technician note TN-0004,documents/tech_notes/TN-0004.txt,TECH_NOTE,ALL,ALL,INTERNAL,ALL,2026-07-05
+TN-0005,Technician note TN-0005,documents/tech_notes/TN-0005.txt,TECH_NOTE,ALL,ALL,INTERNAL,ALL,2026-07-12
+TN-0006,Technician note TN-0006,documents/tech_notes/TN-0006.txt,TECH_NOTE,ALL,ALL,INTERNAL,ALL,2026-10-16
+TN-0007,Technician note TN-0007,documents/tech_notes/TN-0007.txt,TECH_NOTE,ALL,ALL,INTERNAL,ALL,2026-06-18
+TN-0008,Technician note TN-0008,documents/tech_notes/TN-0008.txt,TECH_NOTE,ALL,ALL,INTERNAL,ALL,2026-09-27
+TN-0009,Technician note TN-0009,documents/tech_notes/TN-0009.txt,TECH_NOTE,ALL,ALL,INTERNAL,ALL,2026-06-12
+TN-0010,Technician note TN-0010,documents/tech_notes/TN-0010.txt,TECH_NOTE,ALL,ALL,INTERNAL,ALL,2026-08-14
+TN-0011,Technician note TN-0011,documents/tech_notes/TN-0011.txt,TECH_NOTE,ALL,ALL,INTERNAL,ALL,2026-06-09
+TN-0012,Technician note TN-0012,documents/tech_notes/TN-0012.txt,TECH_NOTE,ALL,ALL,INTERNAL,ALL,2026-09-10
+TN-0013,Technician note TN-0013,documents/tech_notes/TN-0013.txt,TECH_NOTE,ALL,ALL,INTERNAL,ALL,2026-08-24
+TN-0014,Technician note TN-0014,documents/tech_notes/TN-0014.txt,TECH_NOTE,ALL,ALL,INTERNAL,ALL,2026-09-10
+TN-0015,Technician note TN-0015,documents/tech_notes/TN-0015.txt,TECH_NOTE,ALL,ALL,INTERNAL,ALL,2026-09-13
+TN-0016,Technician note TN-0016,documents/tech_notes/TN-0016.txt,TECH_NOTE,ALL,ALL,INTERNAL,ALL,2026-10-12
+TN-0017,Technician note TN-0017,documents/tech_notes/TN-0017.txt,TECH_NOTE,ALL,ALL,INTERNAL,ALL,2026-09-03
+TN-0018,Technician note TN-0018,documents/tech_notes/TN-0018.txt,TECH_NOTE,ALL,ALL,INTERNAL,ALL,2026-07-08
+TN-0019,Technician note TN-0019,documents/tech_notes/TN-0019.txt,TECH_NOTE,ALL,ALL,INTERNAL,ALL,2026-07-27
+TN-0020,Technician note TN-0020,documents/tech_notes/TN-0020.txt,TECH_NOTE,ALL,ALL,INTERNAL,ALL,2026-10-14
+TN-0021,Technician note TN-0021,documents/tech_notes/TN-0021.txt,TECH_NOTE,ALL,ALL,INTERNAL,ALL,2026-08-07
+TN-0022,Technician note TN-0022,documents/tech_notes/TN-0022.txt,TECH_NOTE,ALL,ALL,INTERNAL,ALL,2026-06-05
+TN-0023,Technician note TN-0023,documents/tech_notes/TN-0023.txt,TECH_NOTE,ALL,ALL,INTERNAL,ALL,2026-08-04
+TN-0024,Technician note TN-0024,documents/tech_notes/TN-0024.txt,TECH_NOTE,ALL,ALL,INTERNAL,ALL,2026-10-04
+TN-0025,Technician note TN-0025,documents/tech_notes/TN-0025.txt,TECH_NOTE,ALL,ALL,INTERNAL,ALL,2026-10-21
+TN-0026,Technician note TN-0026,documents/tech_notes/TN-0026.txt,TECH_NOTE,ALL,ALL,INTERNAL,ALL,2026-08-11
+TN-0027,Technician note TN-0027,documents/tech_notes/TN-0027.txt,TECH_NOTE,ALL,ALL,INTERNAL,ALL,2026-06-30
+TN-0028,Technician note TN-0028,documents/tech_notes/TN-0028.txt,TECH_NOTE,ALL,ALL,INTERNAL,ALL,2026-06-29
+TN-0029,Technician note TN-0029,documents/tech_notes/TN-0029.txt,TECH_NOTE,ALL,ALL,INTERNAL,ALL,2026-10-19
+TN-0030,Technician note TN-0030,documents/tech_notes/TN-0030.txt,TECH_NOTE,ALL,ALL,INTERNAL,ALL,2026-06-01
+TN-0031,Technician note TN-0031,documents/tech_notes/TN-0031.txt,TECH_NOTE,ALL,ALL,INTERNAL,ALL,2026-06-18
+TN-0032,Technician note TN-0032,documents/tech_notes/TN-0032.txt,TECH_NOTE,ALL,ALL,INTERNAL,ALL,2026-07-30
+TN-0033,Technician note TN-0033,documents/tech_notes/TN-0033.txt,TECH_NOTE,ALL,ALL,INTERNAL,ALL,2026-10-11
+TN-0034,Technician note TN-0034,documents/tech_notes/TN-0034.txt,TECH_NOTE,ALL,ALL,INTERNAL,ALL,2026-08-28
+TN-0035,Technician note TN-0035,documents/tech_notes/TN-0035.txt,TECH_NOTE,ALL,ALL,INTERNAL,ALL,2026-08-11
+TN-0036,Technician note TN-0036,documents/tech_notes/TN-0036.txt,TECH_NOTE,ALL,ALL,INTERNAL,ALL,2026-07-11
+TN-0037,Technician note TN-0037,documents/tech_notes/TN-0037.txt,TECH_NOTE,ALL,ALL,INTERNAL,ALL,2026-07-12
+TN-0038,Technician note TN-0038,documents/tech_notes/TN-0038.txt,TECH_NOTE,ALL,ALL,INTERNAL,ALL,2026-09-14
+TN-0039,Technician note TN-0039,documents/tech_notes/TN-0039.txt,TECH_NOTE,ALL,ALL,INTERNAL,ALL,2026-06-13
+TN-0040,Technician note TN-0040,documents/tech_notes/TN-0040.txt,TECH_NOTE,ALL,ALL,INTERNAL,ALL,2026-08-07
+TN-0041,Technician note TN-0041,documents/tech_notes/TN-0041.txt,TECH_NOTE,ALL,ALL,INTERNAL,ALL,2026-06-23
+TN-0042,Technician note TN-0042,documents/tech_notes/TN-0042.txt,TECH_NOTE,ALL,ALL,INTERNAL,ALL,2026-10-28
+TN-0043,Technician note TN-0043,documents/tech_notes/TN-0043.txt,TECH_NOTE,ALL,ALL,INTERNAL,ALL,2026-07-18
+TN-0044,Technician note TN-0044,documents/tech_notes/TN-0044.txt,TECH_NOTE,ALL,ALL,INTERNAL,ALL,2026-07-17
+TN-0045,Technician note TN-0045,documents/tech_notes/TN-0045.txt,TECH_NOTE,ALL,ALL,INTERNAL,ALL,2026-07-24
+TN-0046,Technician note TN-0046,documents/tech_notes/TN-0046.txt,TECH_NOTE,ALL,ALL,INTERNAL,ALL,2026-10-27
+TN-0047,Technician note TN-0047,documents/tech_notes/TN-0047.txt,TECH_NOTE,ALL,ALL,INTERNAL,ALL,2026-09-27
+TN-0048,Technician note TN-0048,documents/tech_notes/TN-0048.txt,TECH_NOTE,ALL,ALL,INTERNAL,ALL,2026-07-23
+TN-0049,Technician note TN-0049,documents/tech_notes/TN-0049.txt,TECH_NOTE,ALL,ALL,INTERNAL,ALL,2026-10-17
+TN-0050,Technician note TN-0050,documents/tech_notes/TN-0050.txt,TECH_NOTE,ALL,ALL,INTERNAL,ALL,2026-06-26
+TN-0051,Technician note TN-0051,documents/tech_notes/TN-0051.txt,TECH_NOTE,ALL,ALL,INTERNAL,ALL,2026-10-09
+TN-0052,Technician note TN-0052,documents/tech_notes/TN-0052.txt,TECH_NOTE,ALL,ALL,INTERNAL,ALL,2026-09-16
+TN-0053,Technician note TN-0053,documents/tech_notes/TN-0053.txt,TECH_NOTE,ALL,ALL,INTERNAL,ALL,2026-07-02
+TN-0054,Technician note TN-0054,documents/tech_notes/TN-0054.txt,TECH_NOTE,ALL,ALL,INTERNAL,ALL,2026-08-09
+TN-0055,Technician note TN-0055,documents/tech_notes/TN-0055.txt,TECH_NOTE,ALL,ALL,INTERNAL,ALL,2026-10-16
+TN-0056,Technician note TN-0056,documents/tech_notes/TN-0056.txt,TECH_NOTE,ALL,ALL,INTERNAL,ALL,2026-10-12
+TN-0057,Technician note TN-0057,documents/tech_notes/TN-0057.txt,TECH_NOTE,ALL,ALL,INTERNAL,ALL,2026-06-22
+TN-0058,Technician note TN-0058,documents/tech_notes/TN-0058.txt,TECH_NOTE,ALL,ALL,INTERNAL,ALL,2026-08-12
+TN-0059,Technician note TN-0059,documents/tech_notes/TN-0059.txt,TECH_NOTE,ALL,ALL,INTERNAL,ALL,2026-08-27
+TN-0060,Technician note TN-0060,documents/tech_notes/TN-0060.txt,TECH_NOTE,ALL,ALL,INTERNAL,ALL,2026-08-16
+TN-0061,Technician note TN-0061,documents/tech_notes/TN-0061.txt,TECH_NOTE,ALL,ALL,INTERNAL,ALL,2026-09-07
+TN-0062,Technician note TN-0062,documents/tech_notes/TN-0062.txt,TECH_NOTE,ALL,ALL,INTERNAL,ALL,2026-09-01
+TN-0063,Technician note TN-0063,documents/tech_notes/TN-0063.txt,TECH_NOTE,ALL,ALL,INTERNAL,ALL,2026-10-15
+TN-0064,Technician note TN-0064,documents/tech_notes/TN-0064.txt,TECH_NOTE,ALL,ALL,INTERNAL,ALL,2026-07-23
+TN-0065,Technician note TN-0065,documents/tech_notes/TN-0065.txt,TECH_NOTE,ALL,ALL,INTERNAL,ALL,2026-09-24
+TN-0066,Technician note TN-0066,documents/tech_notes/TN-0066.txt,TECH_NOTE,ALL,ALL,INTERNAL,ALL,2026-07-23
+TN-0067,Technician note TN-0067,documents/tech_notes/TN-0067.txt,TECH_NOTE,ALL,ALL,INTERNAL,ALL,2026-08-18
+TN-0068,Technician note TN-0068,documents/tech_notes/TN-0068.txt,TECH_NOTE,ALL,ALL,INTERNAL,ALL,2026-10-09
+TN-0069,Technician note TN-0069,documents/tech_notes/TN-0069.txt,TECH_NOTE,ALL,ALL,INTERNAL,ALL,2026-10-08
+TN-0070,Technician note TN-0070,documents/tech_notes/TN-0070.txt,TECH_NOTE,ALL,ALL,INTERNAL,ALL,2026-09-27
+TN-0071,Technician note TN-0071,documents/tech_notes/TN-0071.txt,TECH_NOTE,ALL,ALL,INTERNAL,ALL,2026-08-18
+TN-0072,Technician note TN-0072,documents/tech_notes/TN-0072.txt,TECH_NOTE,ALL,ALL,INTERNAL,ALL,2026-09-07
+TN-0073,Technician note TN-0073,documents/tech_notes/TN-0073.txt,TECH_NOTE,ALL,ALL,INTERNAL,ALL,2026-10-28
+TN-0074,Technician note TN-0074,documents/tech_notes/TN-0074.txt,TECH_NOTE,ALL,ALL,INTERNAL,ALL,2026-10-07
+TN-0075,Technician note TN-0075,documents/tech_notes/TN-0075.txt,TECH_NOTE,ALL,ALL,INTERNAL,ALL,2026-07-13
+TN-0076,Technician note TN-0076,documents/tech_notes/TN-0076.txt,TECH_NOTE,ALL,ALL,INTERNAL,ALL,2026-08-11
+TN-0077,Technician note TN-0077,documents/tech_notes/TN-0077.txt,TECH_NOTE,ALL,ALL,INTERNAL,ALL,2026-06-03
+TN-0078,Technician note TN-0078,documents/tech_notes/TN-0078.txt,TECH_NOTE,ALL,ALL,INTERNAL,ALL,2026-07-31
+TN-0079,Technician note TN-0079,documents/tech_notes/TN-0079.txt,TECH_NOTE,ALL,ALL,INTERNAL,ALL,2026-06-16
+TN-0080,Technician note TN-0080,documents/tech_notes/TN-0080.txt,TECH_NOTE,ALL,ALL,INTERNAL,ALL,2026-07-26
+TN-0081,Technician note TN-0081,documents/tech_notes/TN-0081.txt,TECH_NOTE,ALL,ALL,INTERNAL,ALL,2026-10-17
+TN-0082,Technician note TN-0082,documents/tech_notes/TN-0082.txt,TECH_NOTE,ALL,ALL,INTERNAL,ALL,2026-09-20
+TN-0083,Technician note TN-0083,documents/tech_notes/TN-0083.txt,TECH_NOTE,ALL,ALL,INTERNAL,ALL,2026-06-14
+TN-0084,Technician note TN-0084,documents/tech_notes/TN-0084.txt,TECH_NOTE,ALL,ALL,INTERNAL,ALL,2026-08-29
+TN-0085,Technician note TN-0085,documents/tech_notes/TN-0085.txt,TECH_NOTE,ALL,ALL,INTERNAL,ALL,2026-06-18
+TN-0086,Technician note TN-0086,documents/tech_notes/TN-0086.txt,TECH_NOTE,ALL,ALL,INTERNAL,ALL,2026-07-01
+TN-0087,Technician note TN-0087,documents/tech_notes/TN-0087.txt,TECH_NOTE,ALL,ALL,INTERNAL,ALL,2026-07-23
+TN-0088,Technician note TN-0088,documents/tech_notes/TN-0088.txt,TECH_NOTE,ALL,ALL,INTERNAL,ALL,2026-07-08
+TN-0089,Technician note TN-0089,documents/tech_notes/TN-0089.txt,TECH_NOTE,ALL,ALL,INTERNAL,ALL,2026-10-04
+TN-0090,Technician note TN-0090,documents/tech_notes/TN-0090.txt,TECH_NOTE,ALL,ALL,INTERNAL,ALL,2026-09-27
+TN-0091,Technician note TN-0091,documents/tech_notes/TN-0091.txt,TECH_NOTE,ALL,ALL,INTERNAL,ALL,2026-08-23
+TN-0092,Technician note TN-0092,documents/tech_notes/TN-0092.txt,TECH_NOTE,ALL,ALL,INTERNAL,ALL,2026-08-21
+TN-0093,Technician note TN-0093,documents/tech_notes/TN-0093.txt,TECH_NOTE,ALL,ALL,INTERNAL,ALL,2026-09-10
+TN-0094,Technician note TN-0094,documents/tech_notes/TN-0094.txt,TECH_NOTE,ALL,ALL,INTERNAL,ALL,2026-06-30
+TN-0095,Technician note TN-0095,documents/tech_notes/TN-0095.txt,TECH_NOTE,ALL,ALL,INTERNAL,ALL,2026-08-24
+TN-0096,Technician note TN-0096,documents/tech_notes/TN-0096.txt,TECH_NOTE,ALL,ALL,INTERNAL,ALL,2026-09-14
+TN-0097,Technician note TN-0097,documents/tech_notes/TN-0097.txt,TECH_NOTE,ALL,ALL,INTERNAL,ALL,2026-10-24
+TN-0098,Technician note TN-0098,documents/tech_notes/TN-0098.txt,TECH_NOTE,ALL,ALL,INTERNAL,ALL,2026-06-20
+TN-0099,Technician note TN-0099,documents/tech_notes/TN-0099.txt,TECH_NOTE,ALL,ALL,INTERNAL,ALL,2026-08-23
+TN-0100,Technician note TN-0100,documents/tech_notes/TN-0100.txt,TECH_NOTE,ALL,ALL,INTERNAL,ALL,2026-07-29
+TN-0101,Technician note TN-0101,documents/tech_notes/TN-0101.txt,TECH_NOTE,ALL,ALL,INTERNAL,ALL,2026-07-11
+TN-0102,Technician note TN-0102,documents/tech_notes/TN-0102.txt,TECH_NOTE,ALL,ALL,INTERNAL,ALL,2026-07-04
+TN-0103,Technician note TN-0103,documents/tech_notes/TN-0103.txt,TECH_NOTE,ALL,ALL,INTERNAL,ALL,2026-06-13
+TN-0104,Technician note TN-0104,documents/tech_notes/TN-0104.txt,TECH_NOTE,ALL,ALL,INTERNAL,ALL,2026-07-21
+TN-0105,Technician note TN-0105,documents/tech_notes/TN-0105.txt,TECH_NOTE,ALL,ALL,INTERNAL,ALL,2026-10-02
+TN-0106,Technician note TN-0106,documents/tech_notes/TN-0106.txt,TECH_NOTE,ALL,ALL,INTERNAL,ALL,2026-07-30
+TN-0107,Technician note TN-0107,documents/tech_notes/TN-0107.txt,TECH_NOTE,ALL,ALL,INTERNAL,ALL,2026-09-15
+TN-0108,Technician note TN-0108,documents/tech_notes/TN-0108.txt,TECH_NOTE,ALL,ALL,INTERNAL,ALL,2026-09-14
+TN-0109,Technician note TN-0109,documents/tech_notes/TN-0109.txt,TECH_NOTE,ALL,ALL,INTERNAL,ALL,2026-08-19
+TN-0110,Technician note TN-0110,documents/tech_notes/TN-0110.txt,TECH_NOTE,ALL,ALL,INTERNAL,ALL,2026-09-18
+TN-0111,Technician note TN-0111,documents/tech_notes/TN-0111.txt,TECH_NOTE,ALL,ALL,INTERNAL,ALL,2026-06-25
+TN-0112,Technician note TN-0112,documents/tech_notes/TN-0112.txt,TECH_NOTE,ALL,ALL,INTERNAL,ALL,2026-07-05
+TN-0113,Technician note TN-0113,documents/tech_notes/TN-0113.txt,TECH_NOTE,ALL,ALL,INTERNAL,ALL,2026-06-11
+TN-0114,Technician note TN-0114,documents/tech_notes/TN-0114.txt,TECH_NOTE,ALL,ALL,INTERNAL,ALL,2026-09-10
+TN-0115,Technician note TN-0115,documents/tech_notes/TN-0115.txt,TECH_NOTE,ALL,ALL,INTERNAL,ALL,2026-07-05
+TN-0116,Technician note TN-0116,documents/tech_notes/TN-0116.txt,TECH_NOTE,ALL,ALL,INTERNAL,ALL,2026-08-29
+TN-0117,Technician note TN-0117,documents/tech_notes/TN-0117.txt,TECH_NOTE,ALL,ALL,INTERNAL,ALL,2026-10-17
+TN-0118,Technician note TN-0118,documents/tech_notes/TN-0118.txt,TECH_NOTE,ALL,ALL,INTERNAL,ALL,2026-06-26
+TN-0119,Technician note TN-0119,documents/tech_notes/TN-0119.txt,TECH_NOTE,ALL,ALL,INTERNAL,ALL,2026-07-24
+TN-0120,Technician note TN-0120,documents/tech_notes/TN-0120.txt,TECH_NOTE,ALL,ALL,INTERNAL,ALL,2026-07-23
+TN-0121,Technician note TN-0121,documents/tech_notes/TN-0121.txt,TECH_NOTE,ALL,ALL,INTERNAL,ALL,2026-10-12
+TN-0122,Technician note TN-0122,documents/tech_notes/TN-0122.txt,TECH_NOTE,ALL,ALL,INTERNAL,ALL,2026-09-29
+TN-0123,Technician note TN-0123,documents/tech_notes/TN-0123.txt,TECH_NOTE,ALL,ALL,INTERNAL,ALL,2026-08-17
+TN-0124,Technician note TN-0124,documents/tech_notes/TN-0124.txt,TECH_NOTE,ALL,ALL,INTERNAL,ALL,2026-10-06
+TN-0125,Technician note TN-0125,documents/tech_notes/TN-0125.txt,TECH_NOTE,ALL,ALL,INTERNAL,ALL,2026-09-02
+TN-0126,Technician note TN-0126,documents/tech_notes/TN-0126.txt,TECH_NOTE,ALL,ALL,INTERNAL,ALL,2026-08-10
+TN-0127,Technician note TN-0127,documents/tech_notes/TN-0127.txt,TECH_NOTE,ALL,ALL,INTERNAL,ALL,2026-06-29
+TN-0128,Technician note TN-0128,documents/tech_notes/TN-0128.txt,TECH_NOTE,ALL,ALL,INTERNAL,ALL,2026-07-19
+TN-0129,Technician note TN-0129,documents/tech_notes/TN-0129.txt,TECH_NOTE,ALL,ALL,INTERNAL,ALL,2026-10-03
+TN-0130,Technician note TN-0130,documents/tech_notes/TN-0130.txt,TECH_NOTE,ALL,ALL,INTERNAL,ALL,2026-07-02
+TN-0131,Technician note TN-0131,documents/tech_notes/TN-0131.txt,TECH_NOTE,ALL,ALL,INTERNAL,ALL,2026-10-24
+TN-0132,Technician note TN-0132,documents/tech_notes/TN-0132.txt,TECH_NOTE,ALL,ALL,INTERNAL,ALL,2026-06-27
+TN-0133,Technician note TN-0133,documents/tech_notes/TN-0133.txt,TECH_NOTE,ALL,ALL,INTERNAL,ALL,2026-07-12
+TN-0134,Technician note TN-0134,documents/tech_notes/TN-0134.txt,TECH_NOTE,ALL,ALL,INTERNAL,ALL,2026-07-21
+TN-0135,Technician note TN-0135,documents/tech_notes/TN-0135.txt,TECH_NOTE,ALL,ALL,INTERNAL,ALL,2026-09-17
+TN-0136,Technician note TN-0136,documents/tech_notes/TN-0136.txt,TECH_NOTE,ALL,ALL,INTERNAL,ALL,2026-10-05
+TN-0137,Technician note TN-0137,documents/tech_notes/TN-0137.txt,TECH_NOTE,ALL,ALL,INTERNAL,ALL,2026-07-14
+TN-0138,Technician note TN-0138,documents/tech_notes/TN-0138.txt,TECH_NOTE,ALL,ALL,INTERNAL,ALL,2026-06-15
+TN-0139,Technician note TN-0139,documents/tech_notes/TN-0139.txt,TECH_NOTE,ALL,ALL,INTERNAL,ALL,2026-07-02
+TN-0140,Technician note TN-0140,documents/tech_notes/TN-0140.txt,TECH_NOTE,ALL,ALL,INTERNAL,ALL,2026-09-14
+TN-0141,Technician note TN-0141,documents/tech_notes/TN-0141.txt,TECH_NOTE,ALL,ALL,INTERNAL,ALL,2026-06-18
+TN-0142,Technician note TN-0142,documents/tech_notes/TN-0142.txt,TECH_NOTE,ALL,ALL,INTERNAL,ALL,2026-08-12
+TN-0143,Technician note TN-0143,documents/tech_notes/TN-0143.txt,TECH_NOTE,ALL,ALL,INTERNAL,ALL,2026-08-17
+TN-0144,Technician note TN-0144,documents/tech_notes/TN-0144.txt,TECH_NOTE,ALL,ALL,INTERNAL,ALL,2026-10-19
+TN-0145,Technician note TN-0145,documents/tech_notes/TN-0145.txt,TECH_NOTE,ALL,ALL,INTERNAL,ALL,2026-06-16
+TN-0146,Technician note TN-0146,documents/tech_notes/TN-0146.txt,TECH_NOTE,ALL,ALL,INTERNAL,ALL,2026-07-07
+TN-0147,Technician note TN-0147,documents/tech_notes/TN-0147.txt,TECH_NOTE,ALL,ALL,INTERNAL,ALL,2026-10-20
+TN-0148,Technician note TN-0148,documents/tech_notes/TN-0148.txt,TECH_NOTE,ALL,ALL,INTERNAL,ALL,2026-08-09
+TN-0149,Technician note TN-0149,documents/tech_notes/TN-0149.txt,TECH_NOTE,ALL,ALL,INTERNAL,ALL,2026-08-04
+TN-0150,Technician note TN-0150,documents/tech_notes/TN-0150.txt,TECH_NOTE,ALL,ALL,INTERNAL,ALL,2026-09-26
+TN-0151,Technician note TN-0151,documents/tech_notes/TN-0151.txt,TECH_NOTE,ALL,ALL,INTERNAL,ALL,2026-08-14
+TN-0152,Technician note TN-0152,documents/tech_notes/TN-0152.txt,TECH_NOTE,ALL,ALL,INTERNAL,ALL,2026-10-24
+TN-0153,Technician note TN-0153,documents/tech_notes/TN-0153.txt,TECH_NOTE,ALL,ALL,INTERNAL,ALL,2026-07-28
+TN-0154,Technician note TN-0154,documents/tech_notes/TN-0154.txt,TECH_NOTE,ALL,ALL,INTERNAL,ALL,2026-06-08
+TN-0155,Technician note TN-0155,documents/tech_notes/TN-0155.txt,TECH_NOTE,ALL,ALL,INTERNAL,ALL,2026-09-09
+TN-0156,Technician note TN-0156,documents/tech_notes/TN-0156.txt,TECH_NOTE,ALL,ALL,INTERNAL,ALL,2026-10-04
+TN-0157,Technician note TN-0157,documents/tech_notes/TN-0157.txt,TECH_NOTE,ALL,ALL,INTERNAL,ALL,2026-10-03
+TN-0158,Technician note TN-0158,documents/tech_notes/TN-0158.txt,TECH_NOTE,ALL,ALL,INTERNAL,ALL,2026-10-16
+TN-0159,Technician note TN-0159,documents/tech_notes/TN-0159.txt,TECH_NOTE,ALL,ALL,INTERNAL,ALL,2026-08-12
+TN-0160,Technician note TN-0160,documents/tech_notes/TN-0160.txt,TECH_NOTE,ALL,ALL,INTERNAL,ALL,2026-09-07
+TN-0161,Technician note TN-0161,documents/tech_notes/TN-0161.txt,TECH_NOTE,ALL,ALL,INTERNAL,ALL,2026-08-23
+TN-0162,Technician note TN-0162,documents/tech_notes/TN-0162.txt,TECH_NOTE,ALL,ALL,INTERNAL,ALL,2026-08-12
+TN-0163,Technician note TN-0163,documents/tech_notes/TN-0163.txt,TECH_NOTE,ALL,ALL,INTERNAL,ALL,2026-09-25
+TN-0164,Technician note TN-0164,documents/tech_notes/TN-0164.txt,TECH_NOTE,ALL,ALL,INTERNAL,ALL,2026-10-14
+TN-0165,Technician note TN-0165,documents/tech_notes/TN-0165.txt,TECH_NOTE,ALL,ALL,INTERNAL,ALL,2026-08-24
+TN-0166,Technician note TN-0166,documents/tech_notes/TN-0166.txt,TECH_NOTE,ALL,ALL,INTERNAL,ALL,2026-08-09
+TN-0167,Technician note TN-0167,documents/tech_notes/TN-0167.txt,TECH_NOTE,ALL,ALL,INTERNAL,ALL,2026-07-05
+TN-0168,Technician note TN-0168,documents/tech_notes/TN-0168.txt,TECH_NOTE,ALL,ALL,INTERNAL,ALL,2026-08-28
+TN-0169,Technician note TN-0169,documents/tech_notes/TN-0169.txt,TECH_NOTE,ALL,ALL,INTERNAL,ALL,2026-10-25
+TN-0170,Technician note TN-0170,documents/tech_notes/TN-0170.txt,TECH_NOTE,ALL,ALL,INTERNAL,ALL,2026-10-04
+TN-0171,Technician note TN-0171,documents/tech_notes/TN-0171.txt,TECH_NOTE,ALL,ALL,INTERNAL,ALL,2026-06-08
+TN-0172,Technician note TN-0172,documents/tech_notes/TN-0172.txt,TECH_NOTE,ALL,ALL,INTERNAL,ALL,2026-09-07
+TN-0173,Technician note TN-0173,documents/tech_notes/TN-0173.txt,TECH_NOTE,ALL,ALL,INTERNAL,ALL,2026-07-12
+TN-0174,Technician note TN-0174,documents/tech_notes/TN-0174.txt,TECH_NOTE,ALL,ALL,INTERNAL,ALL,2026-09-18
+TN-0175,Technician note TN-0175,documents/tech_notes/TN-0175.txt,TECH_NOTE,ALL,ALL,INTERNAL,ALL,2026-10-15
+TN-0176,Technician note TN-0176,documents/tech_notes/TN-0176.txt,TECH_NOTE,ALL,ALL,INTERNAL,ALL,2026-08-23
+TN-0177,Technician note TN-0177,documents/tech_notes/TN-0177.txt,TECH_NOTE,ALL,ALL,INTERNAL,ALL,2026-10-28
+TN-0178,Technician note TN-0178,documents/tech_notes/TN-0178.txt,TECH_NOTE,ALL,ALL,INTERNAL,ALL,2026-07-27
+TN-0179,Technician note TN-0179,documents/tech_notes/TN-0179.txt,TECH_NOTE,ALL,ALL,INTERNAL,ALL,2026-06-07
+TN-0180,Technician note TN-0180,documents/tech_notes/TN-0180.txt,TECH_NOTE,ALL,ALL,INTERNAL,ALL,2026-10-27
+TN-0181,Technician note TN-0181,documents/tech_notes/TN-0181.txt,TECH_NOTE,ALL,ALL,INTERNAL,ALL,2026-07-23
+TN-0182,Technician note TN-0182,documents/tech_notes/TN-0182.txt,TECH_NOTE,ALL,ALL,INTERNAL,ALL,2026-08-08
+TN-0183,Technician note TN-0183,documents/tech_notes/TN-0183.txt,TECH_NOTE,ALL,ALL,INTERNAL,ALL,2026-09-01
+TN-0184,Technician note TN-0184,documents/tech_notes/TN-0184.txt,TECH_NOTE,ALL,ALL,INTERNAL,ALL,2026-09-01
+TN-0185,Technician note TN-0185,documents/tech_notes/TN-0185.txt,TECH_NOTE,ALL,ALL,INTERNAL,ALL,2026-06-07
+TN-0186,Technician note TN-0186,documents/tech_notes/TN-0186.txt,TECH_NOTE,ALL,ALL,INTERNAL,ALL,2026-06-15
+TN-0187,Technician note TN-0187,documents/tech_notes/TN-0187.txt,TECH_NOTE,ALL,ALL,INTERNAL,ALL,2026-10-04
+TN-0188,Technician note TN-0188,documents/tech_notes/TN-0188.txt,TECH_NOTE,ALL,ALL,INTERNAL,ALL,2026-09-20
+TN-0189,Technician note TN-0189,documents/tech_notes/TN-0189.txt,TECH_NOTE,ALL,ALL,INTERNAL,ALL,2026-08-22
+TN-0190,Technician note TN-0190,documents/tech_notes/TN-0190.txt,TECH_NOTE,ALL,ALL,INTERNAL,ALL,2026-06-16
+TN-0191,Technician note TN-0191,documents/tech_notes/TN-0191.txt,TECH_NOTE,ALL,ALL,INTERNAL,ALL,2026-06-14
+TN-0192,Technician note TN-0192,documents/tech_notes/TN-0192.txt,TECH_NOTE,ALL,ALL,INTERNAL,ALL,2026-09-11
+TN-0193,Technician note TN-0193,documents/tech_notes/TN-0193.txt,TECH_NOTE,ALL,ALL,INTERNAL,ALL,2026-07-20
+TN-0194,Technician note TN-0194,documents/tech_notes/TN-0194.txt,TECH_NOTE,ALL,ALL,INTERNAL,ALL,2026-06-13
+TN-0195,Technician note TN-0195,documents/tech_notes/TN-0195.txt,TECH_NOTE,ALL,ALL,INTERNAL,ALL,2026-07-09
+TN-0196,Technician note TN-0196,documents/tech_notes/TN-0196.txt,TECH_NOTE,ALL,ALL,INTERNAL,ALL,2026-09-14
+TN-0197,Technician note TN-0197,documents/tech_notes/TN-0197.txt,TECH_NOTE,ALL,ALL,INTERNAL,ALL,2026-07-24
+TN-0198,Technician note TN-0198,documents/tech_notes/TN-0198.txt,TECH_NOTE,ALL,ALL,INTERNAL,ALL,2026-08-29
+TN-0199,Technician note TN-0199,documents/tech_notes/TN-0199.txt,TECH_NOTE,ALL,ALL,INTERNAL,ALL,2026-09-05
+TN-0200,Technician note TN-0200,documents/tech_notes/TN-0200.txt,TECH_NOTE,ALL,ALL,INTERNAL,ALL,2026-07-05

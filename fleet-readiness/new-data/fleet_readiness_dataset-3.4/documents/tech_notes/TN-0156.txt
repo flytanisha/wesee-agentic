@@ -1,0 +1,4 @@
+# Technician note TN-0156
+Document: TN-0156   Effective: 2026-10-04   Classification: INTERNAL
+
+Aircraft AC-0143: crew reported fuel filter clogged (F-310) during climb. Checked connectors and found slight chafing; monitor next three sorties.

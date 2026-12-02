@@ -1,0 +1,3 @@
+model,task,system,part_id,qty
+WX-200,100-hour engine inspection,Engine,P-ENG-0231,1
+WX-200,Hydraulic filter replacement,Hydraulics,P-HYD-0412,1

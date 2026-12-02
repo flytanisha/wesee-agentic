@@ -1,0 +1,50 @@
+# WH-60 Maintenance Manual - Fuel
+Document: MM-WH-60-FUE   Effective: 2025-03-01   Classification: INTERNAL
+
+This chapter covers the fuel system of the WH-60 rotorcraft. Personnel shall wear hearing protection and eye protection during ground runs.
+
+Parts removed from service shall be tagged, bagged and returned to the quarantine store for disposition.
+
+The boost pump of the WH-60 shall be inspected every 200 flight hours. Inspect for wear, corrosion, leakage and security.
+
+The mounting bolts of the boost pump on the WH-60 shall be tightened to 65 Nm using a calibrated torque wrench. Do not reuse locking devices.
+
+The boost pump on the WH-60 has a life limit of 1500 flight hours, after which it must be replaced regardless of condition.
+
+Cleanliness is essential. Cap all open lines and ports immediately after disconnecting.
+
+The fuel filter of the WH-60 shall be inspected every 300 flight hours. Inspect for wear, corrosion, leakage and security.
+
+The flange studs of the fuel filter on the WH-60 shall be tightened to 81 Nm using a calibrated torque wrench. Do not reuse locking devices.
+
+The fuel filter on the WH-60 has a life limit of 5000 flight hours, after which it must be replaced regardless of condition.
+
+After completion, perform a functional check and a leak check, and complete the duplicate inspection where required.
+
+The tank sensor probe of the WH-60 shall be inspected every 50 flight hours. Inspect for wear, corrosion, leakage and security.
+
+The retaining nut of the tank sensor probe on the WH-60 shall be tightened to 70 Nm using a calibrated torque wrench. Do not reuse locking devices.
+
+The tank sensor probe on the WH-60 has a life limit of 1500 flight hours, after which it must be replaced regardless of condition.
+
+All maintenance shall be carried out by authorised personnel using calibrated tools and approved data only.
+
+The crossfeed valve of the WH-60 shall be inspected every 150 flight hours. Inspect for wear, corrosion, leakage and security.
+
+The mounting bolts of the crossfeed valve on the WH-60 shall be tightened to 113 Nm using a calibrated torque wrench. Do not reuse locking devices.
+
+The crossfeed valve on the WH-60 has a life limit of 3000 flight hours, after which it must be replaced regardless of condition.
+
+Personnel shall wear hearing protection and eye protection during ground runs.
+
+The fuel line clamp of the WH-60 shall be inspected every 300 flight hours. Inspect for wear, corrosion, leakage and security.
+
+The flange studs of the fuel line clamp on the WH-60 shall be tightened to 121 Nm using a calibrated torque wrench. Do not reuse locking devices.
+
+The fuel line clamp on the WH-60 has a life limit of 2000 flight hours, after which it must be replaced regardless of condition.
+
+Parts removed from service shall be tagged, bagged and returned to the quarantine store for disposition.
+
+Fault code F-301 (Fuel boost pump pressure low) on the WH-60 is set when boost pressure below 19 psi. Corrective action: Inspect boost pump and fuel filter.
+
+Fault code F-310 (Fuel filter clogged) on the WH-60 is set when filter differential pressure above 19 psi. Corrective action: Replace the fuel filter and sample fuel.

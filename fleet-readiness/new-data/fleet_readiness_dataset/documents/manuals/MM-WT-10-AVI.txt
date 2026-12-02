@@ -1,0 +1,50 @@
+# WT-10 Maintenance Manual - Avionics
+Document: MM-WT-10-AVI   Effective: 2025-03-01   Classification: RESTRICTED
+
+This chapter covers the avionics system of the WT-10 trainer. Personnel shall wear hearing protection and eye protection during ground runs.
+
+Use only approved fluids and lubricants. Mixing fluid types is not permitted.
+
+The inertial measurement unit of the WT-10 shall be inspected every 400 flight hours. Inspect for wear, corrosion, leakage and security.
+
+The clamp screws of the inertial measurement unit on the WT-10 shall be tightened to 112 Nm using a calibrated torque wrench. Do not reuse locking devices.
+
+The inertial measurement unit on the WT-10 has a life limit of 4000 flight hours, after which it must be replaced regardless of condition.
+
+Record every deviation from the published procedure in the work order and notify the duty engineer.
+
+The flight management computer of the WT-10 shall be inspected every 600 flight hours. Inspect for wear, corrosion, leakage and security.
+
+The flange studs of the flight management computer on the WT-10 shall be tightened to 56 Nm using a calibrated torque wrench. Do not reuse locking devices.
+
+The flight management computer on the WT-10 has a life limit of 4000 flight hours, after which it must be replaced regardless of condition.
+
+After completion, perform a functional check and a leak check, and complete the duplicate inspection where required.
+
+The data bus coupler of the WT-10 shall be inspected every 400 flight hours. Inspect for wear, corrosion, leakage and security.
+
+The mounting bolts of the data bus coupler on the WT-10 shall be tightened to 108 Nm using a calibrated torque wrench. Do not reuse locking devices.
+
+The data bus coupler on the WT-10 has a life limit of 6000 flight hours, after which it must be replaced regardless of condition.
+
+All maintenance shall be carried out by authorised personnel using calibrated tools and approved data only.
+
+The air data probe of the WT-10 shall be inspected every 150 flight hours. Inspect for wear, corrosion, leakage and security.
+
+The retaining nut of the air data probe on the WT-10 shall be tightened to 120 Nm using a calibrated torque wrench. Do not reuse locking devices.
+
+The air data probe on the WT-10 has a life limit of 4000 flight hours, after which it must be replaced regardless of condition.
+
+Parts removed from service shall be tagged, bagged and returned to the quarantine store for disposition.
+
+The radio altimeter of the WT-10 shall be inspected every 400 flight hours. Inspect for wear, corrosion, leakage and security.
+
+The flange studs of the radio altimeter on the WT-10 shall be tightened to 41 Nm using a calibrated torque wrench. Do not reuse locking devices.
+
+The radio altimeter on the WT-10 has a life limit of 6000 flight hours, after which it must be replaced regardless of condition.
+
+Record every deviation from the published procedure in the work order and notify the duty engineer.
+
+Fault code A-401 (Avionics data bus fault) on the WT-10 is set when bus error count above 3 per minute. Corrective action: Reseat data bus coupler and run built-in test.
+
+Fault code A-410 (IMU drift) on the WT-10 is set when attitude drift above 1.2 deg per hour. Corrective action: Recalibrate or replace the inertial measurement unit.

@@ -1,0 +1,4 @@
+# Technician note TN-0185
+Document: TN-0185   Effective: 2026-06-07   Classification: INTERNAL
+
+Aircraft AC-0022: crew reported vibration high (E-110) during climb. Checked connectors and found slight chafing; monitor next three sorties.

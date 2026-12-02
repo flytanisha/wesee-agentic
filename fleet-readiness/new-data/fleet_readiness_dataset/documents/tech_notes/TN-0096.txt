@@ -1,0 +1,4 @@
+# Technician note TN-0096
+Document: TN-0096   Effective: 2026-09-14   Classification: INTERNAL
+
+Aircraft AC-0204: crew reported avionics data bus fault (A-401) during climb. Checked connectors and found slight chafing; monitor next three sorties.

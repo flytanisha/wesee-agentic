@@ -1,0 +1,7 @@
+--index-url http://localhost:8080/simple/
+--trusted-host localhost
+--trusted-host 127.0.0.1
+ibm-watsonx-orchestrate
+fastapi
+uvicorn
+pydantic

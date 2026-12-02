@@ -1,0 +1,8 @@
+# Surge Readiness Posture 2026
+Document: POSTURE-2026   Effective: 2026-08-01   Classification: RESTRICTED
+
+Surge readiness posture: Eastfield base must maintain a minimum of 18 mission-ready aircraft at all times.
+
+Surge readiness posture: Northgate base must maintain a minimum of 22 mission-ready aircraft at all times.
+
+Surge readiness posture: Southport base must maintain a minimum of 12 mission-ready aircraft at all times.

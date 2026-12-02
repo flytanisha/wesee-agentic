@@ -1,0 +1,507 @@
+work_order_id,asset_id,date,task,system,technician_name,technician_phone,downtime_hrs,outcome,notes
+WO-N00001,AC-0218,2026-11-01,IMU recalibration,Avionics,Nina Ivanov,+91-9826021005,1.2,COMPLETED,New batch record loaded during the live run.
+WO-N00002,AC-0276,2026-11-03,Oil pump overhaul,Engine,Mateo Fischer,+91-9863642343,0.9,COMPLETED,New batch record loaded during the live run.
+WO-N00003,AC-0147,2026-11-02,Flap track lubrication,Flight Controls,Sofia Okafor,+91-9828652348,3.4,COMPLETED,New batch record loaded during the live run.
+WO-N00004,AC-0211,2026-11-01,Gear retraction test,Landing Gear,Clara Rossi,+91-9869533476,1.2,COMPLETED,New batch record loaded during the live run.
+WO-N00005,AC-0089,2026-11-03,Gear retraction test,Landing Gear,Zara Olsen,+91-9831347944,2.7,COMPLETED,New batch record loaded during the live run.
+WO-N00006,AC-0287,2026-11-03,IMU recalibration,Avionics,Priya Lindqvist,+91-9842689887,0.4,COMPLETED,New batch record loaded during the live run.
+WO-N00007,AC-0185,2026-11-03,Fuel filter replacement,Fuel,Priya Novak,+91-9826882314,6.6,COMPLETED,New batch record loaded during the live run.
+WO-N00008,AC-0046,2026-11-03,Oil pump overhaul,Engine,Zara Mehta,+91-9892715897,1.9,COMPLETED,New batch record loaded during the live run.
+WO-N00009,AC-0054,2026-11-03,Brake assembly replacement,Landing Gear,Aarav Lindqvist,+91-9862775524,0.2,COMPLETED,New batch record loaded during the live run.
+WO-N00010,AC-0198,2026-11-02,Hydraulic filter replacement,Hydraulics,Isha Reyes,+91-9857550434,5.6,COMPLETED,New batch record loaded during the live run.
+WO-N00011,AC-0031,2026-11-01,Brake assembly replacement,Landing Gear,Aarav Navarro,+91-9855069605,5.7,COMPLETED,New batch record loaded during the live run.
+WO-N00012,AC-0206,2026-11-03,Gear retraction test,Landing Gear,Jonas Brandt,+91-9885213559,1.3,COMPLETED,New batch record loaded during the live run.
+WO-N00013,AC-0018,2026-11-03,Borescope inspection,Engine,Liam Ivanov,+91-9888002082,5.3,COMPLETED,New batch record loaded during the live run.
+WO-N00014,AC-0141,2026-11-03,Oil pump overhaul,Engine,Kabir Okafor,+91-9860774152,3.6,COMPLETED,New batch record loaded during the live run.
+WO-N00015,AC-0157,2026-11-02,Gear retraction test,Landing Gear,Omar Moreau,+91-9842895280,2.9,COMPLETED,New batch record loaded during the live run.
+WO-N00016,AC-0166,2026-11-01,Accumulator pre-charge check,Hydraulics,Nina Ivanov,+91-9826021005,6.1,COMPLETED,New batch record loaded during the live run.
+WO-N00017,AC-0129,2026-11-01,Fuel filter replacement,Fuel,Priya Novak,+91-9848485274,5.8,COMPLETED,New batch record loaded during the live run.
+WO-N00018,AC-0297,2026-11-03,Hydraulic filter replacement,Hydraulics,Priya Ivanov,+91-9869526785,0.6,COMPLETED,New batch record loaded during the live run.
+WO-N00019,AC-0102,2026-11-03,Hydraulic filter replacement,Hydraulics,Noah Lindqvist,+91-9823916887,10.4,COMPLETED,New batch record loaded during the live run.
+WO-N00020,AC-0076,2026-11-03,Oil pump overhaul,Engine,Aarav Navarro,+91-9855069605,0.9,COMPLETED,New batch record loaded during the live run.
+WO-N00021,AC-0258,2026-11-01,100-hour engine inspection,Engine,Noah Lindqvist,+91-9823916887,6.5,COMPLETED,New batch record loaded during the live run.
+WO-N00022,AC-0146,2026-11-03,Brake assembly replacement,Landing Gear,Jonas Kapoor,+91-9852543868,0.7,COMPLETED,New batch record loaded during the live run.
+WO-N00023,AC-0284,2026-11-01,Accumulator pre-charge check,Hydraulics,Aarav Navarro,+91-9855069605,0.1,COMPLETED,New batch record loaded during the live run.
+WO-N00024,AC-0148,2026-11-01,IMU recalibration,Avionics,Mateo Fischer,+91-9863642343,24.8,COMPLETED,New batch record loaded during the live run.
+WO-N00025,AC-0064,2026-11-01,IMU recalibration,Avionics,Maya Kapoor,+91-9821084441,2.2,COMPLETED,New batch record loaded during the live run.
+WO-N00026,AC-0144,2026-11-02,Accumulator pre-charge check,Hydraulics,Leila Navarro,+91-9881918030,1.7,COMPLETED,New batch record loaded during the live run.
+WO-N00027,AC-0144,2026-11-02,Brake assembly replacement,Landing Gear,Aarav Costa,+91-9865839854,7.2,COMPLETED,New batch record loaded during the live run.
+WO-N00028,AC-0116,2026-11-03,Brake assembly replacement,Landing Gear,Lucas Moreau,+91-9817571690,6.6,COMPLETED,New batch record loaded during the live run.
+WO-N00029,AC-0206,2026-11-02,Flap track lubrication,Flight Controls,Kabir Navarro,+91-9871031798,-1.0,COMPLETED,New batch record loaded during the live run.
+WO-N00030,AC-0212,2026-11-01,100-hour engine inspection,Engine,Zara Lindqvist,+91-9843822176,10.5,COMPLETED,New batch record loaded during the live run.
+WO-N00031,AC-0136,2026-11-03,Borescope inspection,Engine,Aarav Lindqvist,+91-9862775524,7.5,COMPLETED,New batch record loaded during the live run.
+WO-N00032,AC-0123,2026-11-02,Brake assembly replacement,Landing Gear,Maya Haddad,+91-9852527162,4.2,COMPLETED,New batch record loaded during the live run.
+WO-N00033,AC-0110,2026-11-02,Fuel filter replacement,Fuel,Leila Reyes,+91-9851270826,0.3,COMPLETED,New batch record loaded during the live run.
+WO-N00034,AC-0107,2026-11-01,Brake assembly replacement,Landing Gear,Sofia Reyes,+91-9858565277,0.9,COMPLETED,New batch record loaded during the live run.
+WO-N00035,AC-0103,2026-11-03,IMU recalibration,Avionics,Maya Haddad,+91-9874513523,5.0,COMPLETED,New batch record loaded during the live run.
+WO-N00036,AC-0235,2026-11-03,Accumulator pre-charge check,Hydraulics,Isha Tanaka,+91-9846217951,21.3,COMPLETED,New batch record loaded during the live run.
+WO-N00037,AC-0298,2026-11-01,Flap track lubrication,Flight Controls,Maya Haddad,+91-9874513523,5.2,COMPLETED,New batch record loaded during the live run.
+WO-N00038,AC-0035,2026-11-02,Hydraulic filter replacement,Hydraulics,Sofia Okafor,+91-9828652348,1.1,COMPLETED,New batch record loaded during the live run.
+WO-N00039,AC-0218,2026-11-03,Accumulator pre-charge check,Hydraulics,Aarav Navarro,+91-9855069605,0.8,COMPLETED,New batch record loaded during the live run.
+WO-N00040,AC-0289,2026-11-01,IMU recalibration,Avionics,Maya Haddad,+91-9852527162,6.8,COMPLETED,New batch record loaded during the live run.
+WO-N00041,AC-0240,2026-11-01,Fuel filter replacement,Fuel,Maya Kapoor,+91-9857518847,4.6,COMPLETED,New batch record loaded during the live run.
+WO-N00042,AC-0286,2026-11-03,Accumulator pre-charge check,Hydraulics,Mateo Brandt,+91-9889023250,3.9,COMPLETED,New batch record loaded during the live run.
+WO-N00043,AC-0142,2026-11-02,100-hour engine inspection,Engine,Sofia Reyes,+91-9858565277,18.3,COMPLETED,New batch record loaded during the live run.
+WO-N00044,AC-0011,2026-11-02,Gear retraction test,Landing Gear,Sofia Singh,+91-9843023179,2.1,COMPLETED,New batch record loaded during the live run.
+WO-N00045,AC-0078,2026-11-03,Hydraulic filter replacement,Hydraulics,Clara Mehta,+91-9845614387,2.5,COMPLETED,New batch record loaded during the live run.
+WO-N00046,AC-0100,2026-11-02,Hydraulic filter replacement,Hydraulics,Priya Novak,+91-9848485274,15.9,COMPLETED,New batch record loaded during the live run.
+WO-N00047,AC-0061,2026-11-03,Borescope inspection,Engine,Aarav Costa,+91-9865839854,12.9,COMPLETED,New batch record loaded during the live run.
+WO-N00048,AC-0157,2026-11-03,IMU recalibration,Avionics,Liam Yilmaz,+91-9899566766,3.0,COMPLETED,New batch record loaded during the live run.
+WO-N00049,AC-0279,2026-11-02,Borescope inspection,Engine,Priya Novak,+91-9848485274,8.2,COMPLETED,New batch record loaded during the live run.
+WO-N00050,,2026-11-02,100-hour engine inspection,Engine,Clara Rossi,+91-9869533476,3.5,COMPLETED,New batch record loaded during the live run.
+WO-N00051,AC-0068,2026-11-01,Gear retraction test,Landing Gear,Omar Moreau,+91-9842895280,11.5,COMPLETED,New batch record loaded during the live run.
+WO-N00052,AC-0216,2026-11-01,Gear retraction test,Landing Gear,Hana Okafor,+91-9853118308,6.4,COMPLETED,New batch record loaded during the live run.
+WO-N00053,AC-0158,2026-11-01,100-hour engine inspection,Engine,Jonas Brandt,+91-9885213559,5.5,COMPLETED,New batch record loaded during the live run.
+WO-N00054,AC-0155,2026-11-03,100-hour engine inspection,Engine,Mateo Singh,+91-9885165361,0.6,COMPLETED,New batch record loaded during the live run.
+WO-N00055,AC-0220,2026-11-02,Accumulator pre-charge check,Hydraulics,Priya Novak,+91-9848485274,3.4,COMPLETED,New batch record loaded during the live run.
+WO-N00056,AC-0064,2026-11-01,IMU recalibration,Avionics,Isha Tanaka,+91-9846217951,7.1,COMPLETED,New batch record loaded during the live run.
+WO-N00057,AC-0082,2026-11-02,IMU recalibration,Avionics,Omar Tanaka,+91-9875877124,1.4,COMPLETED,New batch record loaded during the live run.
+WO-N00058,AC-0126,2026-11-01,Flap track lubrication,Flight Controls,Maya Kapoor,+91-9821084441,8.7,COMPLETED,New batch record loaded during the live run.
+WO-N00059,AC-0060,2026-11-02,Fuel filter replacement,Fuel,Liam Ivanov,+91-9854894130,0.2,COMPLETED,New batch record loaded during the live run.
+WO-N00060,AC-0050,2026-11-03,Oil pump overhaul,Engine,Arjun Ivanov,+91-9884391654,9.4,COMPLETED,New batch record loaded during the live run.
+WO-N00061,AC-0212,2026-11-01,100-hour engine inspection,Engine,Maya Kapoor,+91-9821084441,8.0,COMPLETED,New batch record loaded during the live run.
+WO-N00062,AC-0253,2026-11-03,Hydraulic filter replacement,Hydraulics,Ethan Tanaka,+91-9899661204,8.0,COMPLETED,New batch record loaded during the live run.
+WO-N00063,AC-0078,2026-11-01,Fuel filter replacement,Fuel,Hana Brandt,+91-9863542094,2.3,COMPLETED,New batch record loaded during the live run.
+WO-N00064,AC-0296,2026-11-02,Fuel filter replacement,Fuel,Mateo Brandt,+91-9889023250,2.2,COMPLETED,New batch record loaded during the live run.
+WO-N00065,AC-0186,2026-11-01,Borescope inspection,Engine,Hana Brandt,+91-9863542094,7.0,COMPLETED,New batch record loaded during the live run.
+WO-N00066,AC-0051,2026-11-02,100-hour engine inspection,Engine,Isha Tanaka,+91-9846217951,0.5,COMPLETED,New batch record loaded during the live run.
+WO-N00067,AC-0154,2026-11-02,Fuel filter replacement,Fuel,Omar Moreau,+91-9842895280,3.4,COMPLETED,New batch record loaded during the live run.
+WO-N00068,AC-0102,2026-11-02,Brake assembly replacement,Landing Gear,Maya Brandt,+91-9881294524,3.9,COMPLETED,New batch record loaded during the live run.
+WO-N00069,AC-0072,2026-11-02,Borescope inspection,Engine,Mateo Singh,+91-9885165361,5.0,COMPLETED,New batch record loaded during the live run.
+WO-N00070,AC-0117,2026-11-01,Brake assembly replacement,Landing Gear,Nina Yilmaz,+91-9897258245,7.4,COMPLETED,New batch record loaded during the live run.
+WO-N00071,AC-0078,2026-11-01,IMU recalibration,Avionics,Maya Haddad,+91-9874513523,6.1,COMPLETED,New batch record loaded during the live run.
+WO-N00072,AC-0227,2026-11-01,Accumulator pre-charge check,Hydraulics,Priya Lindqvist,+91-9842689887,1.9,COMPLETED,New batch record loaded during the live run.
+WO-N00073,AC-0297,2026-11-02,Oil pump overhaul,Engine,Nina Yilmaz,+91-9897258245,18.8,COMPLETED,New batch record loaded during the live run.
+WO-N00074,AC-0230,2026-11-02,Hydraulic filter replacement,Hydraulics,Nina Haddad,+91-9892883952,20.9,COMPLETED,New batch record loaded during the live run.
+WO-N00075,AC-0244,2026-11-02,IMU recalibration,Avionics,Jonas Kapoor,+91-9852543868,1.6,COMPLETED,New batch record loaded during the live run.
+WO-N00076,AC-0085,2026-11-01,Accumulator pre-charge check,Hydraulics,Nina Ivanov,+91-9826021005,3.2,COMPLETED,New batch record loaded during the live run.
+WO-N00077,AC-0111,2026-11-02,100-hour engine inspection,Engine,Priya Novak,+91-9826882314,8.5,COMPLETED,New batch record loaded during the live run.
+WO-N00078,AC-0148,2026-11-03,Gear retraction test,Landing Gear,Jonas Brandt,+91-9885213559,10.4,COMPLETED,New batch record loaded during the live run.
+WO-N00079,AC-0009,2026-11-02,Fuel filter replacement,Fuel,Maya Haddad,+91-9874513523,12.4,COMPLETED,New batch record loaded during the live run.
+WO-N00080,AC-0223,2026-11-01,IMU recalibration,Avionics,Nina Ivanov,+91-9826021005,0.8,COMPLETED,New batch record loaded during the live run.
+WO-N00081,AC-0072,2026-11-03,IMU recalibration,Avionics,Aarav Fischer,+91-9813620583,11.0,COMPLETED,New batch record loaded during the live run.
+WO-N00082,AC-0026,2026-11-01,Brake assembly replacement,Landing Gear,Mateo Ivanov,+91-9869854707,6.9,COMPLETED,New batch record loaded during the live run.
+WO-N00083,AC-0179,2026-11-03,Fuel filter replacement,Fuel,Priya Ivanov,+91-9869526785,3.8,COMPLETED,New batch record loaded during the live run.
+WO-N00084,AC-0219,2026-11-01,Accumulator pre-charge check,Hydraulics,Liam Ivanov,+91-9888002082,1.5,COMPLETED,New batch record loaded during the live run.
+WO-N00085,AC-0170,2026-11-01,Flap track lubrication,Flight Controls,Nina Ivanov,+91-9826021005,4.8,COMPLETED,New batch record loaded during the live run.
+WO-N00086,AC-0147,2026-11-01,IMU recalibration,Avionics,Mateo Singh,+91-9885165361,1.2,COMPLETED,New batch record loaded during the live run.
+WO-N00087,AC-0154,03/11/2026,Oil pump overhaul,Engine,Zara Lindqvist,+91-9843822176,2.9,COMPLETED,New batch record loaded during the live run.
+WO-N00088,AC-0241,2026-11-03,Flap track lubrication,Flight Controls,Leila Yilmaz,+91-9886772662,0.8,COMPLETED,New batch record loaded during the live run.
+WO-N00089,AC-0048,2026-11-02,100-hour engine inspection,Engine,Nina Brandt,+91-9822051201,23.8,COMPLETED,New batch record loaded during the live run.
+WO-N00090,AC-0223,2026-11-01,Hydraulic filter replacement,Hydraulics,Priya Ivanov,+91-9869526785,1.7,COMPLETED,New batch record loaded during the live run.
+WO-N00091,AC-0196,2026-11-02,Borescope inspection,Engine,Zara Mehta,+91-9892715897,5.7,COMPLETED,New batch record loaded during the live run.
+WO-N00092,AC-0241,2026-11-01,Gear retraction test,Landing Gear,Liam Yilmaz,+91-9899566766,0.5,COMPLETED,New batch record loaded during the live run.
+WO-N00093,AC-0095,2026-11-03,Hydraulic filter replacement,Hydraulics,Nina Haddad,+91-9892883952,0.0,COMPLETED,New batch record loaded during the live run.
+WO-N00094,AC-0204,2026-11-01,Gear retraction test,Landing Gear,Sofia Singh,+91-9843023179,4.2,COMPLETED,New batch record loaded during the live run.
+WO-N00095,AC-0148,2026-11-02,Borescope inspection,Engine,Maya Kapoor,+91-9821084441,2.5,COMPLETED,New batch record loaded during the live run.
+WO-N00096,AC-0249,2026-11-03,Brake assembly replacement,Landing Gear,Arjun Ivanov,+91-9884391654,7.4,COMPLETED,New batch record loaded during the live run.
+WO-N00097,AC-0073,2026-11-02,Oil pump overhaul,Engine,Maya Haddad,+91-9852527162,5.0,COMPLETED,New batch record loaded during the live run.
+WO-N00098,AC-0239,2026-11-01,Fuel filter replacement,Fuel,Aarav Fischer,+91-9813620583,2.0,COMPLETED,New batch record loaded during the live run.
+WO-N00099,AC-0221,2026-11-01,Brake assembly replacement,Landing Gear,Mateo Singh,+91-9885165361,6.9,COMPLETED,New batch record loaded during the live run.
+WO-N00100,AC-0084,2026-11-01,IMU recalibration,Avionics,Mateo Dubois,+91-9844499851,15.9,COMPLETED,New batch record loaded during the live run.
+WO-N00101,AC-0041,2026-11-02,Flap track lubrication,Flight Controls,Aarav Lindqvist,+91-9862775524,7.6,COMPLETED,New batch record loaded during the live run.
+WO-N00102,AC-0152,2026-11-03,IMU recalibration,Avionics,Leila Sharma,+91-9899062118,1.6,COMPLETED,New batch record loaded during the live run.
+WO-N00103,AC-0227,2026-11-01,Flap track lubrication,Flight Controls,Hana Brandt,+91-9863542094,5.3,COMPLETED,New batch record loaded during the live run.
+WO-N00104,AC-0270,2026-11-02,Flap track lubrication,Flight Controls,Maya Kapoor,+91-9821084441,1.1,COMPLETED,New batch record loaded during the live run.
+WO-N00105,AC-0139,2026-11-02,Borescope inspection,Engine,Leila Sharma,+91-9899062118,2.4,COMPLETED,New batch record loaded during the live run.
+WO-N00106,AC-0275,2026-11-01,Gear retraction test,Landing Gear,Lucas Moreau,+91-9817571690,2.1,COMPLETED,New batch record loaded during the live run.
+WO-N00107,AC-0011,2026-11-01,100-hour engine inspection,Engine,Leila Navarro,+91-9881918030,8.3,COMPLETED,New batch record loaded during the live run.
+WO-N00108,AC-0090,2026-11-01,Accumulator pre-charge check,Hydraulics,Priya Lindqvist,+91-9842689887,8.0,COMPLETED,New batch record loaded during the live run.
+WO-N00109,AC-0132,2026-11-03,Oil pump overhaul,Engine,Aarav Fischer,+91-9813620583,8.0,COMPLETED,New batch record loaded during the live run.
+WO-N00110,AC-0055,2026-11-02,Accumulator pre-charge check,Hydraulics,Liam Moreau,+91-9889181803,8.4,COMPLETED,New batch record loaded during the live run.
+WO-N00111,AC-0244,2026-11-01,Hydraulic filter replacement,Hydraulics,Mateo Ivanov,+91-9869854707,5.8,COMPLETED,New batch record loaded during the live run.
+WO-N00112,AC-0251,2026-11-01,Accumulator pre-charge check,Hydraulics,Liam Ivanov,+91-9888002082,16.1,COMPLETED,New batch record loaded during the live run.
+WO-N00113,AC-0080,2026-11-02,Flap track lubrication,Flight Controls,Omar Tanaka,+91-9875877124,8.5,COMPLETED,New batch record loaded during the live run.
+WO-N00114,AC-0200,2026-11-03,Hydraulic filter replacement,Hydraulics,Omar Tanaka,+91-9875877124,0.1,COMPLETED,New batch record loaded during the live run.
+WO-N00115,AC-0262,2026-11-01,Borescope inspection,Engine,Aarav Lindqvist,+91-9862775524,1.3,COMPLETED,New batch record loaded during the live run.
+WO-N00116,AC-0267,2026-11-02,Brake assembly replacement,Landing Gear,Hana Navarro,+91-9825262425,6.4,COMPLETED,New batch record loaded during the live run.
+WO-N00117,AC-0210,2026-11-01,IMU recalibration,Avionics,Arjun Ivanov,+91-9884391654,0.4,COMPLETED,New batch record loaded during the live run.
+WO-N00118,AC-0023,2026-11-01,Hydraulic filter replacement,Hydraulics,Zara Lindqvist,+91-9843822176,0.3,COMPLETED,New batch record loaded during the live run.
+WO-N00119,AC-0248,2026-11-01,Gear retraction test,Landing Gear,Omar Tanaka,+91-9875877124,1.2,COMPLETED,New batch record loaded during the live run.
+WO-N00120,AC-0298,2026-11-02,Flap track lubrication,Flight Controls,Jonas Dubois,+91-9853564284,3.8,COMPLETED,New batch record loaded during the live run.
+WO-N00121,AC-0056,2026-11-01,Accumulator pre-charge check,Hydraulics,Clara Rossi,+91-9869533476,3.4,COMPLETED,New batch record loaded during the live run.
+WO-N00122,AC-0051,2026-11-02,Oil pump overhaul,Engine,Aarav Costa,+91-9865839854,16.2,COMPLETED,New batch record loaded during the live run.
+WO-N00123,AC-0024,2026-11-02,Oil pump overhaul,Engine,Jonas Kapoor,+91-9852543868,5.0,COMPLETED,New batch record loaded during the live run.
+WO-N00124,AC-0154,2026-11-03,100-hour engine inspection,Engine,Mateo Ivanov,+91-9869854707,3.9,COMPLETED,New batch record loaded during the live run.
+WO-N00125,AC-0297,2026-11-02,Brake assembly replacement,Landing Gear,Nina Yilmaz,+91-9897258245,1.3,COMPLETED,New batch record loaded during the live run.
+WO-N00126,AC-0229,2026-11-02,Gear retraction test,Landing Gear,Arjun Ivanov,+91-9884391654,12.5,COMPLETED,New batch record loaded during the live run.
+WO-N00127,AC-0248,2026-11-03,Fuel filter replacement,Fuel,Maya Kapoor,+91-9821084441,2.9,COMPLETED,New batch record loaded during the live run.
+WO-N00128,AC-0243,2026-11-03,Brake assembly replacement,Landing Gear,Isha Tanaka,+91-9846217951,4.7,COMPLETED,New batch record loaded during the live run.
+WO-N00129,AC-0123,2026-11-01,Borescope inspection,Engine,Ethan Tanaka,+91-9899661204,4.9,COMPLETED,New batch record loaded during the live run.
+WO-N00130,AC-0172,2026-11-02,Gear retraction test,Landing Gear,Jonas Kapoor,+91-9852543868,5.0,COMPLETED,New batch record loaded during the live run.
+WO-N00131,AC-0063,2026-11-03,Oil pump overhaul,Engine,Noah Lindqvist,+91-9823916887,1.5,COMPLETED,New batch record loaded during the live run.
+WO-N00132,AC-0285,2026-11-03,IMU recalibration,Avionics,Mateo Dubois,+91-9844499851,8.9,COMPLETED,New batch record loaded during the live run.
+WO-N00133,AC-0168,2026-11-02,Oil pump overhaul,Engine,Isha Ivanov,+91-9844888430,2.4,COMPLETED,New batch record loaded during the live run.
+WO-N00134,AC-0027,2026-11-02,Borescope inspection,Engine,Clara Rossi,+91-9869533476,14.9,COMPLETED,New batch record loaded during the live run.
+WO-N00135,AC-0067,2026-11-01,100-hour engine inspection,Engine,Mateo Singh,+91-9885165361,2.8,COMPLETED,New batch record loaded during the live run.
+WO-N00136,AC-0183,2026-11-03,Gear retraction test,Landing Gear,Nina Brandt,+91-9822051201,18.2,COMPLETED,New batch record loaded during the live run.
+WO-N00137,AC-0173,2026-11-03,Accumulator pre-charge check,Hydraulics,Priya Ivanov,+91-9869526785,14.0,COMPLETED,New batch record loaded during the live run.
+WO-N00138,AC-0277,2026-11-02,Borescope inspection,Engine,Mateo Dubois,+91-9844499851,4.1,COMPLETED,New batch record loaded during the live run.
+WO-N00139,AC-0042,2026-11-02,Gear retraction test,Landing Gear,Mateo Dubois,+91-9844499851,1.8,COMPLETED,New batch record loaded during the live run.
+WO-N00140,AC-0130,2026-11-03,IMU recalibration,Avionics,Priya Novak,+91-9826882314,7.1,COMPLETED,New batch record loaded during the live run.
+WO-N00141,AC-0049,2026-11-02,Accumulator pre-charge check,Hydraulics,Maya Brandt,+91-9881294524,0.1,COMPLETED,New batch record loaded during the live run.
+WO-N00142,AC-0231,2026-11-03,Gear retraction test,Landing Gear,Noah Lindqvist,+91-9823916887,0.0,COMPLETED,New batch record loaded during the live run.
+WO-N00143,AC-0260,2026-11-02,Brake assembly replacement,Landing Gear,Liam Yilmaz,+91-9899566766,3.2,COMPLETED,New batch record loaded during the live run.
+WO-N00144,AC-0157,2026-11-01,Oil pump overhaul,Engine,Liam Ivanov,+91-9854894130,5.1,COMPLETED,New batch record loaded during the live run.
+WO-N00145,AC-0113,2026-11-02,IMU recalibration,Avionics,Jonas Kapoor,+91-9852543868,0.8,COMPLETED,New batch record loaded during the live run.
+WO-N00146,AC-0212,2026-11-03,100-hour engine inspection,Engine,Priya Novak,+91-9848485274,1.1,COMPLETED,New batch record loaded during the live run.
+WO-N00147,AC-0128,2026-11-03,Oil pump overhaul,Engine,Sofia Okafor,+91-9828652348,5.9,COMPLETED,New batch record loaded during the live run.
+WO-N00148,AC-0205,2026-11-01,Fuel filter replacement,Fuel,Isha Reyes,+91-9857550434,8.2,COMPLETED,New batch record loaded during the live run.
+WO-N00149,AC-0249,2026-11-03,Hydraulic filter replacement,Hydraulics,Sofia Okafor,+91-9828652348,4.2,COMPLETED,New batch record loaded during the live run.
+WO-N00150,AC-0093,2026-11-02,Hydraulic filter replacement,Hydraulics,Arjun Ivanov,+91-9884391654,2.8,COMPLETED,New batch record loaded during the live run.
+WO-N00151,AC-0283,2026-11-01,Accumulator pre-charge check,Hydraulics,Jonas Dubois,+91-9853564284,4.7,COMPLETED,New batch record loaded during the live run.
+WO-N00152,AC-0264,2026-11-02,100-hour engine inspection,Engine,Priya Novak,+91-9848485274,3.1,COMPLETED,New batch record loaded during the live run.
+WO-N00153,AC-0171,2026-11-03,Oil pump overhaul,Engine,Clara Rossi,+91-9869533476,10.7,COMPLETED,New batch record loaded during the live run.
+WO-N00154,AC-0026,2026-11-01,Fuel filter replacement,Fuel,Nina Haddad,+91-9892883952,5.0,COMPLETED,New batch record loaded during the live run.
+WO-N00155,AC-0286,2026-11-02,Brake assembly replacement,Landing Gear,Priya Novak,+91-9848485274,1.0,COMPLETED,New batch record loaded during the live run.
+WO-N00156,AC-0254,2026-11-02,IMU recalibration,Avionics,Priya Novak,+91-9848485274,0.4,COMPLETED,New batch record loaded during the live run.
+WO-N00157,AC-0228,2026-11-02,Flap track lubrication,Flight Controls,Liam Ivanov,+91-9854894130,2.1,COMPLETED,New batch record loaded during the live run.
+WO-N00158,AC-0152,2026-11-01,Fuel filter replacement,Fuel,Priya Novak,+91-9848485274,0.2,COMPLETED,New batch record loaded during the live run.
+WO-N00159,AC-0110,2026-11-01,Hydraulic filter replacement,Hydraulics,Maya Kapoor,+91-9857518847,1.5,COMPLETED,New batch record loaded during the live run.
+WO-N00160,AC-0017,2026-11-03,Borescope inspection,Engine,Isha Reyes,+91-9857550434,3.6,COMPLETED,New batch record loaded during the live run.
+WO-N00161,AC-0006,2026-11-02,Fuel filter replacement,Fuel,Priya Ivanov,+91-9869526785,1.4,COMPLETED,New batch record loaded during the live run.
+WO-N00162,AC-0200,2026-11-03,Brake assembly replacement,Landing Gear,Leila Kapoor,+91-9891320348,5.0,COMPLETED,New batch record loaded during the live run.
+WO-N00163,AC-0237,2026-11-02,Accumulator pre-charge check,Hydraulics,Hana Navarro,+91-9825262425,0.4,COMPLETED,New batch record loaded during the live run.
+WO-N00164,,2026-11-03,IMU recalibration,Avionics,Nina Haddad,+91-9892883952,4.2,COMPLETED,New batch record loaded during the live run.
+WO-N00165,AC-0021,2026-11-03,Brake assembly replacement,Landing Gear,Zara Mehta,+91-9892715897,0.1,COMPLETED,New batch record loaded during the live run.
+WO-N00166,AC-0173,2026-11-01,Oil pump overhaul,Engine,Aarav Costa,+91-9865839854,2.5,COMPLETED,New batch record loaded during the live run.
+WO-N00167,AC-0249,2026-11-01,Borescope inspection,Engine,Kabir Okafor,+91-9860774152,2.1,COMPLETED,New batch record loaded during the live run.
+WO-N00168,AC-0235,2026-11-02,Borescope inspection,Engine,Leila Navarro,+91-9881918030,38.8,COMPLETED,New batch record loaded during the live run.
+WO-N00169,AC-0263,2026-11-01,Fuel filter replacement,Fuel,Maya Haddad,+91-9874513523,10.6,COMPLETED,New batch record loaded during the live run.
+WO-N00170,AC-0202,2026-11-03,100-hour engine inspection,Engine,Leila Yilmaz,+91-9886772662,12.2,COMPLETED,New batch record loaded during the live run.
+WO-N00171,AC-0191,2026-11-02,Gear retraction test,Landing Gear,Isha Reyes,+91-9857550434,2.5,COMPLETED,New batch record loaded during the live run.
+WO-N00172,AC-0185,2026-11-01,Borescope inspection,Engine,Jonas Mehta,+91-9852921851,5.7,COMPLETED,New batch record loaded during the live run.
+WO-N00173,AC-0069,2026-11-01,Brake assembly replacement,Landing Gear,Lucas Sharma,+91-9827989543,4.2,COMPLETED,New batch record loaded during the live run.
+WO-N00174,AC-0020,2026-11-03,Fuel filter replacement,Fuel,Mateo Dubois,+91-9844499851,1.6,COMPLETED,New batch record loaded during the live run.
+WO-N00175,AC-0297,2026-11-03,Gear retraction test,Landing Gear,Priya Novak,+91-9826882314,0.3,COMPLETED,New batch record loaded during the live run.
+WO-N00176,AC-0057,2026-11-02,100-hour engine inspection,Engine,Maya Kapoor,+91-9857518847,16.2,COMPLETED,New batch record loaded during the live run.
+WO-N00177,AC-0130,2026-11-01,IMU recalibration,Avionics,Sofia Okafor,+91-9828652348,3.0,COMPLETED,New batch record loaded during the live run.
+WO-N00178,AC-0061,2026-11-03,Fuel filter replacement,Fuel,Aarav Navarro,+91-9855069605,2.2,COMPLETED,New batch record loaded during the live run.
+WO-N00179,AC-0170,03/11/2026,Hydraulic filter replacement,Hydraulics,Priya Ivanov,+91-9869526785,1.0,COMPLETED,New batch record loaded during the live run.
+WO-N00180,AC-0060,2026-11-01,IMU recalibration,Avionics,Noah Lindqvist,+91-9823916887,1.1,COMPLETED,New batch record loaded during the live run.
+WO-N00181,AC-0274,2026-11-01,Brake assembly replacement,Landing Gear,Clara Mehta,+91-9845614387,2.0,COMPLETED,New batch record loaded during the live run.
+WO-N00182,AC-0039,2026-11-03,Accumulator pre-charge check,Hydraulics,Arjun Ivanov,+91-9884391654,0.2,COMPLETED,New batch record loaded during the live run.
+WO-N00183,AC-0024,2026-11-02,Gear retraction test,Landing Gear,Nina Haddad,+91-9892883952,2.1,COMPLETED,New batch record loaded during the live run.
+WO-N00184,,2026-11-01,Brake assembly replacement,Landing Gear,Aarav Lindqvist,+91-9862775524,7.5,COMPLETED,New batch record loaded during the live run.
+WO-N00185,AC-0105,2026-11-02,Oil pump overhaul,Engine,Isha Reyes,+91-9857550434,20.9,COMPLETED,New batch record loaded during the live run.
+WO-N00186,AC-0129,2026-11-02,Gear retraction test,Landing Gear,Isha Tanaka,+91-9846217951,0.8,COMPLETED,New batch record loaded during the live run.
+WO-N00187,AC-0150,2026-11-02,Fuel filter replacement,Fuel,Priya Lindqvist,+91-9842689887,6.5,COMPLETED,New batch record loaded during the live run.
+WO-N00188,AC-0235,2026-11-03,Accumulator pre-charge check,Hydraulics,Zara Lindqvist,+91-9843822176,3.0,COMPLETED,New batch record loaded during the live run.
+WO-N00189,AC-0171,2026-11-03,Borescope inspection,Engine,Leila Reyes,+91-9851270826,8.3,COMPLETED,New batch record loaded during the live run.
+WO-N00190,AC-0223,2026-11-03,Accumulator pre-charge check,Hydraulics,Liam Ivanov,+91-9854894130,1.4,COMPLETED,New batch record loaded during the live run.
+WO-N00191,AC-0228,2026-11-03,Oil pump overhaul,Engine,Mateo Ivanov,+91-9869854707,4.6,COMPLETED,New batch record loaded during the live run.
+WO-N00192,AC-0271,2026-11-01,Accumulator pre-charge check,Hydraulics,Lucas Moreau,+91-9817571690,5.6,COMPLETED,New batch record loaded during the live run.
+WO-N00193,AC-0100,2026-11-02,Borescope inspection,Engine,Omar Tanaka,+91-9875877124,15.1,COMPLETED,New batch record loaded during the live run.
+WO-N00194,AC-0231,2026-11-02,Gear retraction test,Landing Gear,Maya Haddad,+91-9874513523,4.0,COMPLETED,New batch record loaded during the live run.
+WO-N00195,AC-0146,2026-11-02,Gear retraction test,Landing Gear,Leila Kapoor,+91-9891320348,6.7,COMPLETED,New batch record loaded during the live run.
+WO-N00196,AC-0247,2026-11-01,IMU recalibration,Avionics,Mateo Dubois,+91-9844499851,2.1,COMPLETED,New batch record loaded during the live run.
+WO-N00197,AC-0011,2026-11-01,Brake assembly replacement,Landing Gear,Maya Brandt,+91-9881294524,2.4,COMPLETED,New batch record loaded during the live run.
+WO-N00198,AC-0204,2026-11-02,Accumulator pre-charge check,Hydraulics,Leila Yilmaz,+91-9886772662,1.1,COMPLETED,New batch record loaded during the live run.
+WO-N00199,AC-0220,2026-11-02,Accumulator pre-charge check,Hydraulics,Leila Reyes,+91-9851270826,1.2,COMPLETED,New batch record loaded during the live run.
+WO-N00200,AC-0047,2026-11-03,Flap track lubrication,Flight Controls,Hana Okafor,+91-9853118308,6.7,COMPLETED,New batch record loaded during the live run.
+WO-N00201,AC-0189,2026-11-03,Gear retraction test,Landing Gear,Maya Kapoor,+91-9821084441,7.9,COMPLETED,New batch record loaded during the live run.
+WO-N00202,AC-0138,2026-11-01,Accumulator pre-charge check,Hydraulics,Leila Navarro,+91-9881918030,3.2,COMPLETED,New batch record loaded during the live run.
+WO-N00203,AC-0233,2026-11-02,Gear retraction test,Landing Gear,Mateo Ivanov,+91-9869854707,2.6,COMPLETED,New batch record loaded during the live run.
+WO-N00204,AC-0234,2026-11-01,Fuel filter replacement,Fuel,Zara Lindqvist,+91-9843822176,0.0,COMPLETED,New batch record loaded during the live run.
+WO-N00205,AC-0043,2026-11-02,Borescope inspection,Engine,Leila Reyes,+91-9851270826,0.5,COMPLETED,New batch record loaded during the live run.
+WO-N00206,AC-0052,2026-11-02,Brake assembly replacement,Landing Gear,Liam Ivanov,+91-9854894130,11.4,COMPLETED,New batch record loaded during the live run.
+WO-N00207,AC-0148,2026-11-02,Flap track lubrication,Flight Controls,Liam Moreau,+91-9889181803,7.2,COMPLETED,New batch record loaded during the live run.
+WO-N00208,,2026-11-01,Brake assembly replacement,Landing Gear,Omar Moreau,+91-9842895280,4.3,COMPLETED,New batch record loaded during the live run.
+WO-N00209,AC-0268,2026-11-02,Gear retraction test,Landing Gear,Priya Novak,+91-9848485274,3.9,COMPLETED,New batch record loaded during the live run.
+WO-N00210,AC-0294,2026-11-02,Brake assembly replacement,Landing Gear,Liam Ivanov,+91-9888002082,9.9,COMPLETED,New batch record loaded during the live run.
+WO-N00211,AC-0230,2026-11-02,Accumulator pre-charge check,Hydraulics,Leila Navarro,+91-9881918030,3.6,COMPLETED,New batch record loaded during the live run.
+WO-N00212,AC-0147,2026-11-01,Brake assembly replacement,Landing Gear,Kabir Navarro,+91-9871031798,2.6,COMPLETED,New batch record loaded during the live run.
+WO-N00213,AC-0098,2026-11-01,Borescope inspection,Engine,Clara Rossi,+91-9869533476,1.4,COMPLETED,New batch record loaded during the live run.
+WO-N00214,AC-0225,2026-11-02,Oil pump overhaul,Engine,Lucas Sharma,+91-9827989543,6.0,COMPLETED,New batch record loaded during the live run.
+WO-N00215,AC-0167,2026-11-03,IMU recalibration,Avionics,Priya Ivanov,+91-9869526785,1.8,COMPLETED,New batch record loaded during the live run.
+WO-N00216,AC-0029,2026-11-02,Fuel filter replacement,Fuel,Liam Moreau,+91-9889181803,2.8,COMPLETED,New batch record loaded during the live run.
+WO-N00217,AC-0152,2026-11-03,Hydraulic filter replacement,Hydraulics,Maya Kapoor,+91-9857518847,1.8,COMPLETED,New batch record loaded during the live run.
+WO-N00218,AC-0119,2026-11-01,Gear retraction test,Landing Gear,Jonas Dubois,+91-9853564284,0.2,COMPLETED,New batch record loaded during the live run.
+WO-N00219,AC-0135,2026-11-01,Fuel filter replacement,Fuel,Maya Haddad,+91-9874513523,12.2,COMPLETED,New batch record loaded during the live run.
+WO-N00220,AC-0283,2026-11-01,Oil pump overhaul,Engine,Liam Moreau,+91-9889181803,2.2,COMPLETED,New batch record loaded during the live run.
+WO-N00221,AC-0013,2026-11-01,Gear retraction test,Landing Gear,Hana Rossi,+91-9833875416,2.0,COMPLETED,New batch record loaded during the live run.
+WO-N00222,AC-0092,2026-11-02,100-hour engine inspection,Engine,Noah Lindqvist,+91-9823916887,11.9,COMPLETED,New batch record loaded during the live run.
+WO-N00223,AC-0197,2026-11-01,Oil pump overhaul,Engine,Nina Haddad,+91-9892883952,3.1,COMPLETED,New batch record loaded during the live run.
+WO-N00224,AC-0176,2026-11-03,Accumulator pre-charge check,Hydraulics,Maya Brandt,+91-9881294524,3.3,COMPLETED,New batch record loaded during the live run.
+WO-N00225,AC-0071,2026-11-02,Flap track lubrication,Flight Controls,Lucas Moreau,+91-9817571690,10.7,COMPLETED,New batch record loaded during the live run.
+WO-N00226,AC-0224,2026-11-02,Flap track lubrication,Flight Controls,Ethan Tanaka,+91-9899661204,6.2,COMPLETED,New batch record loaded during the live run.
+WO-N00227,AC-0300,2026-11-03,Fuel filter replacement,Fuel,Mateo Ivanov,+91-9869854707,3.7,COMPLETED,New batch record loaded during the live run.
+WO-N00228,AC-0289,2026-11-01,100-hour engine inspection,Engine,Lucas Moreau,+91-9817571690,3.4,COMPLETED,New batch record loaded during the live run.
+WO-N00229,AC-0061,2026-11-02,100-hour engine inspection,Engine,Liam Ivanov,+91-9888002082,1.1,COMPLETED,New batch record loaded during the live run.
+WO-N00230,AC-0122,2026-11-02,Oil pump overhaul,Engine,Zara Olsen,+91-9831347944,4.8,COMPLETED,New batch record loaded during the live run.
+WO-N00231,,2026-11-01,Flap track lubrication,Flight Controls,Zara Lindqvist,+91-9843822176,2.1,COMPLETED,New batch record loaded during the live run.
+WO-N00232,AC-0002,2026-11-01,Flap track lubrication,Flight Controls,Leila Reyes,+91-9851270826,4.1,COMPLETED,New batch record loaded during the live run.
+WO-N00233,AC-0035,2026-11-02,IMU recalibration,Avionics,Jonas Brandt,+91-9885213559,5.2,COMPLETED,New batch record loaded during the live run.
+WO-N00234,AC-0102,2026-11-02,Oil pump overhaul,Engine,Hana Rossi,+91-9833875416,2.9,COMPLETED,New batch record loaded during the live run.
+WO-N00235,AC-0067,2026-11-03,Fuel filter replacement,Fuel,Priya Ivanov,+91-9869526785,1.0,COMPLETED,New batch record loaded during the live run.
+WO-N00236,AC-0076,2026-11-01,Oil pump overhaul,Engine,Isha Tanaka,+91-9846217951,5.0,COMPLETED,New batch record loaded during the live run.
+WO-N00237,AC-0296,2026-11-02,Gear retraction test,Landing Gear,Liam Ivanov,+91-9854894130,0.7,COMPLETED,New batch record loaded during the live run.
+WO-N00238,AC-0134,2026-11-02,Borescope inspection,Engine,Clara Mehta,+91-9845614387,2.7,COMPLETED,New batch record loaded during the live run.
+WO-N00239,AC-0135,2026-11-01,Hydraulic filter replacement,Hydraulics,Liam Ivanov,+91-9888002082,0.1,COMPLETED,New batch record loaded during the live run.
+WO-N00240,AC-0048,2026-11-02,IMU recalibration,Avionics,Liam Moreau,+91-9889181803,-1.0,COMPLETED,New batch record loaded during the live run.
+WO-N00241,AC-0030,2026-11-03,Borescope inspection,Engine,Lucas Moreau,+91-9817571690,4.9,COMPLETED,New batch record loaded during the live run.
+WO-N00242,AC-0084,2026-11-01,Fuel filter replacement,Fuel,Nina Ivanov,+91-9826021005,1.9,COMPLETED,New batch record loaded during the live run.
+WO-N00243,AC-0152,2026-11-02,Borescope inspection,Engine,Liam Ivanov,+91-9888002082,0.8,COMPLETED,New batch record loaded during the live run.
+WO-N00244,AC-0034,2026-11-02,Flap track lubrication,Flight Controls,Clara Mehta,+91-9845614387,9.2,COMPLETED,New batch record loaded during the live run.
+WO-N00245,AC-0288,2026-11-03,Flap track lubrication,Flight Controls,Sofia Reyes,+91-9858565277,0.3,COMPLETED,New batch record loaded during the live run.
+WO-N00246,AC-0005,2026-11-02,100-hour engine inspection,Engine,Kabir Okafor,+91-9860774152,1.2,COMPLETED,New batch record loaded during the live run.
+WO-N00247,AC-0205,2026-11-02,100-hour engine inspection,Engine,Mateo Fischer,+91-9863642343,0.3,COMPLETED,New batch record loaded during the live run.
+WO-N00248,AC-0201,2026-11-02,Hydraulic filter replacement,Hydraulics,Priya Ivanov,+91-9869526785,0.8,COMPLETED,New batch record loaded during the live run.
+WO-N00249,AC-0077,2026-11-02,Hydraulic filter replacement,Hydraulics,Zara Mehta,+91-9892715897,22.1,COMPLETED,New batch record loaded during the live run.
+WO-N00250,AC-0230,2026-11-02,Fuel filter replacement,Fuel,Hana Brandt,+91-9863542094,1.6,COMPLETED,New batch record loaded during the live run.
+WO-N00251,AC-0224,2026-11-03,Brake assembly replacement,Landing Gear,Clara Rossi,+91-9869533476,15.2,COMPLETED,New batch record loaded during the live run.
+WO-N00252,AC-0183,2026-11-03,Fuel filter replacement,Fuel,Isha Ivanov,+91-9844888430,2.9,COMPLETED,New batch record loaded during the live run.
+WO-N00253,AC-0063,2026-11-02,100-hour engine inspection,Engine,Omar Tanaka,+91-9875877124,0.9,COMPLETED,New batch record loaded during the live run.
+WO-N00254,AC-0012,2026-11-03,Fuel filter replacement,Fuel,Zara Mehta,+91-9892715897,0.7,COMPLETED,New batch record loaded during the live run.
+WO-N00255,,2026-11-03,Fuel filter replacement,Fuel,Leila Kapoor,+91-9891320348,3.6,COMPLETED,New batch record loaded during the live run.
+WO-N00256,AC-0086,2026-11-02,Flap track lubrication,Flight Controls,Liam Moreau,+91-9889181803,7.2,COMPLETED,New batch record loaded during the live run.
+WO-N00257,AC-0028,2026-11-03,Flap track lubrication,Flight Controls,Noah Lindqvist,+91-9823916887,0.1,COMPLETED,New batch record loaded during the live run.
+WO-N00258,AC-0272,2026-11-02,Oil pump overhaul,Engine,Zara Olsen,+91-9831347944,1.7,COMPLETED,New batch record loaded during the live run.
+WO-N00259,AC-0219,2026-11-03,Oil pump overhaul,Engine,Clara Mehta,+91-9845614387,0.5,COMPLETED,New batch record loaded during the live run.
+WO-N00260,AC-0021,2026-11-01,Oil pump overhaul,Engine,Noah Lindqvist,+91-9823916887,0.6,COMPLETED,New batch record loaded during the live run.
+WO-N00261,AC-0274,2026-11-02,Flap track lubrication,Flight Controls,Aarav Fischer,+91-9813620583,15.7,COMPLETED,New batch record loaded during the live run.
+WO-N00262,AC-0279,2026-11-01,Flap track lubrication,Flight Controls,Leila Sharma,+91-9899062118,2.9,COMPLETED,New batch record loaded during the live run.
+WO-N00263,AC-0001,2026-11-02,Borescope inspection,Engine,Sofia Reyes,+91-9858565277,9.6,COMPLETED,New batch record loaded during the live run.
+WO-N00264,AC-0158,2026-11-01,Brake assembly replacement,Landing Gear,Omar Tanaka,+91-9875877124,19.5,COMPLETED,New batch record loaded during the live run.
+WO-N00265,AC-0215,2026-11-03,Oil pump overhaul,Engine,Leila Yilmaz,+91-9886772662,1.4,COMPLETED,New batch record loaded during the live run.
+WO-N00266,AC-0103,2026-11-02,Flap track lubrication,Flight Controls,Priya Ivanov,+91-9869526785,3.1,COMPLETED,New batch record loaded during the live run.
+WO-N00267,AC-0028,2026-11-02,IMU recalibration,Avionics,Kabir Okafor,+91-9860774152,6.0,COMPLETED,New batch record loaded during the live run.
+WO-N00268,AC-0098,2026-11-01,100-hour engine inspection,Engine,Nina Yilmaz,+91-9897258245,5.8,COMPLETED,New batch record loaded during the live run.
+WO-N00269,AC-0052,2026-11-02,Fuel filter replacement,Fuel,Nina Brandt,+91-9822051201,0.7,COMPLETED,New batch record loaded during the live run.
+WO-N00270,AC-0273,2026-11-01,Flap track lubrication,Flight Controls,Zara Olsen,+91-9831347944,2.1,COMPLETED,New batch record loaded during the live run.
+WO-N00271,AC-0100,03/11/2026,Accumulator pre-charge check,Hydraulics,Hana Rossi,+91-9833875416,4.0,COMPLETED,New batch record loaded during the live run.
+WO-N00272,AC-0113,2026-11-03,Accumulator pre-charge check,Hydraulics,Leila Navarro,+91-9881918030,4.6,COMPLETED,New batch record loaded during the live run.
+WO-N00273,,2026-11-01,IMU recalibration,Avionics,Ethan Tanaka,+91-9899661204,6.8,COMPLETED,New batch record loaded during the live run.
+WO-N00274,AC-0291,2026-11-01,100-hour engine inspection,Engine,Clara Mehta,+91-9845614387,7.8,COMPLETED,New batch record loaded during the live run.
+WO-N00275,AC-0262,2026-11-01,Fuel filter replacement,Fuel,Priya Novak,+91-9848485274,2.6,COMPLETED,New batch record loaded during the live run.
+WO-N00276,AC-0148,2026-11-01,100-hour engine inspection,Engine,Jonas Kapoor,+91-9852543868,7.0,COMPLETED,New batch record loaded during the live run.
+WO-N00277,AC-0104,2026-11-02,Borescope inspection,Engine,Sofia Reyes,+91-9858565277,1.6,COMPLETED,New batch record loaded during the live run.
+WO-N00278,AC-0076,2026-11-03,Accumulator pre-charge check,Hydraulics,Aarav Fischer,+91-9813620583,3.3,COMPLETED,New batch record loaded during the live run.
+WO-N00279,AC-0137,2026-11-01,Flap track lubrication,Flight Controls,Leila Sharma,+91-9899062118,0.6,COMPLETED,New batch record loaded during the live run.
+WO-N00280,AC-0049,2026-11-03,IMU recalibration,Avionics,Jonas Dubois,+91-9853564284,0.5,COMPLETED,New batch record loaded during the live run.
+WO-N00281,AC-0003,2026-11-01,Borescope inspection,Engine,Aarav Lindqvist,+91-9862775524,4.9,COMPLETED,New batch record loaded during the live run.
+WO-N00282,AC-0169,2026-11-02,Gear retraction test,Landing Gear,Liam Yilmaz,+91-9899566766,6.1,COMPLETED,New batch record loaded during the live run.
+WO-N00283,AC-0019,2026-11-02,Fuel filter replacement,Fuel,Arjun Ivanov,+91-9884391654,7.7,COMPLETED,New batch record loaded during the live run.
+WO-N00284,AC-0224,2026-11-01,Oil pump overhaul,Engine,Hana Navarro,+91-9825262425,4.8,COMPLETED,New batch record loaded during the live run.
+WO-N00285,,2026-11-03,Borescope inspection,Engine,Hana Okafor,+91-9853118308,7.0,COMPLETED,New batch record loaded during the live run.
+WO-N00286,AC-0137,2026-11-02,Gear retraction test,Landing Gear,Hana Navarro,+91-9825262425,6.5,COMPLETED,New batch record loaded during the live run.
+WO-N00287,AC-0281,2026-11-03,Flap track lubrication,Flight Controls,Kabir Navarro,+91-9871031798,8.2,COMPLETED,New batch record loaded during the live run.
+WO-N00288,AC-0171,2026-11-02,Brake assembly replacement,Landing Gear,Nina Haddad,+91-9892883952,0.1,COMPLETED,New batch record loaded during the live run.
+WO-N00289,AC-0044,2026-11-02,Accumulator pre-charge check,Hydraulics,Maya Kapoor,+91-9821084441,1.7,COMPLETED,New batch record loaded during the live run.
+WO-N00290,AC-0082,2026-11-02,Oil pump overhaul,Engine,Leila Kapoor,+91-9891320348,0.6,COMPLETED,New batch record loaded during the live run.
+WO-N00291,AC-0283,2026-11-02,Flap track lubrication,Flight Controls,Leila Sharma,+91-9899062118,4.2,COMPLETED,New batch record loaded during the live run.
+WO-N00292,AC-0257,2026-11-03,100-hour engine inspection,Engine,Mateo Dubois,+91-9844499851,8.0,COMPLETED,New batch record loaded during the live run.
+WO-N00293,AC-0187,2026-11-02,Hydraulic filter replacement,Hydraulics,Clara Rossi,+91-9869533476,6.2,COMPLETED,New batch record loaded during the live run.
+WO-N00294,AC-0028,2026-11-02,IMU recalibration,Avionics,Jonas Dubois,+91-9853564284,1.6,COMPLETED,New batch record loaded during the live run.
+WO-N00295,AC-0245,2026-11-03,Brake assembly replacement,Landing Gear,Hana Rossi,+91-9833875416,1.8,COMPLETED,New batch record loaded during the live run.
+WO-N00296,AC-0134,2026-11-02,Hydraulic filter replacement,Hydraulics,Nina Brandt,+91-9822051201,6.7,COMPLETED,New batch record loaded during the live run.
+WO-N00297,,2026-11-03,IMU recalibration,Avionics,Sofia Okafor,+91-9828652348,0.4,COMPLETED,New batch record loaded during the live run.
+WO-N00298,AC-0278,2026-11-02,Flap track lubrication,Flight Controls,Noah Lindqvist,+91-9823916887,17.0,COMPLETED,New batch record loaded during the live run.
+WO-N00299,AC-0235,2026-11-03,Brake assembly replacement,Landing Gear,Zara Mehta,+91-9892715897,7.8,COMPLETED,New batch record loaded during the live run.
+WO-N00300,AC-0123,2026-11-02,Fuel filter replacement,Fuel,Sofia Singh,+91-9843023179,3.2,COMPLETED,New batch record loaded during the live run.
+WO-N00301,AC-0078,2026-11-01,Oil pump overhaul,Engine,Leila Yilmaz,+91-9886772662,13.1,COMPLETED,New batch record loaded during the live run.
+WO-N00302,AC-0106,2026-11-03,Flap track lubrication,Flight Controls,Jonas Kapoor,+91-9852543868,2.8,COMPLETED,New batch record loaded during the live run.
+WO-N00303,AC-0063,2026-11-01,Oil pump overhaul,Engine,Hana Fischer,+91-9896733697,10.1,COMPLETED,New batch record loaded during the live run.
+WO-N00304,AC-0009,2026-11-02,Fuel filter replacement,Fuel,Aarav Fischer,+91-9813620583,0.2,COMPLETED,New batch record loaded during the live run.
+WO-N00305,AC-0036,2026-11-03,Gear retraction test,Landing Gear,Liam Moreau,+91-9889181803,2.3,COMPLETED,New batch record loaded during the live run.
+WO-N00306,AC-0073,2026-11-03,Hydraulic filter replacement,Hydraulics,Nina Brandt,+91-9822051201,2.0,COMPLETED,New batch record loaded during the live run.
+WO-N00307,AC-0078,2026-11-03,Accumulator pre-charge check,Hydraulics,Leila Navarro,+91-9881918030,16.1,COMPLETED,New batch record loaded during the live run.
+WO-N00308,AC-0246,2026-11-02,Accumulator pre-charge check,Hydraulics,Maya Kapoor,+91-9821084441,1.6,COMPLETED,New batch record loaded during the live run.
+WO-N00309,AC-0156,2026-11-02,100-hour engine inspection,Engine,Sofia Reyes,+91-9858565277,5.1,COMPLETED,New batch record loaded during the live run.
+WO-N00310,AC-0226,2026-11-02,Oil pump overhaul,Engine,Lucas Sharma,+91-9827989543,1.9,COMPLETED,New batch record loaded during the live run.
+WO-N00311,AC-0094,2026-11-02,Flap track lubrication,Flight Controls,Aarav Navarro,+91-9855069605,1.4,COMPLETED,New batch record loaded during the live run.
+WO-N00312,AC-0218,2026-11-01,Flap track lubrication,Flight Controls,Nina Brandt,+91-9822051201,1.3,COMPLETED,New batch record loaded during the live run.
+WO-N00313,AC-0103,2026-11-03,IMU recalibration,Avionics,Isha Tanaka,+91-9846217951,1.0,COMPLETED,New batch record loaded during the live run.
+WO-N00314,AC-0044,2026-11-02,Fuel filter replacement,Fuel,Omar Moreau,+91-9842895280,0.4,COMPLETED,New batch record loaded during the live run.
+WO-N00315,AC-0285,2026-11-02,IMU recalibration,Avionics,Priya Novak,+91-9826882314,7.0,COMPLETED,New batch record loaded during the live run.
+WO-N00316,AC-0229,2026-11-03,Hydraulic filter replacement,Hydraulics,Leila Yilmaz,+91-9886772662,6.5,COMPLETED,New batch record loaded during the live run.
+WO-N00317,AC-0289,2026-11-03,Borescope inspection,Engine,Ethan Tanaka,+91-9899661204,8.4,COMPLETED,New batch record loaded during the live run.
+WO-N00318,AC-0130,2026-11-03,Fuel filter replacement,Fuel,Kabir Okafor,+91-9860774152,0.3,COMPLETED,New batch record loaded during the live run.
+WO-N00319,AC-0150,2026-11-01,Oil pump overhaul,Engine,Mateo Fischer,+91-9863642343,3.1,COMPLETED,New batch record loaded during the live run.
+WO-N00320,AC-0266,2026-11-02,Borescope inspection,Engine,Isha Tanaka,+91-9846217951,1.4,COMPLETED,New batch record loaded during the live run.
+WO-N00321,AC-0210,2026-11-02,Oil pump overhaul,Engine,Hana Okafor,+91-9853118308,3.4,COMPLETED,New batch record loaded during the live run.
+WO-N00322,AC-0254,2026-11-01,IMU recalibration,Avionics,Isha Tanaka,+91-9846217951,4.7,COMPLETED,New batch record loaded during the live run.
+WO-N00323,AC-0244,2026-11-03,IMU recalibration,Avionics,Hana Rossi,+91-9833875416,0.9,COMPLETED,New batch record loaded during the live run.
+WO-N00324,AC-0283,2026-11-02,Hydraulic filter replacement,Hydraulics,Liam Yilmaz,+91-9899566766,0.5,COMPLETED,New batch record loaded during the live run.
+WO-N00325,AC-0079,2026-11-03,IMU recalibration,Avionics,Leila Reyes,+91-9851270826,4.2,COMPLETED,New batch record loaded during the live run.
+WO-N00326,AC-0154,2026-11-01,Gear retraction test,Landing Gear,Clara Rossi,+91-9869533476,1.4,COMPLETED,New batch record loaded during the live run.
+WO-N00327,AC-0028,2026-11-02,Flap track lubrication,Flight Controls,Hana Navarro,+91-9825262425,2.8,COMPLETED,New batch record loaded during the live run.
+WO-N00328,AC-0256,2026-11-03,Accumulator pre-charge check,Hydraulics,Lucas Moreau,+91-9817571690,7.9,COMPLETED,New batch record loaded during the live run.
+WO-N00329,AC-0163,2026-11-03,Fuel filter replacement,Fuel,Mateo Dubois,+91-9844499851,5.5,COMPLETED,New batch record loaded during the live run.
+WO-N00330,AC-0134,2026-11-03,Brake assembly replacement,Landing Gear,Nina Yilmaz,+91-9897258245,-1.0,COMPLETED,New batch record loaded during the live run.
+WO-N00331,AC-0192,2026-11-02,Hydraulic filter replacement,Hydraulics,Kabir Navarro,+91-9871031798,1.4,COMPLETED,New batch record loaded during the live run.
+WO-N00332,AC-0125,2026-11-03,100-hour engine inspection,Engine,Aarav Costa,+91-9865839854,2.9,COMPLETED,New batch record loaded during the live run.
+WO-N00333,AC-0128,2026-11-01,Brake assembly replacement,Landing Gear,Nina Brandt,+91-9822051201,0.6,COMPLETED,New batch record loaded during the live run.
+WO-N00334,AC-0213,2026-11-03,Gear retraction test,Landing Gear,Arjun Ivanov,+91-9884391654,1.3,COMPLETED,New batch record loaded during the live run.
+WO-N00335,AC-0239,2026-11-02,Fuel filter replacement,Fuel,Isha Ivanov,+91-9844888430,16.6,COMPLETED,New batch record loaded during the live run.
+WO-N00336,AC-0300,2026-11-01,Fuel filter replacement,Fuel,Isha Ivanov,+91-9844888430,4.3,COMPLETED,New batch record loaded during the live run.
+WO-N00337,AC-0097,2026-11-01,IMU recalibration,Avionics,Isha Reyes,+91-9857550434,3.0,COMPLETED,New batch record loaded during the live run.
+WO-N00338,AC-0091,2026-11-02,Borescope inspection,Engine,Maya Kapoor,+91-9821084441,2.4,COMPLETED,New batch record loaded during the live run.
+WO-N00339,AC-0057,2026-11-01,Flap track lubrication,Flight Controls,Zara Mehta,+91-9892715897,6.6,COMPLETED,New batch record loaded during the live run.
+WO-N00340,AC-0117,2026-11-01,Borescope inspection,Engine,Aarav Navarro,+91-9855069605,15.0,COMPLETED,New batch record loaded during the live run.
+WO-N00341,AC-0152,2026-11-02,Gear retraction test,Landing Gear,Priya Lindqvist,+91-9842689887,2.4,COMPLETED,New batch record loaded during the live run.
+WO-N00342,AC-0107,2026-11-03,Gear retraction test,Landing Gear,Lucas Sharma,+91-9827989543,3.4,COMPLETED,New batch record loaded during the live run.
+WO-N00343,AC-0118,2026-11-02,Oil pump overhaul,Engine,Isha Tanaka,+91-9846217951,1.2,COMPLETED,New batch record loaded during the live run.
+WO-N00344,AC-0145,2026-11-02,Gear retraction test,Landing Gear,Aarav Lindqvist,+91-9862775524,0.1,COMPLETED,New batch record loaded during the live run.
+WO-N00345,AC-0029,2026-11-02,Borescope inspection,Engine,Isha Reyes,+91-9857550434,11.0,COMPLETED,New batch record loaded during the live run.
+WO-N00346,AC-0242,2026-11-02,Hydraulic filter replacement,Hydraulics,Zara Olsen,+91-9831347944,0.5,COMPLETED,New batch record loaded during the live run.
+WO-N00347,AC-0122,2026-11-03,100-hour engine inspection,Engine,Aarav Costa,+91-9865839854,13.9,COMPLETED,New batch record loaded during the live run.
+WO-N00348,AC-0201,2026-11-01,Fuel filter replacement,Fuel,Kabir Navarro,+91-9871031798,1.7,COMPLETED,New batch record loaded during the live run.
+WO-N00349,AC-0228,2026-11-03,Fuel filter replacement,Fuel,Hana Navarro,+91-9825262425,15.8,COMPLETED,New batch record loaded during the live run.
+WO-N00350,AC-0176,2026-11-02,Fuel filter replacement,Fuel,Kabir Okafor,+91-9860774152,7.7,COMPLETED,New batch record loaded during the live run.
+WO-N00351,AC-0240,2026-11-02,Fuel filter replacement,Fuel,Aarav Costa,+91-9865839854,3.0,COMPLETED,New batch record loaded during the live run.
+WO-N00352,AC-0141,2026-11-01,Borescope inspection,Engine,Maya Brandt,+91-9881294524,0.9,COMPLETED,New batch record loaded during the live run.
+WO-N00353,AC-0290,2026-11-01,Fuel filter replacement,Fuel,Hana Navarro,+91-9825262425,2.8,COMPLETED,New batch record loaded during the live run.
+WO-N00354,AC-0263,2026-11-01,100-hour engine inspection,Engine,Hana Navarro,+91-9825262425,0.6,COMPLETED,New batch record loaded during the live run.
+WO-N00355,AC-0040,2026-11-01,IMU recalibration,Avionics,Isha Ivanov,+91-9844888430,6.7,COMPLETED,New batch record loaded during the live run.
+WO-N00356,AC-0169,2026-11-02,Oil pump overhaul,Engine,Sofia Okafor,+91-9828652348,0.5,COMPLETED,New batch record loaded during the live run.
+WO-N00357,AC-0275,2026-11-03,100-hour engine inspection,Engine,Leila Sharma,+91-9899062118,10.2,COMPLETED,New batch record loaded during the live run.
+WO-N00358,AC-0202,2026-11-01,Fuel filter replacement,Fuel,Zara Lindqvist,+91-9843822176,9.2,COMPLETED,New batch record loaded during the live run.
+WO-N00359,AC-0278,2026-11-03,Fuel filter replacement,Fuel,Jonas Brandt,+91-9885213559,10.4,COMPLETED,New batch record loaded during the live run.
+WO-N00360,AC-0246,2026-11-03,Accumulator pre-charge check,Hydraulics,Aarav Navarro,+91-9855069605,1.7,COMPLETED,New batch record loaded during the live run.
+WO-N00361,AC-0270,2026-11-03,Accumulator pre-charge check,Hydraulics,Hana Rossi,+91-9833875416,8.8,COMPLETED,New batch record loaded during the live run.
+WO-N00362,AC-0062,2026-11-01,IMU recalibration,Avionics,Hana Okafor,+91-9853118308,2.7,COMPLETED,New batch record loaded during the live run.
+WO-N00363,AC-0206,2026-11-01,Brake assembly replacement,Landing Gear,Lucas Moreau,+91-9817571690,6.7,COMPLETED,New batch record loaded during the live run.
+WO-N00364,AC-0219,2026-11-03,Borescope inspection,Engine,Liam Moreau,+91-9889181803,1.9,COMPLETED,New batch record loaded during the live run.
+WO-N00365,AC-0155,2026-11-01,Gear retraction test,Landing Gear,Leila Reyes,+91-9851270826,1.7,COMPLETED,New batch record loaded during the live run.
+WO-N00366,AC-0048,2026-11-02,Gear retraction test,Landing Gear,Zara Lindqvist,+91-9843822176,5.2,COMPLETED,New batch record loaded during the live run.
+WO-N00367,AC-0102,2026-11-02,100-hour engine inspection,Engine,Zara Lindqvist,+91-9843822176,0.8,COMPLETED,New batch record loaded during the live run.
+WO-N00368,,2026-11-03,Borescope inspection,Engine,Ethan Tanaka,+91-9899661204,9.7,COMPLETED,New batch record loaded during the live run.
+WO-N00369,AC-0161,2026-11-01,100-hour engine inspection,Engine,Aarav Navarro,+91-9855069605,0.9,COMPLETED,New batch record loaded during the live run.
+WO-N00370,AC-0296,2026-11-01,Fuel filter replacement,Fuel,Priya Novak,+91-9826882314,0.3,COMPLETED,New batch record loaded during the live run.
+WO-N00371,AC-0067,2026-11-01,Gear retraction test,Landing Gear,Zara Lindqvist,+91-9843822176,1.0,COMPLETED,New batch record loaded during the live run.
+WO-N00372,,2026-11-03,100-hour engine inspection,Engine,Nina Ivanov,+91-9826021005,1.0,COMPLETED,New batch record loaded during the live run.
+WO-N00373,AC-0132,2026-11-01,Gear retraction test,Landing Gear,Hana Brandt,+91-9863542094,1.6,COMPLETED,New batch record loaded during the live run.
+WO-N00374,AC-0100,2026-11-03,100-hour engine inspection,Engine,Leila Reyes,+91-9851270826,1.7,COMPLETED,New batch record loaded during the live run.
+WO-N00375,AC-0035,2026-11-03,Borescope inspection,Engine,Lucas Sharma,+91-9827989543,2.1,COMPLETED,New batch record loaded during the live run.
+WO-N00376,AC-0197,03/11/2026,Hydraulic filter replacement,Hydraulics,Priya Novak,+91-9826882314,3.0,COMPLETED,New batch record loaded during the live run.
+WO-N00377,AC-0019,2026-11-03,Gear retraction test,Landing Gear,Priya Ivanov,+91-9869526785,4.5,COMPLETED,New batch record loaded during the live run.
+WO-N00378,AC-0188,2026-11-01,Flap track lubrication,Flight Controls,Liam Yilmaz,+91-9899566766,2.0,COMPLETED,New batch record loaded during the live run.
+WO-N00379,AC-0286,2026-11-02,Accumulator pre-charge check,Hydraulics,Aarav Costa,+91-9865839854,0.4,COMPLETED,New batch record loaded during the live run.
+WO-N00380,AC-0067,2026-11-02,IMU recalibration,Avionics,Kabir Navarro,+91-9871031798,3.5,COMPLETED,New batch record loaded during the live run.
+WO-N00381,AC-0016,2026-11-02,Fuel filter replacement,Fuel,Liam Ivanov,+91-9888002082,0.2,COMPLETED,New batch record loaded during the live run.
+WO-N00382,AC-0219,2026-11-03,Hydraulic filter replacement,Hydraulics,Nina Brandt,+91-9822051201,3.7,COMPLETED,New batch record loaded during the live run.
+WO-N00383,AC-0176,2026-11-01,Borescope inspection,Engine,Isha Tanaka,+91-9846217951,2.9,COMPLETED,New batch record loaded during the live run.
+WO-N00384,AC-0194,2026-11-02,IMU recalibration,Avionics,Sofia Okafor,+91-9828652348,4.0,COMPLETED,New batch record loaded during the live run.
+WO-N00385,AC-0061,2026-11-02,Borescope inspection,Engine,Priya Novak,+91-9848485274,0.3,COMPLETED,New batch record loaded during the live run.
+WO-N00386,AC-0077,2026-11-01,IMU recalibration,Avionics,Liam Moreau,+91-9889181803,8.5,COMPLETED,New batch record loaded during the live run.
+WO-N00387,AC-0181,2026-11-01,Gear retraction test,Landing Gear,Liam Moreau,+91-9889181803,0.4,COMPLETED,New batch record loaded during the live run.
+WO-N00388,AC-0259,2026-11-01,Hydraulic filter replacement,Hydraulics,Isha Ivanov,+91-9844888430,14.6,COMPLETED,New batch record loaded during the live run.
+WO-N00389,AC-0110,2026-11-03,Fuel filter replacement,Fuel,Zara Lindqvist,+91-9843822176,-1.0,COMPLETED,New batch record loaded during the live run.
+WO-N00390,AC-0282,03/11/2026,Hydraulic filter replacement,Hydraulics,Noah Lindqvist,+91-9823916887,4.2,COMPLETED,New batch record loaded during the live run.
+WO-N00391,AC-0118,2026-11-02,Borescope inspection,Engine,Mateo Dubois,+91-9844499851,1.6,COMPLETED,New batch record loaded during the live run.
+WO-N00392,AC-0263,2026-11-03,Brake assembly replacement,Landing Gear,Hana Brandt,+91-9863542094,1.9,COMPLETED,New batch record loaded during the live run.
+WO-N00393,AC-0097,2026-11-03,Fuel filter replacement,Fuel,Zara Olsen,+91-9831347944,1.6,COMPLETED,New batch record loaded during the live run.
+WO-N00394,AC-0287,2026-11-01,Gear retraction test,Landing Gear,Aarav Lindqvist,+91-9862775524,4.3,COMPLETED,New batch record loaded during the live run.
+WO-N00395,AC-0076,2026-11-02,100-hour engine inspection,Engine,Liam Yilmaz,+91-9899566766,0.9,COMPLETED,New batch record loaded during the live run.
+WO-N00396,AC-0294,2026-11-01,Hydraulic filter replacement,Hydraulics,Hana Navarro,+91-9825262425,0.8,COMPLETED,New batch record loaded during the live run.
+WO-N00397,AC-0227,2026-11-01,Fuel filter replacement,Fuel,Ethan Tanaka,+91-9899661204,3.4,COMPLETED,New batch record loaded during the live run.
+WO-N00398,AC-0282,2026-11-02,Oil pump overhaul,Engine,Maya Kapoor,+91-9821084441,10.3,COMPLETED,New batch record loaded during the live run.
+WO-N00399,AC-0150,2026-11-01,Oil pump overhaul,Engine,Kabir Navarro,+91-9871031798,2.2,COMPLETED,New batch record loaded during the live run.
+WO-N00400,AC-0068,2026-11-02,Borescope inspection,Engine,Nina Ivanov,+91-9826021005,5.2,COMPLETED,New batch record loaded during the live run.
+WO-N00401,AC-0207,2026-11-02,Gear retraction test,Landing Gear,Maya Haddad,+91-9852527162,3.8,COMPLETED,New batch record loaded during the live run.
+WO-N00402,AC-0040,2026-11-03,Borescope inspection,Engine,Hana Brandt,+91-9863542094,2.5,COMPLETED,New batch record loaded during the live run.
+WO-N00403,AC-0147,2026-11-01,Oil pump overhaul,Engine,Zara Mehta,+91-9892715897,2.7,COMPLETED,New batch record loaded during the live run.
+WO-N00404,AC-0132,2026-11-03,Brake assembly replacement,Landing Gear,Jonas Brandt,+91-9885213559,0.5,COMPLETED,New batch record loaded during the live run.
+WO-N00405,AC-0091,2026-11-03,Borescope inspection,Engine,Ethan Tanaka,+91-9899661204,4.5,COMPLETED,New batch record loaded during the live run.
+WO-N00406,AC-0235,2026-11-03,Gear retraction test,Landing Gear,Kabir Navarro,+91-9871031798,5.3,COMPLETED,New batch record loaded during the live run.
+WO-N00407,AC-0084,2026-11-01,Flap track lubrication,Flight Controls,Mateo Fischer,+91-9863642343,4.5,COMPLETED,New batch record loaded during the live run.
+WO-N00408,AC-0148,2026-11-01,Borescope inspection,Engine,Liam Moreau,+91-9889181803,0.0,COMPLETED,New batch record loaded during the live run.
+WO-N00409,AC-0269,2026-11-01,100-hour engine inspection,Engine,Mateo Dubois,+91-9844499851,2.9,COMPLETED,New batch record loaded during the live run.
+WO-N00410,AC-0093,2026-11-03,Flap track lubrication,Flight Controls,Zara Olsen,+91-9831347944,0.1,COMPLETED,New batch record loaded during the live run.
+WO-N00411,AC-0165,2026-11-03,Oil pump overhaul,Engine,Hana Navarro,+91-9825262425,22.4,COMPLETED,New batch record loaded during the live run.
+WO-N00412,AC-0280,2026-11-02,Brake assembly replacement,Landing Gear,Aarav Lindqvist,+91-9862775524,3.5,COMPLETED,New batch record loaded during the live run.
+WO-N00413,AC-0239,2026-11-01,Hydraulic filter replacement,Hydraulics,Clara Mehta,+91-9845614387,0.5,COMPLETED,New batch record loaded during the live run.
+WO-N00414,AC-0165,2026-11-01,Oil pump overhaul,Engine,Isha Reyes,+91-9857550434,2.8,COMPLETED,New batch record loaded during the live run.
+WO-N00415,AC-0204,2026-11-01,Fuel filter replacement,Fuel,Nina Haddad,+91-9892883952,6.4,COMPLETED,New batch record loaded during the live run.
+WO-N00416,AC-0120,2026-11-03,Flap track lubrication,Flight Controls,Liam Ivanov,+91-9888002082,1.0,COMPLETED,New batch record loaded during the live run.
+WO-N00417,AC-0012,03/11/2026,IMU recalibration,Avionics,Jonas Mehta,+91-9852921851,3.3,COMPLETED,New batch record loaded during the live run.
+WO-N00418,AC-0122,2026-11-03,Oil pump overhaul,Engine,Leila Reyes,+91-9851270826,0.3,COMPLETED,New batch record loaded during the live run.
+WO-N00419,AC-0056,2026-11-02,Brake assembly replacement,Landing Gear,Lucas Sharma,+91-9827989543,0.9,COMPLETED,New batch record loaded during the live run.
+WO-N00420,AC-0295,2026-11-02,Fuel filter replacement,Fuel,Maya Haddad,+91-9874513523,10.7,COMPLETED,New batch record loaded during the live run.
+WO-N00421,AC-0045,2026-11-02,100-hour engine inspection,Engine,Zara Mehta,+91-9892715897,0.0,COMPLETED,New batch record loaded during the live run.
+WO-N00422,AC-0127,2026-11-01,Borescope inspection,Engine,Hana Okafor,+91-9853118308,2.8,COMPLETED,New batch record loaded during the live run.
+WO-N00423,AC-0106,2026-11-01,Accumulator pre-charge check,Hydraulics,Liam Ivanov,+91-9854894130,0.4,COMPLETED,New batch record loaded during the live run.
+WO-N00424,AC-0200,2026-11-01,Accumulator pre-charge check,Hydraulics,Liam Yilmaz,+91-9899566766,10.4,COMPLETED,New batch record loaded during the live run.
+WO-N00425,AC-0145,2026-11-03,Gear retraction test,Landing Gear,Aarav Costa,+91-9865839854,15.3,COMPLETED,New batch record loaded during the live run.
+WO-N00426,AC-0064,2026-11-03,Flap track lubrication,Flight Controls,Sofia Okafor,+91-9828652348,6.2,COMPLETED,New batch record loaded during the live run.
+WO-N00427,AC-0163,03/11/2026,Accumulator pre-charge check,Hydraulics,Leila Kapoor,+91-9891320348,3.4,COMPLETED,New batch record loaded during the live run.
+WO-N00428,AC-0133,2026-11-03,Gear retraction test,Landing Gear,Jonas Dubois,+91-9853564284,5.3,COMPLETED,New batch record loaded during the live run.
+WO-N00429,AC-0082,2026-11-03,Oil pump overhaul,Engine,Leila Navarro,+91-9881918030,2.6,COMPLETED,New batch record loaded during the live run.
+WO-N00430,AC-0053,2026-11-03,IMU recalibration,Avionics,Sofia Okafor,+91-9828652348,2.4,COMPLETED,New batch record loaded during the live run.
+WO-N00431,AC-0028,2026-11-02,Flap track lubrication,Flight Controls,Nina Yilmaz,+91-9897258245,0.7,COMPLETED,New batch record loaded during the live run.
+WO-N00432,AC-0109,2026-11-02,Borescope inspection,Engine,Leila Yilmaz,+91-9886772662,-1.0,COMPLETED,New batch record loaded during the live run.
+WO-N00433,AC-0027,03/11/2026,Hydraulic filter replacement,Hydraulics,Arjun Ivanov,+91-9884391654,0.1,COMPLETED,New batch record loaded during the live run.
+WO-N00434,AC-0048,2026-11-03,Gear retraction test,Landing Gear,Mateo Dubois,+91-9844499851,1.1,COMPLETED,New batch record loaded during the live run.
+WO-N00435,AC-0225,2026-11-01,Oil pump overhaul,Engine,Mateo Ivanov,+91-9869854707,0.3,COMPLETED,New batch record loaded during the live run.
+WO-N00436,AC-0154,2026-11-01,100-hour engine inspection,Engine,Liam Ivanov,+91-9854894130,6.4,COMPLETED,New batch record loaded during the live run.
+WO-N00437,AC-0164,2026-11-03,Fuel filter replacement,Fuel,Sofia Reyes,+91-9858565277,7.8,COMPLETED,New batch record loaded during the live run.
+WO-N00438,AC-0119,2026-11-02,Brake assembly replacement,Landing Gear,Noah Lindqvist,+91-9823916887,4.5,COMPLETED,New batch record loaded during the live run.
+WO-N00439,AC-0240,2026-11-02,Oil pump overhaul,Engine,Isha Ivanov,+91-9844888430,0.6,COMPLETED,New batch record loaded during the live run.
+WO-N00440,AC-0090,2026-11-01,Fuel filter replacement,Fuel,Mateo Ivanov,+91-9869854707,12.8,COMPLETED,New batch record loaded during the live run.
+WO-N00441,AC-0243,2026-11-03,Gear retraction test,Landing Gear,Leila Sharma,+91-9899062118,4.8,COMPLETED,New batch record loaded during the live run.
+WO-N00442,AC-0059,2026-11-01,Borescope inspection,Engine,Mateo Fischer,+91-9863642343,5.5,COMPLETED,New batch record loaded during the live run.
+WO-N00443,AC-0082,2026-11-02,Accumulator pre-charge check,Hydraulics,Isha Reyes,+91-9857550434,5.3,COMPLETED,New batch record loaded during the live run.
+WO-N00444,AC-0288,2026-11-01,Oil pump overhaul,Engine,Aarav Fischer,+91-9813620583,1.1,COMPLETED,New batch record loaded during the live run.
+WO-N00445,AC-0222,2026-11-02,Borescope inspection,Engine,Nina Yilmaz,+91-9897258245,0.5,COMPLETED,New batch record loaded during the live run.
+WO-N00446,AC-0263,2026-11-02,Hydraulic filter replacement,Hydraulics,Leila Reyes,+91-9851270826,1.3,COMPLETED,New batch record loaded during the live run.
+WO-N00447,AC-0023,2026-11-02,IMU recalibration,Avionics,Priya Novak,+91-9848485274,5.2,COMPLETED,New batch record loaded during the live run.
+WO-N00448,AC-0120,2026-11-01,Hydraulic filter replacement,Hydraulics,Liam Yilmaz,+91-9899566766,0.5,COMPLETED,New batch record loaded during the live run.
+WO-N00449,AC-0209,2026-11-01,Oil pump overhaul,Engine,Hana Brandt,+91-9863542094,2.0,COMPLETED,New batch record loaded during the live run.
+WO-N00450,AC-0044,2026-11-03,Borescope inspection,Engine,Mateo Singh,+91-9885165361,3.3,COMPLETED,New batch record loaded during the live run.
+WO-N00451,AC-0234,2026-11-01,Fuel filter replacement,Fuel,Nina Haddad,+91-9892883952,7.6,COMPLETED,New batch record loaded during the live run.
+WO-N00452,AC-0036,2026-11-01,Brake assembly replacement,Landing Gear,Sofia Singh,+91-9843023179,2.0,COMPLETED,New batch record loaded during the live run.
+WO-N00453,AC-0269,2026-11-02,Gear retraction test,Landing Gear,Hana Fischer,+91-9896733697,8.7,COMPLETED,New batch record loaded during the live run.
+WO-N00454,AC-0250,2026-11-01,Flap track lubrication,Flight Controls,Hana Rossi,+91-9833875416,8.0,COMPLETED,New batch record loaded during the live run.
+WO-N00455,AC-0224,2026-11-02,Accumulator pre-charge check,Hydraulics,Priya Novak,+91-9826882314,10.5,COMPLETED,New batch record loaded during the live run.
+WO-N00456,AC-0254,2026-11-01,Accumulator pre-charge check,Hydraulics,Lucas Moreau,+91-9817571690,17.6,COMPLETED,New batch record loaded during the live run.
+WO-N00457,AC-0009,2026-11-02,Gear retraction test,Landing Gear,Nina Yilmaz,+91-9897258245,0.3,COMPLETED,New batch record loaded during the live run.
+WO-N00458,AC-0057,2026-11-02,Hydraulic filter replacement,Hydraulics,Lucas Sharma,+91-9827989543,4.6,COMPLETED,New batch record loaded during the live run.
+WO-N00459,AC-0135,2026-11-03,Borescope inspection,Engine,Kabir Navarro,+91-9871031798,4.3,COMPLETED,New batch record loaded during the live run.
+WO-N00460,AC-0134,2026-11-01,100-hour engine inspection,Engine,Liam Yilmaz,+91-9899566766,9.6,COMPLETED,New batch record loaded during the live run.
+WO-N00461,AC-0232,2026-11-01,Hydraulic filter replacement,Hydraulics,Omar Moreau,+91-9842895280,2.4,COMPLETED,New batch record loaded during the live run.
+WO-N00462,AC-0069,2026-11-02,Hydraulic filter replacement,Hydraulics,Mateo Ivanov,+91-9869854707,1.0,COMPLETED,New batch record loaded during the live run.
+WO-N00463,AC-0118,2026-11-02,Brake assembly replacement,Landing Gear,Jonas Dubois,+91-9853564284,1.0,COMPLETED,New batch record loaded during the live run.
+WO-N00464,AC-0192,2026-11-03,100-hour engine inspection,Engine,Sofia Okafor,+91-9828652348,7.4,COMPLETED,New batch record loaded during the live run.
+WO-N00465,AC-0128,2026-11-03,Brake assembly replacement,Landing Gear,Isha Ivanov,+91-9844888430,7.7,COMPLETED,New batch record loaded during the live run.
+WO-N00466,AC-0072,2026-11-03,Gear retraction test,Landing Gear,Jonas Dubois,+91-9853564284,3.9,COMPLETED,New batch record loaded during the live run.
+WO-N00467,AC-0089,2026-11-01,Brake assembly replacement,Landing Gear,Mateo Dubois,+91-9844499851,3.9,COMPLETED,New batch record loaded during the live run.
+WO-N00468,AC-0003,2026-11-01,Gear retraction test,Landing Gear,Kabir Okafor,+91-9860774152,9.0,COMPLETED,New batch record loaded during the live run.
+WO-N00469,,2026-11-01,IMU recalibration,Avionics,Lucas Moreau,+91-9817571690,3.0,COMPLETED,New batch record loaded during the live run.
+WO-N00470,AC-0054,2026-11-02,IMU recalibration,Avionics,Maya Kapoor,+91-9821084441,0.5,COMPLETED,New batch record loaded during the live run.
+WO-N00471,AC-0283,2026-11-01,Gear retraction test,Landing Gear,Nina Yilmaz,+91-9897258245,-1.0,COMPLETED,New batch record loaded during the live run.
+WO-N00472,AC-0138,2026-11-01,Brake assembly replacement,Landing Gear,Leila Yilmaz,+91-9886772662,-1.0,COMPLETED,New batch record loaded during the live run.
+WO-N00473,AC-0040,2026-11-03,Accumulator pre-charge check,Hydraulics,Aarav Navarro,+91-9855069605,0.1,COMPLETED,New batch record loaded during the live run.
+WO-N00474,AC-0179,2026-11-02,Borescope inspection,Engine,Hana Navarro,+91-9825262425,5.5,COMPLETED,New batch record loaded during the live run.
+WO-N00475,AC-0082,2026-11-03,Hydraulic filter replacement,Hydraulics,Isha Ivanov,+91-9844888430,1.8,COMPLETED,New batch record loaded during the live run.
+WO-N00476,AC-0179,2026-11-01,Flap track lubrication,Flight Controls,Mateo Dubois,+91-9844499851,-1.0,COMPLETED,New batch record loaded during the live run.
+WO-N00477,AC-0289,2026-11-01,Flap track lubrication,Flight Controls,Mateo Fischer,+91-9863642343,0.7,COMPLETED,New batch record loaded during the live run.
+WO-N00478,AC-0105,2026-11-01,100-hour engine inspection,Engine,Aarav Fischer,+91-9813620583,4.5,COMPLETED,New batch record loaded during the live run.
+WO-N00479,AC-0194,2026-11-02,100-hour engine inspection,Engine,Liam Ivanov,+91-9888002082,2.6,COMPLETED,New batch record loaded during the live run.
+WO-N00480,AC-0098,2026-11-01,Flap track lubrication,Flight Controls,Priya Ivanov,+91-9869526785,2.6,COMPLETED,New batch record loaded during the live run.
+WO-N00481,AC-0262,2026-11-03,100-hour engine inspection,Engine,Nina Brandt,+91-9822051201,8.4,COMPLETED,New batch record loaded during the live run.
+WO-N00482,AC-0200,2026-11-02,100-hour engine inspection,Engine,Liam Ivanov,+91-9888002082,1.3,COMPLETED,New batch record loaded during the live run.
+WO-N00483,AC-0226,2026-11-03,Fuel filter replacement,Fuel,Aarav Costa,+91-9865839854,13.8,COMPLETED,New batch record loaded during the live run.
+WO-N00484,AC-0229,2026-11-02,Hydraulic filter replacement,Hydraulics,Kabir Navarro,+91-9871031798,4.0,COMPLETED,New batch record loaded during the live run.
+WO-N00485,AC-0043,2026-11-01,Fuel filter replacement,Fuel,Aarav Lindqvist,+91-9862775524,4.9,COMPLETED,New batch record loaded during the live run.
+WO-N00486,AC-0078,2026-11-01,Oil pump overhaul,Engine,Isha Reyes,+91-9857550434,1.5,COMPLETED,New batch record loaded during the live run.
+WO-N00487,AC-0187,2026-11-01,Borescope inspection,Engine,Zara Lindqvist,+91-9843822176,5.5,COMPLETED,New batch record loaded during the live run.
+WO-N00488,AC-0066,2026-11-02,100-hour engine inspection,Engine,Liam Yilmaz,+91-9899566766,8.9,COMPLETED,New batch record loaded during the live run.
+WO-N00489,AC-0165,2026-11-01,Flap track lubrication,Flight Controls,Nina Ivanov,+91-9826021005,9.7,COMPLETED,New batch record loaded during the live run.
+WO-N00490,AC-0194,2026-11-01,Accumulator pre-charge check,Hydraulics,Mateo Singh,+91-9885165361,1.4,COMPLETED,New batch record loaded during the live run.
+WO-N00491,AC-0300,2026-11-03,Accumulator pre-charge check,Hydraulics,Omar Moreau,+91-9842895280,0.6,COMPLETED,New batch record loaded during the live run.
+WO-N00492,AC-0237,2026-11-03,IMU recalibration,Avionics,Priya Novak,+91-9826882314,0.1,COMPLETED,New batch record loaded during the live run.
+WO-N00493,AC-0215,2026-11-01,Flap track lubrication,Flight Controls,Sofia Singh,+91-9843023179,8.4,COMPLETED,New batch record loaded during the live run.
+WO-N00494,AC-0273,2026-11-02,Accumulator pre-charge check,Hydraulics,Lucas Moreau,+91-9817571690,1.8,COMPLETED,New batch record loaded during the live run.
+WO-N00495,AC-0075,2026-11-01,Borescope inspection,Engine,Liam Yilmaz,+91-9899566766,2.1,COMPLETED,New batch record loaded during the live run.
+WO-N00496,AC-0152,2026-11-01,Hydraulic filter replacement,Hydraulics,Mateo Dubois,+91-9844499851,1.2,COMPLETED,New batch record loaded during the live run.
+WO-N00497,AC-0123,2026-11-03,Brake assembly replacement,Landing Gear,Nina Haddad,+91-9892883952,-1.0,COMPLETED,New batch record loaded during the live run.
+WO-N00498,AC-0282,2026-11-02,Borescope inspection,Engine,Hana Okafor,+91-9853118308,7.5,COMPLETED,New batch record loaded during the live run.
+WO-N00499,AC-0189,2026-11-03,Borescope inspection,Engine,Zara Lindqvist,+91-9843822176,2.2,COMPLETED,New batch record loaded during the live run.
+WO-N00500,AC-0076,2026-11-02,Flap track lubrication,Flight Controls,Isha Reyes,+91-9857550434,-1.0,COMPLETED,New batch record loaded during the live run.
+WO-N00305,AC-0036,2026-11-03,Gear retraction test,Landing Gear,Liam Moreau,+91-9889181803,2.3,COMPLETED,New batch record loaded during the live run.
+WO-N00341,AC-0152,2026-11-02,Gear retraction test,Landing Gear,Priya Lindqvist,+91-9842689887,2.4,COMPLETED,New batch record loaded during the live run.
+WO-N00048,AC-0157,2026-11-03,IMU recalibration,Avionics,Liam Yilmaz,+91-9899566766,3.0,COMPLETED,New batch record loaded during the live run.
+WO-N00068,AC-0102,2026-11-02,Brake assembly replacement,Landing Gear,Maya Brandt,+91-9881294524,3.9,COMPLETED,New batch record loaded during the live run.
+WO-N00480,AC-0098,2026-11-01,Flap track lubrication,Flight Controls,Priya Ivanov,+91-9869526785,2.6,COMPLETED,New batch record loaded during the live run.
+WO-N00486,AC-0078,2026-11-01,Oil pump overhaul,Engine,Isha Reyes,+91-9857550434,1.5,COMPLETED,New batch record loaded during the live run.

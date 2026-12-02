@@ -1,0 +1,4 @@
+# Technician note TN-0106
+Document: TN-0106   Effective: 2026-07-30   Classification: INTERNAL
+
+AC-0155: replaced filter element after bypass indication E-120. Awaiting confirmation on next flight.

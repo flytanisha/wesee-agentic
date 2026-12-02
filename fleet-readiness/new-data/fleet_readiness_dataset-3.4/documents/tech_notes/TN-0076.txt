@@ -1,0 +1,4 @@
+# Technician note TN-0076
+Document: TN-0076   Effective: 2026-08-11   Classification: INTERNAL
+
+AC-0298: replaced filter element after bypass indication E-120. Awaiting confirmation on next flight.

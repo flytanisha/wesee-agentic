@@ -1,0 +1,6 @@
+# Service Bulletin SB-2026-011
+Document: SB-2026-011   Effective: 2026-07-22   Classification: INTERNAL
+
+Service Bulletin SB-2026-011 requires WT-10 operators to measure brake wear pins at every 50 flight hours instead of 100.
+
+Parts removed from service shall be tagged, bagged and returned to the quarantine store for disposition.

@@ -1,0 +1,64 @@
+# WX-200 Maintenance Manual - Engine
+Document: MM-WX-200-ENG   Effective: 2025-03-01   Classification: INTERNAL
+
+This chapter covers the engine system of the WX-200 transport. Personnel shall wear hearing protection and eye protection during ground runs.
+
+Cleanliness is essential. Cap all open lines and ports immediately after disconnecting.
+
+Operating limits for the WX-200 engine: maximum continuous oil temperature is 115 C, minimum oil pressure in flight is 42 psi, maximum exhaust gas temperature is 730 C and maximum vibration is 5.5 mm/s.
+
+The oil pump of the WX-200 shall be inspected every 800 flight hours. Inspect for wear, corrosion, leakage and security.
+
+The clamp screws of the oil pump on the WX-200 shall be tightened to 76 Nm using a calibrated torque wrench. Do not reuse locking devices.
+
+The oil pump on the WX-200 has a life limit of 4000 flight hours, after which it must be replaced regardless of condition.
+
+Before starting work, isolate electrical power, relieve system pressure and fit warning tags to the affected controls.
+
+The compressor blade set of the WX-200 shall be inspected every 600 flight hours. Inspect for wear, corrosion, leakage and security.
+
+The mounting bolts of the compressor blade set on the WX-200 shall be tightened to 63 Nm using a calibrated torque wrench. Do not reuse locking devices.
+
+The compressor blade set on the WX-200 has a life limit of 8000 flight hours, after which it must be replaced regardless of condition.
+
+Use only approved fluids and lubricants. Mixing fluid types is not permitted.
+
+The fuel nozzle of the WX-200 shall be inspected every 150 flight hours. Inspect for wear, corrosion, leakage and security.
+
+The flange studs of the fuel nozzle on the WX-200 shall be tightened to 34 Nm using a calibrated torque wrench. Do not reuse locking devices.
+
+The fuel nozzle on the WX-200 has a life limit of 4000 flight hours, after which it must be replaced regardless of condition.
+
+All maintenance shall be carried out by authorised personnel using calibrated tools and approved data only.
+
+The turbine disc of the WX-200 shall be inspected every 100 flight hours. Inspect for wear, corrosion, leakage and security.
+
+The mounting bolts of the turbine disc on the WX-200 shall be tightened to 61 Nm using a calibrated torque wrench. Do not reuse locking devices.
+
+The turbine disc on the WX-200 has a life limit of 5000 flight hours, after which it must be replaced regardless of condition.
+
+Parts removed from service shall be tagged, bagged and returned to the quarantine store for disposition.
+
+The main bearing of the WX-200 shall be inspected every 50 flight hours. Inspect for wear, corrosion, leakage and security.
+
+The mounting bolts of the main bearing on the WX-200 shall be tightened to 129 Nm using a calibrated torque wrench. Do not reuse locking devices.
+
+The main bearing on the WX-200 has a life limit of 10000 flight hours, after which it must be replaced regardless of condition.
+
+Parts removed from service shall be tagged, bagged and returned to the quarantine store for disposition.
+
+The oil filter of the WX-200 shall be inspected every 100 flight hours. Inspect for wear, corrosion, leakage and security.
+
+The retaining nut of the oil filter on the WX-200 shall be tightened to 88 Nm using a calibrated torque wrench. Do not reuse locking devices.
+
+The oil filter on the WX-200 has a life limit of 8000 flight hours, after which it must be replaced regardless of condition.
+
+Record every deviation from the published procedure in the work order and notify the duty engineer.
+
+Fault code E-101 (Oil pressure low) on the WX-200 is set when oil pressure below 42 psi. Corrective action: Ground the aircraft, inspect oil pump and filter, and check for leaks.
+
+Fault code E-102 (Oil temperature high) on the WX-200 is set when oil temperature above 115 C. Corrective action: Reduce power, inspect oil cooler, and review the latest service bulletins.
+
+Fault code E-110 (Vibration high) on the WX-200 is set when vibration above 5.5 mm/s. Corrective action: Perform borescope inspection of the main bearing and compressor.
+
+Fault code E-120 (EGT exceedance) on the WX-200 is set when exhaust gas temperature above 730 C. Corrective action: Inspect fuel nozzles and turbine section before next flight.

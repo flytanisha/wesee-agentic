@@ -1,0 +1,50 @@
+# WT-10 Maintenance Manual - Landing Gear
+Document: MM-WT-10-LDG   Effective: 2025-03-01   Classification: INTERNAL
+
+This chapter covers the landing gear system of the WT-10 trainer. Use only approved fluids and lubricants. Mixing fluid types is not permitted.
+
+After completion, perform a functional check and a leak check, and complete the duplicate inspection where required.
+
+The main strut of the WT-10 shall be inspected every 600 flight hours. Inspect for wear, corrosion, leakage and security.
+
+The mounting bolts of the main strut on the WT-10 shall be tightened to 20 Nm using a calibrated torque wrench. Do not reuse locking devices.
+
+The main strut on the WT-10 has a life limit of 4000 flight hours, after which it must be replaced regardless of condition.
+
+Personnel shall wear hearing protection and eye protection during ground runs.
+
+The brake assembly of the WT-10 shall be inspected every 100 flight hours. Inspect for wear, corrosion, leakage and security.
+
+The clamp screws of the brake assembly on the WT-10 shall be tightened to 37 Nm using a calibrated torque wrench. Do not reuse locking devices.
+
+The brake assembly on the WT-10 has a life limit of 1500 flight hours, after which it must be replaced regardless of condition.
+
+Parts removed from service shall be tagged, bagged and returned to the quarantine store for disposition.
+
+The wheel hub of the WT-10 shall be inspected every 800 flight hours. Inspect for wear, corrosion, leakage and security.
+
+The retaining nut of the wheel hub on the WT-10 shall be tightened to 17 Nm using a calibrated torque wrench. Do not reuse locking devices.
+
+The wheel hub on the WT-10 has a life limit of 6000 flight hours, after which it must be replaced regardless of condition.
+
+All maintenance shall be carried out by authorised personnel using calibrated tools and approved data only.
+
+The retraction actuator of the WT-10 shall be inspected every 150 flight hours. Inspect for wear, corrosion, leakage and security.
+
+The mounting bolts of the retraction actuator on the WT-10 shall be tightened to 48 Nm using a calibrated torque wrench. Do not reuse locking devices.
+
+The retraction actuator on the WT-10 has a life limit of 8000 flight hours, after which it must be replaced regardless of condition.
+
+After completion, perform a functional check and a leak check, and complete the duplicate inspection where required.
+
+The nose steering unit of the WT-10 shall be inspected every 50 flight hours. Inspect for wear, corrosion, leakage and security.
+
+The mounting bolts of the nose steering unit on the WT-10 shall be tightened to 70 Nm using a calibrated torque wrench. Do not reuse locking devices.
+
+The nose steering unit on the WT-10 has a life limit of 5000 flight hours, after which it must be replaced regardless of condition.
+
+Personnel shall wear hearing protection and eye protection during ground runs.
+
+Fault code L-501 (Gear unsafe indication) on the WT-10 is set when gear position sensor disagreement longer than 6 seconds. Corrective action: Inspect retraction actuator and position switches.
+
+Fault code L-510 (Brake wear limit) on the WT-10 is set when brake wear pin length below 4.3 mm. Corrective action: Replace brake assembly.

@@ -1,0 +1,4 @@
+# Technician note TN-0111
+Document: TN-0111   Effective: 2026-06-25   Classification: INTERNAL
+
+AC-0265: IMU alignment took longer than normal at start-up (L-510). Recalibration scheduled.

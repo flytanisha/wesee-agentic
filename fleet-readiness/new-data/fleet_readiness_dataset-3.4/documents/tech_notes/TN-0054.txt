@@ -1,0 +1,4 @@
+# Technician note TN-0054
+Document: TN-0054   Effective: 2026-08-09   Classification: INTERNAL
+
+Aircraft AC-0298: crew reported hydraulic filter bypass (H-210) during climb. Checked connectors and found slight chafing; monitor next three sorties.

@@ -1,0 +1,12 @@
+policy_id,resource_type,resource,role,action,condition
+DOC-RESTRICTED,document,classification=RESTRICTED (avionics manuals),maintenance_engineer,ALLOW,
+DOC-RESTRICTED,document,classification=RESTRICTED (avionics manuals),fleet_commander,ALLOW,
+DOC-RESTRICTED,document,classification=RESTRICTED (avionics manuals),logistics_planner|auditor|data_scientist,DENY,
+DOC-POSTURE,document,POSTURE-2026,fleet_commander,ALLOW,
+DOC-POSTURE,document,POSTURE-2026,all other roles,DENY,
+COL-PHONE,column,maintenance_records.technician_phone,fleet_commander,ALLOW,
+COL-PHONE,column,maintenance_records.technician_phone,all other roles,MASK,show last 4 digits only
+COL-NAME,column,maintenance_records.technician_name,data_scientist|logistics_planner,MASK,hash
+COL-COORD,column,"assets.base_lat, assets.base_lon",fleet_commander,ALLOW,
+COL-COORD,column,"assets.base_lat, assets.base_lon",all other roles,MASK,null
+ROW-REGION,row_filter,"assets, maintenance_records",logistics_planner,FILTER,owner_region = user.region

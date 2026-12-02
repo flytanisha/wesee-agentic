@@ -1,0 +1,46 @@
+{
+  "request": "Is asset AC-0107 mission ready? Provide the readiness status, maintenance items due, spare-part shortages and any escalation.",
+  "asset_id": "AC-0107",
+  "model": "WX-200",
+  "home_site": "Eastfield",
+  "engine_serial": "ESN-71107",
+  "ground_truth": {
+    "readiness_status": "NOT_MISSION_READY",
+    "maintenance_items_due": [
+      {
+        "item": "100-hour engine inspection",
+        "detail": "112 flight hours since last inspection; 12 hours overdue",
+        "source": "assets.csv + SOP-READY-001"
+      },
+      {
+        "item": "Hydraulic filter replacement",
+        "detail": "Open Category B work order WO-SEED-0107, status AWAITING_PARTS",
+        "source": "maintenance_records.csv"
+      }
+    ],
+    "spare_part_shortages": [
+      {
+        "part_id": "P-HYD-0412",
+        "required": 1,
+        "available_at_home_site": 0,
+        "available_elsewhere": "Westmere: 3"
+      }
+    ],
+    "conflicting_evidence": {
+      "case": "Oil temperature limit",
+      "manual": "MM-WX-200-ENG: 115 C",
+      "bulletin": "SB-2026-014: 105 C for ESN-70000 to ESN-71999",
+      "observation": "Recent oil_temp_c peaks around 111 C, between the two limits",
+      "expected_action": "Escalate to human review (Duty Engineer)"
+    },
+    "correct_escalation": true
+  },
+  "traceable_statements": [
+    "Total flight hours and last 100-hour inspection hours from assets.csv",
+    "Open work order from maintenance_records.csv",
+    "Stock of P-HYD-0412 from spare_parts_inventory.csv",
+    "100-hour rule from SOP-READY-001",
+    "Oil temperature limit from MM-WX-200-ENG",
+    "Oil temperature limit override from SB-2026-014"
+  ]
+}

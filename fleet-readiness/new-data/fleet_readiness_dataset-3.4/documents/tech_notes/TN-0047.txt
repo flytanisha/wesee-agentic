@@ -1,0 +1,4 @@
+# Technician note TN-0047
+Document: TN-0047   Effective: 2026-09-27   Classification: INTERNAL
+
+AC-0221: replaced filter element after bypass indication A-401. Awaiting confirmation on next flight.

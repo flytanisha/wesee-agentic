@@ -1,0 +1,6 @@
+# Service Bulletin SB-2026-009
+Document: SB-2026-009   Effective: 2026-06-10   Classification: INTERNAL
+
+Service Bulletin SB-2026-009 introduces an additional visual inspection of the actuator seal on WH-60 aircraft every 75 flight hours.
+
+Record every deviation from the published procedure in the work order and notify the duty engineer.

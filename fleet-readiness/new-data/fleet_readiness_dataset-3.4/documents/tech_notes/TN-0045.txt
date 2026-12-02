@@ -1,0 +1,4 @@
+# Technician note TN-0045
+Document: TN-0045   Effective: 2026-07-24   Classification: INTERNAL
+
+AC-0078: replaced filter element after bypass indication E-120. Awaiting confirmation on next flight.

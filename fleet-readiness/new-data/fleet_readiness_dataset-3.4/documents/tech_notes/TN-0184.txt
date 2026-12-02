@@ -1,0 +1,4 @@
+# Technician note TN-0184
+Document: TN-0184   Effective: 2026-09-01   Classification: INTERNAL
+
+AC-0012: hydraulic pressure dipped after landing. Topped up reservoir, no external leak found. Re-check after 5 flight hours.

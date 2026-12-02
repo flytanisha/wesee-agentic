@@ -1,0 +1,4 @@
+# Technician note TN-0147
+Document: TN-0147   Effective: 2026-10-20   Classification: INTERNAL
+
+Aircraft AC-0185: crew reported hydraulic pressure low (H-201) during climb. Checked connectors and found slight chafing; monitor next three sorties.

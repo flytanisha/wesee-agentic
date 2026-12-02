@@ -1,0 +1,6 @@
+vehicle_id,vehicle_type,operational_status,mileage_km,engine_temp_c,oil_pressure_psi,hydraulic_pressure_psi,last_service_date,active_error_code,notes
+V-10,Armored Tactical Carrier,Operational,12400,88,45,2800,2026-01-15,NONE,All systems nominal
+V-12,Light Recon Vehicle,Operational,18200,86.0,45.0,2800.0,2026-12-02,NONE,Maintenance signed off by Chief_Mechanic_Lee: Coolant pump replaced & thermal cycle tested OK
+V-15,Heavy Combat Tank,Degraded,34100,90,42,1600,2025-08-10,H-401,Hydraulic turret elevation pressure drop
+V-18,Logistics Transport Truck,Grounded,45200,89,14,2900,2025-07-04,T-305,Transmission slippage and low pressure
+V-22,Armored Tactical Carrier,Operational,8900,85,46,2850,2026-02-10,NONE,All systems nominal

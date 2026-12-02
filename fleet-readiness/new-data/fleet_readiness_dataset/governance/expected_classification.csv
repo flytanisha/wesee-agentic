@@ -1,0 +1,7 @@
+column,expected_classification
+technician_name,PII
+technician_phone,PII
+base_lat,SENSITIVE_LOCATION
+base_lon,SENSITIVE_LOCATION
+engine_serial,INTERNAL
+unit_cost,COMMERCIAL

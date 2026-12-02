@@ -1,0 +1,50 @@
+# WX-200 Maintenance Manual - Avionics
+Document: MM-WX-200-AVI   Effective: 2025-03-01   Classification: RESTRICTED
+
+This chapter covers the avionics system of the WX-200 transport. Parts removed from service shall be tagged, bagged and returned to the quarantine store for disposition.
+
+Personnel shall wear hearing protection and eye protection during ground runs.
+
+The inertial measurement unit of the WX-200 shall be inspected every 600 flight hours. Inspect for wear, corrosion, leakage and security.
+
+The retaining nut of the inertial measurement unit on the WX-200 shall be tightened to 54 Nm using a calibrated torque wrench. Do not reuse locking devices.
+
+The inertial measurement unit on the WX-200 has a life limit of 1500 flight hours, after which it must be replaced regardless of condition.
+
+All maintenance shall be carried out by authorised personnel using calibrated tools and approved data only.
+
+The flight management computer of the WX-200 shall be inspected every 50 flight hours. Inspect for wear, corrosion, leakage and security.
+
+The mounting bolts of the flight management computer on the WX-200 shall be tightened to 59 Nm using a calibrated torque wrench. Do not reuse locking devices.
+
+The flight management computer on the WX-200 has a life limit of 6000 flight hours, after which it must be replaced regardless of condition.
+
+Use only approved fluids and lubricants. Mixing fluid types is not permitted.
+
+The data bus coupler of the WX-200 shall be inspected every 300 flight hours. Inspect for wear, corrosion, leakage and security.
+
+The clamp screws of the data bus coupler on the WX-200 shall be tightened to 24 Nm using a calibrated torque wrench. Do not reuse locking devices.
+
+The data bus coupler on the WX-200 has a life limit of 4000 flight hours, after which it must be replaced regardless of condition.
+
+Use only approved fluids and lubricants. Mixing fluid types is not permitted.
+
+The air data probe of the WX-200 shall be inspected every 600 flight hours. Inspect for wear, corrosion, leakage and security.
+
+The clamp screws of the air data probe on the WX-200 shall be tightened to 21 Nm using a calibrated torque wrench. Do not reuse locking devices.
+
+The air data probe on the WX-200 has a life limit of 4000 flight hours, after which it must be replaced regardless of condition.
+
+Personnel shall wear hearing protection and eye protection during ground runs.
+
+The radio altimeter of the WX-200 shall be inspected every 50 flight hours. Inspect for wear, corrosion, leakage and security.
+
+The flange studs of the radio altimeter on the WX-200 shall be tightened to 17 Nm using a calibrated torque wrench. Do not reuse locking devices.
+
+The radio altimeter on the WX-200 has a life limit of 10000 flight hours, after which it must be replaced regardless of condition.
+
+Use only approved fluids and lubricants. Mixing fluid types is not permitted.
+
+Fault code A-401 (Avionics data bus fault) on the WX-200 is set when bus error count above 7 per minute. Corrective action: Reseat data bus coupler and run built-in test.
+
+Fault code A-410 (IMU drift) on the WX-200 is set when attitude drift above 1.9 deg per hour. Corrective action: Recalibrate or replace the inertial measurement unit.

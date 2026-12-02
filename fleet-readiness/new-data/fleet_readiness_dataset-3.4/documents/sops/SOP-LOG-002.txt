@@ -1,0 +1,8 @@
+# Spare Parts Reorder and Transfer
+Document: SOP-LOG-002   Effective: 2026-01-15   Classification: INTERNAL
+
+A reorder is triggered when stock falls to or below the reorder level at a warehouse.
+
+Inter-base transfer of a part may be requested when another warehouse holds at least 2 units above its reorder level.
+
+AOG (aircraft on ground) transfer requests shall be approved by the logistics planner within 4 hours.

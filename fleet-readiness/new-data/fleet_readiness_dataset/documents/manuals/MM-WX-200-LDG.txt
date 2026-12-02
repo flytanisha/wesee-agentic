@@ -1,0 +1,50 @@
+# WX-200 Maintenance Manual - Landing Gear
+Document: MM-WX-200-LDG   Effective: 2025-03-01   Classification: INTERNAL
+
+This chapter covers the landing gear system of the WX-200 transport. After completion, perform a functional check and a leak check, and complete the duplicate inspection where required.
+
+Cleanliness is essential. Cap all open lines and ports immediately after disconnecting.
+
+The main strut of the WX-200 shall be inspected every 150 flight hours. Inspect for wear, corrosion, leakage and security.
+
+The clamp screws of the main strut on the WX-200 shall be tightened to 125 Nm using a calibrated torque wrench. Do not reuse locking devices.
+
+The main strut on the WX-200 has a life limit of 5000 flight hours, after which it must be replaced regardless of condition.
+
+Before starting work, isolate electrical power, relieve system pressure and fit warning tags to the affected controls.
+
+The brake assembly of the WX-200 shall be inspected every 600 flight hours. Inspect for wear, corrosion, leakage and security.
+
+The flange studs of the brake assembly on the WX-200 shall be tightened to 124 Nm using a calibrated torque wrench. Do not reuse locking devices.
+
+The brake assembly on the WX-200 has a life limit of 10000 flight hours, after which it must be replaced regardless of condition.
+
+Record every deviation from the published procedure in the work order and notify the duty engineer.
+
+The wheel hub of the WX-200 shall be inspected every 100 flight hours. Inspect for wear, corrosion, leakage and security.
+
+The clamp screws of the wheel hub on the WX-200 shall be tightened to 111 Nm using a calibrated torque wrench. Do not reuse locking devices.
+
+The wheel hub on the WX-200 has a life limit of 10000 flight hours, after which it must be replaced regardless of condition.
+
+Use only approved fluids and lubricants. Mixing fluid types is not permitted.
+
+The retraction actuator of the WX-200 shall be inspected every 50 flight hours. Inspect for wear, corrosion, leakage and security.
+
+The clamp screws of the retraction actuator on the WX-200 shall be tightened to 118 Nm using a calibrated torque wrench. Do not reuse locking devices.
+
+The retraction actuator on the WX-200 has a life limit of 8000 flight hours, after which it must be replaced regardless of condition.
+
+Cleanliness is essential. Cap all open lines and ports immediately after disconnecting.
+
+The nose steering unit of the WX-200 shall be inspected every 300 flight hours. Inspect for wear, corrosion, leakage and security.
+
+The retaining nut of the nose steering unit on the WX-200 shall be tightened to 36 Nm using a calibrated torque wrench. Do not reuse locking devices.
+
+The nose steering unit on the WX-200 has a life limit of 3000 flight hours, after which it must be replaced regardless of condition.
+
+Record every deviation from the published procedure in the work order and notify the duty engineer.
+
+Fault code L-501 (Gear unsafe indication) on the WX-200 is set when gear position sensor disagreement longer than 4 seconds. Corrective action: Inspect retraction actuator and position switches.
+
+Fault code L-510 (Brake wear limit) on the WX-200 is set when brake wear pin length below 7.2 mm. Corrective action: Replace brake assembly.

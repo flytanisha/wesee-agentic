@@ -1,0 +1,4 @@
+# Technician note TN-0190
+Document: TN-0190   Effective: 2026-06-16   Classification: INTERNAL
+
+AC-0249: replaced filter element after bypass indication L-501. Awaiting confirmation on next flight.

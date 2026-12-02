@@ -1,0 +1,4 @@
+# Technician note TN-0079
+Document: TN-0079   Effective: 2026-06-16   Classification: INTERNAL
+
+Aircraft AC-0067: crew reported gear unsafe indication (L-501) during climb. Checked connectors and found slight chafing; monitor next three sorties.

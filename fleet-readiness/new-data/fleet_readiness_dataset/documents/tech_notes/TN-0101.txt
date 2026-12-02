@@ -1,0 +1,4 @@
+# Technician note TN-0101
+Document: TN-0101   Effective: 2026-07-11   Classification: INTERNAL
+
+AC-0260: IMU alignment took longer than normal at start-up (A-401). Recalibration scheduled.

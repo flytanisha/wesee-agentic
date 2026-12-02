@@ -1,0 +1,50 @@
+# WH-60 Maintenance Manual - Hydraulics
+Document: MM-WH-60-HYD   Effective: 2025-03-01   Classification: INTERNAL
+
+This chapter covers the hydraulics system of the WH-60 rotorcraft. All maintenance shall be carried out by authorised personnel using calibrated tools and approved data only.
+
+Cleanliness is essential. Cap all open lines and ports immediately after disconnecting.
+
+The main hydraulic pump of the WH-60 shall be inspected every 600 flight hours. Inspect for wear, corrosion, leakage and security.
+
+The clamp screws of the main hydraulic pump on the WH-60 shall be tightened to 26 Nm using a calibrated torque wrench. Do not reuse locking devices.
+
+The main hydraulic pump on the WH-60 has a life limit of 8000 flight hours, after which it must be replaced regardless of condition.
+
+Cleanliness is essential. Cap all open lines and ports immediately after disconnecting.
+
+The pressure filter of the WH-60 shall be inspected every 300 flight hours. Inspect for wear, corrosion, leakage and security.
+
+The retaining nut of the pressure filter on the WH-60 shall be tightened to 122 Nm using a calibrated torque wrench. Do not reuse locking devices.
+
+The pressure filter on the WH-60 has a life limit of 2000 flight hours, after which it must be replaced regardless of condition.
+
+Use only approved fluids and lubricants. Mixing fluid types is not permitted.
+
+The accumulator of the WH-60 shall be inspected every 100 flight hours. Inspect for wear, corrosion, leakage and security.
+
+The flange studs of the accumulator on the WH-60 shall be tightened to 132 Nm using a calibrated torque wrench. Do not reuse locking devices.
+
+The accumulator on the WH-60 has a life limit of 3000 flight hours, after which it must be replaced regardless of condition.
+
+Personnel shall wear hearing protection and eye protection during ground runs.
+
+The actuator seal of the WH-60 shall be inspected every 50 flight hours. Inspect for wear, corrosion, leakage and security.
+
+The retaining nut of the actuator seal on the WH-60 shall be tightened to 46 Nm using a calibrated torque wrench. Do not reuse locking devices.
+
+The actuator seal on the WH-60 has a life limit of 10000 flight hours, after which it must be replaced regardless of condition.
+
+Use only approved fluids and lubricants. Mixing fluid types is not permitted.
+
+The return line coupling of the WH-60 shall be inspected every 400 flight hours. Inspect for wear, corrosion, leakage and security.
+
+The retaining nut of the return line coupling on the WH-60 shall be tightened to 45 Nm using a calibrated torque wrench. Do not reuse locking devices.
+
+The return line coupling on the WH-60 has a life limit of 5000 flight hours, after which it must be replaced regardless of condition.
+
+Record every deviation from the published procedure in the work order and notify the duty engineer.
+
+Fault code H-201 (Hydraulic pressure low) on the WH-60 is set when system pressure below 2200 psi. Corrective action: Check pump output, accumulator pre-charge and lines for leaks.
+
+Fault code H-210 (Hydraulic filter bypass) on the WH-60 is set when filter differential pressure above 118 psi. Corrective action: Replace the pressure filter element.

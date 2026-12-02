@@ -1,0 +1,4 @@
+# Technician note TN-0187
+Document: TN-0187   Effective: 2026-10-04   Classification: INTERNAL
+
+AC-0187 ground run: unusual bearing noise from the engine, vibration trending up. Recommend borescope at next opportunity.

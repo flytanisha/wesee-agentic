@@ -1,0 +1,4 @@
+# Technician note TN-0058
+Document: TN-0058   Effective: 2026-08-12   Classification: INTERNAL
+
+AC-0158: replaced filter element after bypass indication E-110. Awaiting confirmation on next flight.

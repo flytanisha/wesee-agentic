@@ -1,0 +1,50 @@
+# WX-200 Maintenance Manual - Fuel
+Document: MM-WX-200-FUE   Effective: 2025-03-01   Classification: INTERNAL
+
+This chapter covers the fuel system of the WX-200 transport. Personnel shall wear hearing protection and eye protection during ground runs.
+
+Use only approved fluids and lubricants. Mixing fluid types is not permitted.
+
+The boost pump of the WX-200 shall be inspected every 300 flight hours. Inspect for wear, corrosion, leakage and security.
+
+The mounting bolts of the boost pump on the WX-200 shall be tightened to 54 Nm using a calibrated torque wrench. Do not reuse locking devices.
+
+The boost pump on the WX-200 has a life limit of 10000 flight hours, after which it must be replaced regardless of condition.
+
+Record every deviation from the published procedure in the work order and notify the duty engineer.
+
+The fuel filter of the WX-200 shall be inspected every 400 flight hours. Inspect for wear, corrosion, leakage and security.
+
+The flange studs of the fuel filter on the WX-200 shall be tightened to 42 Nm using a calibrated torque wrench. Do not reuse locking devices.
+
+The fuel filter on the WX-200 has a life limit of 2000 flight hours, after which it must be replaced regardless of condition.
+
+Record every deviation from the published procedure in the work order and notify the duty engineer.
+
+The tank sensor probe of the WX-200 shall be inspected every 50 flight hours. Inspect for wear, corrosion, leakage and security.
+
+The clamp screws of the tank sensor probe on the WX-200 shall be tightened to 104 Nm using a calibrated torque wrench. Do not reuse locking devices.
+
+The tank sensor probe on the WX-200 has a life limit of 5000 flight hours, after which it must be replaced regardless of condition.
+
+After completion, perform a functional check and a leak check, and complete the duplicate inspection where required.
+
+The crossfeed valve of the WX-200 shall be inspected every 150 flight hours. Inspect for wear, corrosion, leakage and security.
+
+The retaining nut of the crossfeed valve on the WX-200 shall be tightened to 31 Nm using a calibrated torque wrench. Do not reuse locking devices.
+
+The crossfeed valve on the WX-200 has a life limit of 8000 flight hours, after which it must be replaced regardless of condition.
+
+Cleanliness is essential. Cap all open lines and ports immediately after disconnecting.
+
+The fuel line clamp of the WX-200 shall be inspected every 800 flight hours. Inspect for wear, corrosion, leakage and security.
+
+The retaining nut of the fuel line clamp on the WX-200 shall be tightened to 118 Nm using a calibrated torque wrench. Do not reuse locking devices.
+
+The fuel line clamp on the WX-200 has a life limit of 4000 flight hours, after which it must be replaced regardless of condition.
+
+Before starting work, isolate electrical power, relieve system pressure and fit warning tags to the affected controls.
+
+Fault code F-301 (Fuel boost pump pressure low) on the WX-200 is set when boost pressure below 14 psi. Corrective action: Inspect boost pump and fuel filter.
+
+Fault code F-310 (Fuel filter clogged) on the WX-200 is set when filter differential pressure above 19 psi. Corrective action: Replace the fuel filter and sample fuel.

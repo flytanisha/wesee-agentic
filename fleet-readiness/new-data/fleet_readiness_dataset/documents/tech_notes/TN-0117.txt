@@ -1,0 +1,4 @@
+# Technician note TN-0117
+Document: TN-0117   Effective: 2026-10-17   Classification: INTERNAL
+
+AC-0108: replaced filter element after bypass indication F-310. Awaiting confirmation on next flight.

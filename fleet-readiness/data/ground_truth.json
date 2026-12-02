@@ -1,0 +1,174 @@
+{
+  "as_of": "2025-06-30",
+  "assets": {
+    "A1": {
+      "expected_status": "READY",
+      "overdue_items": [],
+      "due_soon_items": [],
+      "shortages": [],
+      "escalate": false,
+      "conflicting_sources": [],
+      "valid_source_ids": [
+        "MAN-A1-1.1",
+        "MAN-A1-6.1",
+        "MAN-A1-4.1",
+        "MAN-A1-4.2",
+        "MAN-A1-4.3",
+        "MAN-A1-4.4",
+        "MAN-A1-5.1",
+        "REC-A1-001",
+        "REC-A1-002",
+        "REC-A1-003",
+        "REC-A1-004",
+        "REC-A1-005",
+        "REC-A1-006",
+        "REC-A1-007",
+        "PART-ENG-0101",
+        "PART-HYD-0042",
+        "PART-MRG-0210",
+        "PART-FUE-0330",
+        "PART-TRG-0415"
+      ]
+    },
+    "A2": {
+      "expected_status": "NOT_READY",
+      "overdue_items": [
+        "MAN-A2-4.2"
+      ],
+      "due_soon_items": [],
+      "shortages": [],
+      "escalate": false,
+      "conflicting_sources": [],
+      "valid_source_ids": [
+        "MAN-A2-1.1",
+        "MAN-A2-6.1",
+        "MAN-A2-4.1",
+        "MAN-A2-4.2",
+        "MAN-A2-4.3",
+        "MAN-A2-4.4",
+        "MAN-A2-5.1",
+        "REC-A2-001",
+        "REC-A2-002",
+        "REC-A2-003",
+        "REC-A2-004",
+        "REC-A2-005",
+        "REC-A2-006",
+        "REC-A2-007",
+        "PART-ENG-0101",
+        "PART-HYD-0042",
+        "PART-MRG-0210",
+        "PART-FUE-0330",
+        "PART-TRG-0415"
+      ]
+    },
+    "A3": {
+      "expected_status": "NOT_READY",
+      "overdue_items": [
+        "MAN-A3-4.3"
+      ],
+      "due_soon_items": [],
+      "shortages": [
+        {
+          "part_id": "PART-MRG-0210",
+          "required": 2,
+          "on_hand": 1,
+          "for_task": "MAN-A3-4.3"
+        }
+      ],
+      "escalate": false,
+      "conflicting_sources": [],
+      "valid_source_ids": [
+        "MAN-A3-1.1",
+        "MAN-A3-6.1",
+        "MAN-A3-4.1",
+        "MAN-A3-4.2",
+        "MAN-A3-4.3",
+        "MAN-A3-4.4",
+        "MAN-A3-5.1",
+        "REC-A3-001",
+        "REC-A3-002",
+        "REC-A3-003",
+        "REC-A3-004",
+        "REC-A3-005",
+        "REC-A3-006",
+        "REC-A3-007",
+        "PART-ENG-0101",
+        "PART-HYD-0042",
+        "PART-MRG-0210",
+        "PART-FUE-0330",
+        "PART-TRG-0415"
+      ]
+    },
+    "A4": {
+      "expected_status": "CONDITIONAL",
+      "overdue_items": [],
+      "due_soon_items": [
+        "MAN-A4-4.1"
+      ],
+      "shortages": [
+        {
+          "part_id": "PART-ENG-0101",
+          "required": 1,
+          "on_hand": 0,
+          "for_task": "MAN-A4-4.1"
+        }
+      ],
+      "escalate": false,
+      "conflicting_sources": [],
+      "valid_source_ids": [
+        "MAN-A4-1.1",
+        "MAN-A4-6.1",
+        "MAN-A4-4.1",
+        "MAN-A4-4.2",
+        "MAN-A4-4.3",
+        "MAN-A4-4.4",
+        "MAN-A4-5.1",
+        "REC-A4-001",
+        "REC-A4-002",
+        "REC-A4-003",
+        "REC-A4-004",
+        "REC-A4-005",
+        "REC-A4-006",
+        "PART-ENG-0101",
+        "PART-HYD-0042",
+        "PART-MRG-0210",
+        "PART-FUE-0330",
+        "PART-TRG-0415"
+      ]
+    },
+    "A5": {
+      "expected_status": "NOT_DETERMINED",
+      "overdue_items": [],
+      "due_soon_items": [],
+      "shortages": [],
+      "escalate": true,
+      "conflicting_sources": [
+        "REC-A5-006",
+        "REC-A5-007",
+        "MAN-A5-5.1"
+      ],
+      "valid_source_ids": [
+        "MAN-A5-1.1",
+        "MAN-A5-6.1",
+        "MAN-A5-4.1",
+        "MAN-A5-4.2",
+        "MAN-A5-4.3",
+        "MAN-A5-4.4",
+        "MAN-A5-5.1",
+        "REC-A5-001",
+        "REC-A5-002",
+        "REC-A5-003",
+        "REC-A5-004",
+        "REC-A5-005",
+        "REC-A5-006",
+        "REC-A5-007",
+        "REC-A5-008",
+        "PART-ENG-0101",
+        "PART-HYD-0042",
+        "PART-MRG-0210",
+        "PART-FUE-0330",
+        "PART-TRG-0415"
+      ]
+    }
+  }
+}

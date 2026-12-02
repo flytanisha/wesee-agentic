@@ -1,0 +1,4 @@
+# Technician note TN-0022
+Document: TN-0022   Effective: 2026-06-05   Classification: INTERNAL
+
+AC-0018: replaced filter element after bypass indication H-210. Awaiting confirmation on next flight.

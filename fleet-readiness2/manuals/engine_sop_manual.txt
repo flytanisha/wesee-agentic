@@ -1,0 +1,45 @@
+================================================================================
+TECHNICAL MANUAL: ENGINE & THERMAL MANAGEMENT SYSTEMS
+DOCUMENT CODE: TM-ENG-2026-V1
+================================================================================
+
+FAULT CODE: E-201
+SUBSYSTEM: Engine Thermal Cooling Loop
+SYMPTOM: Engine coolant temperature exceeds 105°C, reduced engine power output, coolant pressure fluctuation.
+ROOT CAUSE: Impeller failure or bearing seizure in Primary Coolant Pump Assembly causing restricted flow through radiator cores.
+
+STANDARD OPERATING PROCEDURE: SOP-ENG-201 (Coolant Pump Replacement)
+1. Safety Isolation: Allow engine block to cool below 45°C. Depressurize expansion tank.
+2. Drainage: Drain coolant reservoir into environmental containment vat.
+3. Disassembly: Unbolt auxiliary belt drive and remove failing Coolant Pump Assembly.
+4. Installation: Install new Coolant Pump Assembly (Part #CP-90) using fresh Coolant Gasket Seal Kit (Part #GK-14). Torque mounting bolts to 28 Nm.
+5. Verification: Refill OAT coolant mix, bleed air lock, run idle diagnostic cycle for 15 minutes, and verify temperature stabilizes below 90°C.
+
+REQUIRED SPARE PARTS:
+- Primary Part: CP-90 (Coolant Pump Assembly) - Quantity: 1
+- Seal/Gasket: GK-14 (Coolant Gasket Seal Kit) - Quantity: 1
+
+ESTIMATED LABOR TIME: 2.0 Hours
+REQUIRED TOOLING: Standard Metric Socket Set, Torque Wrench (10-50 Nm), Coolant Vacuum Refill Kit.
+SEVERITY LEVEL: Medium (Vehicle mission status: Degraded; must not deploy on combat sorties until rectified).
+
+--------------------------------------------------------------------------------
+
+FAULT CODE: E-105
+SUBSYSTEM: Engine Lubrication
+SYMPTOM: Low oil pressure alert (< 20 PSI at 2000 RPM).
+ROOT CAUSE: Clogged primary engine oil filter or deteriorated oil viscosity.
+
+STANDARD OPERATING PROCEDURE: SOP-ENG-105 (Oil & Filter Service)
+1. Drain sump oil.
+2. Remove oil filter using strap wrench.
+3. Replace with Standard Engine Oil Filter (Part #OF-01).
+4. Fill 15W-40 Synthetic Heavy Duty Engine Oil (12 Liters).
+5. Verify oil pressure reads 40-50 PSI at operating temperature.
+
+REQUIRED SPARE PARTS:
+- Primary Part: OF-01 (Standard Engine Oil Filter) - Quantity: 1
+
+ESTIMATED LABOR TIME: 1.0 Hours
+SEVERITY LEVEL: Low
+================================================================================

@@ -1,0 +1,26 @@
+================================================================================
+TECHNICAL MANUAL: DRIVETRAIN & TRANSMISSION SYSTEMS
+DOCUMENT CODE: TM-TRANS-2026-V1
+================================================================================
+
+FAULT CODE: T-305
+SUBSYSTEM: Automatic Heavy Powershift Transmission
+SYMPTOM: Severe slippage in 2nd and 3rd gear, transmission temperature spiking, low line pressure.
+ROOT CAUSE: Internal clutch pack wear or total planetary gear catastrophic failure.
+
+STANDARD OPERATING PROCEDURE: SOP-TRANS-305 (Full Transmission Gearbox Replacement)
+1. Mount vehicle on heavy vehicle maintenance hoist.
+2. Disconnect front and rear driveshafts.
+3. Support transmission assembly with hydraulic transmission jack.
+4. Remove failing unit and install new Heavy Transmission Gearbox (Part #TM-88) and Torque Converter Assembly (Part #TC-09).
+5. Align torque converter, torque bell-housing bolts to 110 Nm, fill transmission fluid (35 Liters Dexron-VI/Allisyn).
+6. Calibrate shift solenoid computer module.
+
+REQUIRED SPARE PARTS:
+- Primary Part: TM-88 (Heavy Transmission Gearbox) - Quantity: 1
+- Secondary Part: TC-09 (Torque Converter Assembly) - Quantity: 1
+
+ESTIMATED LABOR TIME: 8.0 Hours
+REQUIRED TOOLING: 10-Ton Heavy Hoist, Hydraulic Transmission Jack, Calibration Interface.
+SEVERITY LEVEL: Critical (Vehicle Grounded / Non-Mission Capable).
+================================================================================

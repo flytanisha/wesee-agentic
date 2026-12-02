@@ -1,0 +1,4 @@
+# Technician note TN-0003
+Document: TN-0003   Effective: 2026-09-23   Classification: INTERNAL
+
+Aircraft AC-0180: crew reported avionics data bus fault (A-401) during climb. Checked connectors and found slight chafing; monitor next three sorties.

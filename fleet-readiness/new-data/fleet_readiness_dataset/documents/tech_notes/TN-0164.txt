@@ -1,0 +1,4 @@
+# Technician note TN-0164
+Document: TN-0164   Effective: 2026-10-14   Classification: INTERNAL
+
+Aircraft AC-0084: crew reported brake wear limit (L-510) during climb. Checked connectors and found slight chafing; monitor next three sorties.

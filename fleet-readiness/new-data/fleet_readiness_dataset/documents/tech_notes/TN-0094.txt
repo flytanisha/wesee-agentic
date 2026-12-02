@@ -1,0 +1,4 @@
+# Technician note TN-0094
+Document: TN-0094   Effective: 2026-06-30   Classification: INTERNAL
+
+AC-0015: replaced filter element after bypass indication F-310. Awaiting confirmation on next flight.

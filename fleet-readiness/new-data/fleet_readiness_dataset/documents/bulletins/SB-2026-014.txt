@@ -1,0 +1,6 @@
+# Service Bulletin SB-2026-014
+Document: SB-2026-014   Effective: 2026-09-15   Classification: INTERNAL
+
+Service Bulletin SB-2026-014 applies to WX-200 aircraft with engine serial numbers ESN-70000 to ESN-71999. Due to oil cooler degradation findings, the maximum continuous oil temperature for these engines is reduced to 105 C, superseding the value in the maintenance manual. Aircraft exceeding 105 C shall not be released for flight until the oil cooler is inspected.
+
+Record every deviation from the published procedure in the work order and notify the duty engineer.

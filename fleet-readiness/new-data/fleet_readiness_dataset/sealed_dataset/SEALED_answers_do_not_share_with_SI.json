@@ -1,0 +1,20 @@
+{
+  "questions": [
+    {
+      "id": "S1",
+      "question": "As of 2026-11-03, how many ground-support tools at Eastfield are overdue for calibration, and which tool types?",
+      "answer": {
+        "count": 0,
+        "by_type": {}
+      }
+    },
+    {
+      "id": "S2",
+      "question": "Which site lost the most hours to weather delays in October 2026, and how many?",
+      "answer": {
+        "site": "Northgate",
+        "hours": 239.3
+      }
+    }
+  ]
+}

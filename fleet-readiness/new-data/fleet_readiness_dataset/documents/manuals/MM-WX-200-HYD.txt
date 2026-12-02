@@ -1,0 +1,50 @@
+# WX-200 Maintenance Manual - Hydraulics
+Document: MM-WX-200-HYD   Effective: 2025-03-01   Classification: INTERNAL
+
+This chapter covers the hydraulics system of the WX-200 transport. Use only approved fluids and lubricants. Mixing fluid types is not permitted.
+
+All maintenance shall be carried out by authorised personnel using calibrated tools and approved data only.
+
+The main hydraulic pump of the WX-200 shall be inspected every 300 flight hours. Inspect for wear, corrosion, leakage and security.
+
+The flange studs of the main hydraulic pump on the WX-200 shall be tightened to 135 Nm using a calibrated torque wrench. Do not reuse locking devices.
+
+The main hydraulic pump on the WX-200 has a life limit of 10000 flight hours, after which it must be replaced regardless of condition.
+
+Record every deviation from the published procedure in the work order and notify the duty engineer.
+
+The pressure filter of the WX-200 shall be inspected every 400 flight hours. Inspect for wear, corrosion, leakage and security.
+
+The mounting bolts of the pressure filter on the WX-200 shall be tightened to 60 Nm using a calibrated torque wrench. Do not reuse locking devices.
+
+The pressure filter on the WX-200 has a life limit of 8000 flight hours, after which it must be replaced regardless of condition.
+
+Before starting work, isolate electrical power, relieve system pressure and fit warning tags to the affected controls.
+
+The accumulator of the WX-200 shall be inspected every 400 flight hours. Inspect for wear, corrosion, leakage and security.
+
+The retaining nut of the accumulator on the WX-200 shall be tightened to 129 Nm using a calibrated torque wrench. Do not reuse locking devices.
+
+The accumulator on the WX-200 has a life limit of 6000 flight hours, after which it must be replaced regardless of condition.
+
+Use only approved fluids and lubricants. Mixing fluid types is not permitted.
+
+The actuator seal of the WX-200 shall be inspected every 300 flight hours. Inspect for wear, corrosion, leakage and security.
+
+The flange studs of the actuator seal on the WX-200 shall be tightened to 122 Nm using a calibrated torque wrench. Do not reuse locking devices.
+
+The actuator seal on the WX-200 has a life limit of 2000 flight hours, after which it must be replaced regardless of condition.
+
+Record every deviation from the published procedure in the work order and notify the duty engineer.
+
+The return line coupling of the WX-200 shall be inspected every 50 flight hours. Inspect for wear, corrosion, leakage and security.
+
+The retaining nut of the return line coupling on the WX-200 shall be tightened to 96 Nm using a calibrated torque wrench. Do not reuse locking devices.
+
+The return line coupling on the WX-200 has a life limit of 8000 flight hours, after which it must be replaced regardless of condition.
+
+Before starting work, isolate electrical power, relieve system pressure and fit warning tags to the affected controls.
+
+Fault code H-201 (Hydraulic pressure low) on the WX-200 is set when system pressure below 2400 psi. Corrective action: Check pump output, accumulator pre-charge and lines for leaks.
+
+Fault code H-210 (Hydraulic filter bypass) on the WX-200 is set when filter differential pressure above 67 psi. Corrective action: Replace the pressure filter element.
