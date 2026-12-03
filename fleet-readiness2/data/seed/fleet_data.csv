@@ -1,0 +1,13 @@
+vehicle_id,vehicle_type,operational_status,mileage_km,engine_temp_c,oil_pressure_psi,hydraulic_pressure_psi,last_service_date,active_error_code,notes
+V-10,Armored Tactical Carrier,Operational,12400,88,45,2800,2026-01-15,NONE,All systems nominal
+V-12,Light Recon Vehicle,Operational,18200,108.5,41,2750,2025-11-20,E-201,Engine coolant temperature spike > 105C
+V-15,Heavy Combat Tank,Degraded,34100,90,42,1600,2025-08-10,H-401,Hydraulic turret elevation pressure drop
+V-18,Logistics Transport Truck,Grounded,45200,89,14,2900,2025-07-04,T-305,Transmission slippage and low pressure
+V-22,Armored Tactical Carrier,Operational,8900,85,46,2850,2026-02-10,NONE,All systems nominal
+V-25,Light Recon Vehicle,Operational,15600,87,44,2780,2026-02-18,NONE,All systems nominal
+V-27,Logistics Transport Truck,Operational,27300,88,43,2820,2026-03-02,NONE,All systems nominal
+V-30,Heavy Combat Tank,Degraded,29800,91,43,2790,2025-12-05,B-210,Brake pedal soft and reduced braking force
+V-33,Logistics Transport Truck,Grounded,51200,89,40,2810,2025-09-14,F-120,Engine stalls under load - fuel starvation
+V-36,Light Recon Vehicle,Operational,21500,86,45,2760,2025-10-22,A-501,Battery not charging - low system voltage
+V-40,Heavy Combat Tank,Degraded,38700,92,18,2740,2025-09-30,E-105,Low oil pressure alert at idle
+V-42,Armored Tactical Carrier,Operational,10200,85,46,2840,2026-03-09,NONE,All systems nominal

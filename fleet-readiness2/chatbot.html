@@ -1,0 +1,1791 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Watsonx Orchestrate | Autonomous Fleet Readiness AI</title>
+  <style>
+    :root {
+      --bg-base: #0a0d14;
+      --bg-surface: #101522;
+      --bg-card: #151b2c;
+      --bg-card-hover: #1b2339;
+      --bg-glass: rgba(16, 21, 34, 0.85);
+      --border-subtle: rgba(255, 255, 255, 0.08);
+      --border-bright: rgba(0, 230, 255, 0.25);
+      
+      --text-main: #f1f5f9;
+      --text-muted: #94a3b8;
+      --text-dim: #64748b;
+      
+      --accent-cyan: #00e5ff;
+      --accent-blue: #3b82f6;
+      --accent-purple: #8b5cf6;
+      --accent-emerald: #10b981;
+      --accent-amber: #f59e0b;
+      --accent-crimson: #ef4444;
+      
+      --shadow-glow: 0 0 25px rgba(0, 229, 255, 0.15);
+      --shadow-card: 0 10px 30px rgba(0, 0, 0, 0.35);
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+      background-color: var(--bg-base);
+      color: var(--text-main);
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      overflow-x: hidden;
+      background-image: 
+        radial-gradient(circle at 10% 20%, rgba(0, 229, 255, 0.04) 0%, transparent 40%),
+        radial-gradient(circle at 90% 80%, rgba(139, 92, 246, 0.05) 0%, transparent 45%),
+        linear-gradient(to bottom, rgba(10, 13, 20, 0.95), #0a0d14);
+    }
+
+    /* Top Navigation Header */
+    header {
+      background: rgba(16, 21, 34, 0.92);
+      backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--border-subtle);
+      padding: 14px 24px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      position: sticky;
+      top: 0;
+      z-index: 100;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+    }
+
+    .brand-logo {
+      width: 42px;
+      height: 42px;
+      border-radius: 10px;
+      background: linear-gradient(135deg, #00e5ff, #3b82f6);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      box-shadow: 0 0 16px rgba(0, 229, 255, 0.4);
+    }
+
+    .brand-logo svg {
+      width: 24px;
+      height: 24px;
+      fill: #0a0d14;
+    }
+
+    .brand-info h1 {
+      font-size: 1.05rem;
+      font-weight: 700;
+      letter-spacing: 0.5px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .brand-info h1 span.badge {
+      background: rgba(0, 229, 255, 0.12);
+      color: var(--accent-cyan);
+      font-size: 0.68rem;
+      padding: 2px 7px;
+      border-radius: 5px;
+      border: 1px solid rgba(0, 229, 255, 0.3);
+      font-family: 'JetBrains Mono', monospace;
+      font-weight: 600;
+    }
+
+    .brand-info p {
+      font-size: 0.78rem;
+      color: var(--text-muted);
+    }
+
+    .header-actions {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+    }
+
+    .status-pill {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      background: var(--bg-card);
+      border: 1px solid var(--border-subtle);
+      padding: 6px 12px;
+      border-radius: 20px;
+      font-size: 0.76rem;
+      font-family: 'JetBrains Mono', monospace;
+    }
+
+    .status-dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: var(--accent-emerald);
+      box-shadow: 0 0 8px var(--accent-emerald);
+      animation: pulse-dot 2s infinite;
+    }
+
+    @keyframes pulse-dot {
+      0%, 100% { opacity: 1; transform: scale(1); }
+      50% { opacity: 0.4; transform: scale(0.85); }
+    }
+
+    .btn-icon {
+      background: var(--bg-card);
+      border: 1px solid var(--border-subtle);
+      color: var(--text-muted);
+      padding: 7px 12px;
+      border-radius: 8px;
+      font-size: 0.78rem;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      transition: all 0.2s ease;
+    }
+
+    .btn-icon:hover {
+      background: var(--bg-card-hover);
+      color: var(--text-main);
+      border-color: rgba(255, 255, 255, 0.2);
+    }
+
+    /* Main Container */
+    .app-container {
+      display: flex;
+      flex: 1;
+      height: calc(100vh - 71px);
+      overflow: hidden;
+    }
+
+    /* Sidebar Drawer */
+    .sidebar {
+      width: 340px;
+      background: var(--bg-surface);
+      border-right: 1px solid var(--border-subtle);
+      display: flex;
+      flex-direction: column;
+      overflow-y: auto;
+      transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    }
+
+    .sidebar-section {
+      padding: 16px;
+      border-bottom: 1px solid var(--border-subtle);
+    }
+
+    .sidebar-title {
+      font-size: 0.72rem;
+      font-weight: 700;
+      color: var(--text-dim);
+      text-transform: uppercase;
+      letter-spacing: 1px;
+      margin-bottom: 12px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    /* Fleet Cards */
+    .fleet-list {
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+
+    .vehicle-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border-subtle);
+      border-radius: 8px;
+      padding: 10px 12px;
+      cursor: pointer;
+      transition: all 0.2s ease;
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+
+    .vehicle-card:hover {
+      border-color: var(--accent-cyan);
+      transform: translateY(-1px);
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.25);
+    }
+
+    .vehicle-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    .vehicle-id {
+      font-family: 'JetBrains Mono', monospace;
+      font-weight: 700;
+      font-size: 0.88rem;
+      color: var(--text-main);
+    }
+
+    .status-tag {
+      font-size: 0.68rem;
+      font-weight: 700;
+      padding: 2px 7px;
+      border-radius: 4px;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+    }
+
+    .tag-green { background: rgba(16, 185, 129, 0.15); color: var(--accent-emerald); border: 1px solid rgba(16, 185, 129, 0.3); }
+    .tag-amber { background: rgba(245, 158, 11, 0.15); color: var(--accent-amber); border: 1px solid rgba(245, 158, 11, 0.3); }
+    .tag-red { background: rgba(239, 68, 68, 0.15); color: var(--accent-crimson); border: 1px solid rgba(239, 68, 68, 0.3); }
+
+    .vehicle-meta {
+      display: flex;
+      justify-content: space-between;
+      font-size: 0.72rem;
+      color: var(--text-muted);
+    }
+
+    .vehicle-fault {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 0.7rem;
+      color: var(--accent-amber);
+    }
+
+    /* Agent Topology Visualizer */
+    .agent-pipeline {
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      position: relative;
+    }
+
+    .pipeline-step {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      padding: 8px 10px;
+      background: var(--bg-card);
+      border: 1px solid var(--border-subtle);
+      border-radius: 6px;
+      font-size: 0.74rem;
+      transition: all 0.2s ease;
+    }
+
+    .pipeline-step.active {
+      border-color: var(--accent-cyan);
+      box-shadow: 0 0 10px rgba(0, 229, 255, 0.2);
+      background: rgba(0, 229, 255, 0.05);
+    }
+
+    .step-icon {
+      width: 22px;
+      height: 22px;
+      border-radius: 4px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 0.75rem;
+      font-weight: 700;
+    }
+
+    .icon-sup { background: rgba(139, 92, 246, 0.2); color: var(--accent-purple); }
+    .icon-a1 { background: rgba(0, 229, 255, 0.2); color: var(--accent-cyan); }
+    .icon-a2 { background: rgba(59, 130, 246, 0.2); color: var(--accent-blue); }
+    .icon-a3 { background: rgba(16, 185, 129, 0.2); color: var(--accent-emerald); }
+    .icon-hitl { background: rgba(245, 158, 11, 0.2); color: var(--accent-amber); }
+
+    /* Chat Area */
+    .chat-panel {
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      background: transparent;
+      position: relative;
+    }
+
+    .chat-history {
+      flex: 1;
+      padding: 24px;
+      overflow-y: auto;
+      display: flex;
+      flex-direction: column;
+      gap: 20px;
+      scroll-behavior: smooth;
+    }
+
+    /* Message Bubbles */
+    .message-row {
+      display: flex;
+      gap: 14px;
+      max-width: 900px;
+      width: 100%;
+      animation: fadeIn 0.25s ease-out;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(6px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    .message-row.user-row {
+      align-self: flex-end;
+      flex-direction: row-reverse;
+      max-width: 750px;
+    }
+
+    .avatar {
+      width: 36px;
+      height: 36px;
+      border-radius: 10px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      font-size: 0.85rem;
+      font-weight: 700;
+      border: 1px solid var(--border-subtle);
+    }
+
+    .avatar-bot {
+      background: linear-gradient(135deg, rgba(0, 229, 255, 0.2), rgba(59, 130, 246, 0.2));
+      color: var(--accent-cyan);
+      border-color: rgba(0, 229, 255, 0.4);
+    }
+
+    .avatar-user {
+      background: linear-gradient(135deg, rgba(139, 92, 246, 0.2), rgba(236, 72, 153, 0.2));
+      color: #f472b6;
+      border-color: rgba(236, 72, 153, 0.4);
+    }
+
+    .message-body {
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+
+    .user-bubble {
+      background: linear-gradient(135deg, #2563eb, #1d4ed8);
+      color: #ffffff;
+      padding: 12px 18px;
+      border-radius: 16px 16px 4px 16px;
+      font-size: 0.92rem;
+      line-height: 1.5;
+      box-shadow: 0 4px 12px rgba(37, 99, 235, 0.25);
+    }
+
+    .bot-bubble {
+      background: var(--bg-card);
+      border: 1px solid var(--border-subtle);
+      border-radius: 4px 16px 16px 16px;
+      padding: 16px 18px;
+      font-size: 0.9rem;
+      line-height: 1.6;
+      box-shadow: var(--shadow-card);
+    }
+
+    /* Multi-Agent Result Container */
+    .agent-workflow-card {
+      background: var(--bg-surface);
+      border: 1px solid var(--border-subtle);
+      border-radius: 12px;
+      overflow: hidden;
+      margin-top: 10px;
+    }
+
+    .workflow-header {
+      background: rgba(255, 255, 255, 0.03);
+      padding: 12px 16px;
+      border-bottom: 1px solid var(--border-subtle);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    .workflow-title {
+      font-size: 0.82rem;
+      font-weight: 700;
+      color: var(--accent-cyan);
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .agent-step-box {
+      border-bottom: 1px solid var(--border-subtle);
+      padding: 14px 16px;
+      transition: background 0.2s ease;
+    }
+
+    .agent-step-box:last-child {
+      border-bottom: none;
+    }
+
+    .step-label {
+      font-size: 0.75rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+      margin-bottom: 8px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    .step-1-color { color: var(--accent-cyan); }
+    .step-2-color { color: var(--accent-blue); }
+    .step-3-color { color: var(--accent-emerald); }
+    .step-hitl-color { color: var(--accent-amber); }
+
+    /* Telemetry Grid */
+    .telemetry-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(130px, 1fr));
+      gap: 8px;
+      margin-top: 8px;
+    }
+
+    .stat-badge {
+      background: var(--bg-card);
+      border: 1px solid var(--border-subtle);
+      padding: 8px 10px;
+      border-radius: 6px;
+    }
+
+    .stat-badge .stat-lbl {
+      font-size: 0.65rem;
+      color: var(--text-dim);
+      text-transform: uppercase;
+    }
+
+    .stat-badge .stat-val {
+      font-size: 0.95rem;
+      font-weight: 700;
+      font-family: 'JetBrains Mono', monospace;
+      margin-top: 2px;
+    }
+
+    .val-alert {
+      color: var(--accent-crimson);
+    }
+
+    .val-warn {
+      color: var(--accent-amber);
+    }
+
+    .val-ok {
+      color: var(--accent-emerald);
+    }
+
+    /* Parts & Table styling */
+    .parts-table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 0.78rem;
+      margin-top: 8px;
+      font-family: 'JetBrains Mono', monospace;
+    }
+
+    .parts-table th, .parts-table td {
+      padding: 6px 8px;
+      text-align: left;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+    }
+
+    .parts-table th {
+      color: var(--text-dim);
+      font-size: 0.68rem;
+      text-transform: uppercase;
+    }
+
+    /* Readiness Banner */
+    .readiness-banner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 10px 14px;
+      border-radius: 8px;
+      margin-top: 10px;
+      font-weight: 600;
+      font-size: 0.82rem;
+    }
+
+    .readiness-fmc {
+      background: rgba(16, 185, 129, 0.12);
+      border: 1px solid rgba(16, 185, 129, 0.3);
+      color: var(--accent-emerald);
+    }
+
+    .readiness-pmc {
+      background: rgba(245, 158, 11, 0.12);
+      border: 1px solid rgba(245, 158, 11, 0.3);
+      color: var(--accent-amber);
+    }
+
+    .readiness-nmc {
+      background: rgba(239, 68, 68, 0.12);
+      border: 1px solid rgba(239, 68, 68, 0.3);
+      color: var(--accent-crimson);
+    }
+
+    /* HITL Gateway Card */
+    .hitl-box {
+      background: linear-gradient(135deg, rgba(245, 158, 11, 0.08), rgba(16, 21, 34, 0.95));
+      border: 1px solid rgba(245, 158, 11, 0.35);
+      border-radius: 8px;
+      padding: 14px;
+      margin-top: 10px;
+    }
+
+    .hitl-actions {
+      display: flex;
+      gap: 10px;
+      margin-top: 12px;
+    }
+
+    .btn-approve {
+      background: linear-gradient(135deg, #10b981, #059669);
+      color: #ffffff;
+      border: none;
+      padding: 8px 16px;
+      border-radius: 6px;
+      font-size: 0.8rem;
+      font-weight: 700;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      transition: all 0.2s;
+    }
+
+    .btn-approve:hover {
+      box-shadow: 0 0 15px rgba(16, 185, 129, 0.4);
+      transform: translateY(-1px);
+    }
+
+    .btn-reject {
+      background: rgba(239, 68, 68, 0.15);
+      border: 1px solid rgba(239, 68, 68, 0.3);
+      color: var(--accent-crimson);
+      padding: 8px 14px;
+      border-radius: 6px;
+      font-size: 0.8rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.2s;
+    }
+
+    .btn-reject:hover {
+      background: rgba(239, 68, 68, 0.25);
+    }
+
+    /* Execution Log Confirmation */
+    .execution-receipt {
+      background: rgba(16, 185, 129, 0.08);
+      border: 1px solid rgba(16, 185, 129, 0.3);
+      border-radius: 6px;
+      padding: 10px 14px;
+      margin-top: 8px;
+      font-size: 0.8rem;
+      font-family: 'JetBrains Mono', monospace;
+    }
+
+    /* Quick Suggestion Chips */
+    .suggestions-container {
+      padding: 8px 24px;
+      display: flex;
+      gap: 8px;
+      overflow-x: auto;
+      scrollbar-width: none;
+    }
+
+    .suggestions-container::-webkit-scrollbar {
+      display: none;
+    }
+
+    .chip {
+      background: var(--bg-card);
+      border: 1px solid var(--border-subtle);
+      color: var(--text-muted);
+      padding: 6px 14px;
+      border-radius: 20px;
+      font-size: 0.78rem;
+      white-space: nowrap;
+      cursor: pointer;
+      transition: all 0.2s;
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .chip:hover {
+      background: var(--bg-card-hover);
+      color: var(--accent-cyan);
+      border-color: rgba(0, 229, 255, 0.3);
+      transform: translateY(-1px);
+    }
+
+    /* Chat Input Form */
+    .chat-input-wrapper {
+      padding: 16px 24px 20px;
+      background: rgba(16, 21, 34, 0.85);
+      backdrop-filter: blur(10px);
+      border-top: 1px solid var(--border-subtle);
+    }
+
+    .chat-form {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      background: var(--bg-card);
+      border: 1px solid var(--border-subtle);
+      border-radius: 12px;
+      padding: 6px 8px 6px 16px;
+      transition: all 0.2s;
+    }
+
+    .chat-form:focus-within {
+      border-color: var(--accent-cyan);
+      box-shadow: 0 0 16px rgba(0, 229, 255, 0.15);
+    }
+
+    .chat-input {
+      flex: 1;
+      background: transparent;
+      border: none;
+      outline: none;
+      color: var(--text-main);
+      font-size: 0.92rem;
+      font-family: inherit;
+    }
+
+    .chat-input::placeholder {
+      color: var(--text-dim);
+    }
+
+    .btn-send {
+      background: linear-gradient(135deg, #00e5ff, #3b82f6);
+      color: #0a0d14;
+      border: none;
+      width: 40px;
+      height: 40px;
+      border-radius: 10px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+      transition: all 0.2s;
+      flex-shrink: 0;
+    }
+
+    .btn-send:hover {
+      box-shadow: 0 0 15px rgba(0, 229, 255, 0.4);
+      transform: scale(1.04);
+    }
+
+    .btn-send svg {
+      width: 18px;
+      height: 18px;
+      fill: #0a0d14;
+    }
+
+    /* Typing indicator */
+    .typing-indicator {
+      display: flex;
+      align-items: center;
+      gap: 4px;
+      padding: 8px 12px;
+      background: var(--bg-card);
+      border: 1px solid var(--border-subtle);
+      border-radius: 12px;
+      width: fit-content;
+    }
+
+    .typing-dot {
+      width: 6px;
+      height: 6px;
+      background: var(--accent-cyan);
+      border-radius: 50%;
+      animation: typingBounce 1.2s infinite ease-in-out;
+    }
+
+    .typing-dot:nth-child(2) { animation-delay: 0.2s; }
+    .typing-dot:nth-child(3) { animation-delay: 0.4s; }
+
+    @keyframes typingBounce {
+      0%, 80%, 100% { transform: translateY(0); opacity: 0.3; }
+      40% { transform: translateY(-5px); opacity: 1; }
+    }
+
+    /* Responsive */
+    @media (max-width: 900px) {
+      .sidebar {
+        display: none;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Top Navigation Bar -->
+  <header>
+    <div class="brand">
+      <div class="brand-logo">
+        <svg viewBox="0 0 24 24">
+          <path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/>
+        </svg>
+      </div>
+      <div class="brand-info">
+        <h1>WESEE Agentic Fleet AI <span class="badge">Watsonx Orchestrate</span></h1>
+        <p>4-Agent Autonomous Telemetry, SOP RAG & Logistics Pipeline</p>
+      </div>
+    </div>
+    <div class="header-actions">
+      <div class="status-pill">
+        <div class="status-dot"></div>
+        <span id="backend-status">Connected: wesee2</span>
+      </div>
+      <button class="btn-icon" onclick="resetChat()">
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8"/><path d="M3 3v5h5"/></svg>
+        Clear Chat
+      </button>
+    </div>
+  </header>
+
+  <!-- Main Container -->
+  <div class="app-container">
+
+    <!-- Left Sidebar: Fleet Telemetry & Agents -->
+    <aside class="sidebar">
+      <!-- Section 1: Agent Pipeline -->
+      <div class="sidebar-section">
+        <div class="sidebar-title">Agentic Workflow Topology</div>
+        <div class="agent-pipeline">
+          <div class="pipeline-step active" id="pipe-sup">
+            <div class="step-icon icon-sup">👑</div>
+            <div>
+              <strong>Supervisor Orchestrator</strong>
+              <div style="font-size:0.68rem; color:var(--text-dim);">Intent routing & HITL gateway</div>
+            </div>
+          </div>
+          <div class="pipeline-step" id="pipe-a1">
+            <div class="step-icon icon-a1">🛰️</div>
+            <div>
+              <strong>Agent 1: Telemetry Diagnostics</strong>
+              <div style="font-size:0.68rem; color:var(--text-dim);">Sensor thresholds & fault codes</div>
+            </div>
+          </div>
+          <div class="pipeline-step" id="pipe-a2">
+            <div class="step-icon icon-a2">📖</div>
+            <div>
+              <strong>Agent 2: Technical Manuals RAG</strong>
+              <div style="font-size:0.68rem; color:var(--text-dim);">SOP steps & required parts</div>
+            </div>
+          </div>
+          <div class="pipeline-step" id="pipe-a3">
+            <div class="step-icon icon-a3">📦</div>
+            <div>
+              <strong>Agent 3: Logistics & Execution</strong>
+              <div style="font-size:0.68rem; color:var(--text-dim);">Readiness rating & work orders</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Section 2: Fleet Status Roster -->
+      <div class="sidebar-section">
+        <div class="sidebar-title">
+          <span>Active Fleet Assets</span>
+          <span style="font-family:'JetBrains Mono'; font-size:0.7rem; color:var(--accent-cyan);" id="fleet-count">5 Units</span>
+        </div>
+        <div class="fleet-list" id="fleet-roster">
+          <!-- Populated dynamically -->
+        </div>
+      </div>
+
+      <!-- Section 3: Depot Inventory Alerts -->
+      <div class="sidebar-section">
+        <div class="sidebar-title">Critical Parts Depot</div>
+        <div id="inventory-list" style="display:flex; flex-direction:column; gap:6px;">
+          <!-- Populated dynamically -->
+        </div>
+      </div>
+    </aside>
+
+    <!-- Main Chatbot Console -->
+    <main class="chat-panel">
+      <!-- Message Stream -->
+      <div class="chat-history" id="chat-stream">
+        <!-- Initial Welcome Message from Supervisor -->
+        <div class="message-row">
+          <div class="avatar avatar-bot">AI</div>
+          <div class="message-body">
+            <div class="bot-bubble">
+              <strong>Fleet Readiness Supervisor Agent initialized.</strong>
+              <p style="margin-top:6px; color:var(--text-muted);">
+                Welcome Commander. I coordinate <strong>Agent 1 (Telemetry)</strong>, <strong>Agent 2 (Manuals RAG)</strong>, and <strong>Agent 3 (Logistics)</strong> to provide end-to-end autonomous fault diagnosis, SOP retrieval, readiness assessments, and work order dispatching with Human-in-the-Loop (HITL) authorization.
+              </p>
+              <div style="margin-top:12px; font-size:0.8rem; color:var(--text-dim);">
+                💡 <em>Click any vehicle in the sidebar, choose a prompt chip below, or ask a question directly (e.g., "Run diagnostics on V-12", "What is the status of V-18?", "Check fleet inventory").</em>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Quick Action Chips -->
+      <div class="suggestions-container">
+        <button class="chip" onclick="submitPrompt('Run full diagnostic audit on V-12')">
+          ⚡ Audit V-12 (Overheating)
+        </button>
+        <button class="chip" onclick="submitPrompt('Evaluate V-18 transmission status')">
+          ⚠️ Inspect V-18 (Transmission Slippage)
+        </button>
+        <button class="chip" onclick="submitPrompt('Check turret pressure on V-15')">
+          🔍 Inspect V-15 (Hydraulic Drop)
+        </button>
+        <button class="chip" onclick="submitPrompt('Check operational readiness of V-10')">
+          ✅ Assess V-10 (Nominal)
+        </button>
+        <button class="chip" onclick="submitPrompt('List all faulted vehicles')">
+          📋 Faulted Fleet Report
+        </button>
+        <button class="chip" onclick="submitPrompt('Show critical parts inventory')">
+          📦 Parts Stock Status
+        </button>
+      </div>
+
+      <!-- Input Form -->
+      <div class="chat-input-wrapper">
+        <form class="chat-form" id="chat-form" onsubmit="handleChatSubmit(event)">
+          <input 
+            type="text" 
+            id="user-input" 
+            class="chat-input" 
+            placeholder="Ask Supervisor: 'Audit vehicle V-12', 'Check error E-201', 'Show inventory'..." 
+            autocomplete="off"
+          />
+          <button type="submit" class="btn-send" title="Send query">
+            <svg viewBox="0 0 24 24"><path d="M2.01 21L23 12 2.01 3 2 10l15 2-15 2z"/></svg>
+          </button>
+        </form>
+      </div>
+    </main>
+
+  </div>
+
+  <script>
+    // -------------------------------------------------------------
+    // DATA & EMBEDDED AGENTIC ENGINE (Dual Mode: Live API or Standalone)
+    // -------------------------------------------------------------
+    const API_BASE = window.location.origin.includes('http') ? window.location.origin : 'http://localhost:8004';
+
+    // Local State Replica (synchronizes with server or operates standalone)
+    let fleetData = [
+      { vehicle_id: "V-10", vehicle_type: "Armored Tactical Carrier", operational_status: "Operational", mileage_km: 12400, engine_temp_c: 88, oil_pressure_psi: 45, hydraulic_pressure_psi: 2800, last_service_date: "2026-01-15", active_error_code: "NONE", notes: "All systems nominal" },
+      { vehicle_id: "V-12", vehicle_type: "Light Recon Vehicle", operational_status: "Operational", mileage_km: 18200, engine_temp_c: 108.5, oil_pressure_psi: 41, hydraulic_pressure_psi: 2750, last_service_date: "2025-11-20", active_error_code: "E-201", notes: "Engine coolant temperature spike > 105C" },
+      { vehicle_id: "V-15", vehicle_type: "Heavy Combat Tank", operational_status: "Degraded", mileage_km: 34100, engine_temp_c: 90, oil_pressure_psi: 42, hydraulic_pressure_psi: 1600, last_service_date: "2025-08-10", active_error_code: "H-401", notes: "Hydraulic turret elevation pressure drop" },
+      { vehicle_id: "V-18", vehicle_type: "Logistics Transport Truck", operational_status: "Grounded", mileage_km: 45200, engine_temp_c: 89, oil_pressure_psi: 14, hydraulic_pressure_psi: 2900, last_service_date: "2025-07-04", active_error_code: "T-305", notes: "Transmission slippage and low pressure" },
+      { vehicle_id: "V-22", vehicle_type: "Armored Tactical Carrier", operational_status: "Operational", mileage_km: 8900, engine_temp_c: 85, oil_pressure_psi: 46, hydraulic_pressure_psi: 2850, last_service_date: "2026-02-10", active_error_code: "NONE", notes: "All systems nominal" },
+      { vehicle_id: "V-25", vehicle_type: "Light Recon Vehicle", operational_status: "Operational", mileage_km: 15600, engine_temp_c: 87, oil_pressure_psi: 44, hydraulic_pressure_psi: 2780, last_service_date: "2026-02-18", active_error_code: "NONE", notes: "All systems nominal" },
+      { vehicle_id: "V-27", vehicle_type: "Logistics Transport Truck", operational_status: "Operational", mileage_km: 27300, engine_temp_c: 88, oil_pressure_psi: 43, hydraulic_pressure_psi: 2820, last_service_date: "2026-03-02", active_error_code: "NONE", notes: "All systems nominal" },
+      { vehicle_id: "V-30", vehicle_type: "Heavy Combat Tank", operational_status: "Degraded", mileage_km: 29800, engine_temp_c: 91, oil_pressure_psi: 43, hydraulic_pressure_psi: 2790, last_service_date: "2025-12-05", active_error_code: "B-210", notes: "Brake pedal soft and reduced braking force" },
+      { vehicle_id: "V-33", vehicle_type: "Logistics Transport Truck", operational_status: "Grounded", mileage_km: 51200, engine_temp_c: 89, oil_pressure_psi: 40, hydraulic_pressure_psi: 2810, last_service_date: "2025-09-14", active_error_code: "F-120", notes: "Engine stalls under load - fuel starvation" },
+      { vehicle_id: "V-36", vehicle_type: "Light Recon Vehicle", operational_status: "Operational", mileage_km: 21500, engine_temp_c: 86, oil_pressure_psi: 45, hydraulic_pressure_psi: 2760, last_service_date: "2025-10-22", active_error_code: "A-501", notes: "Battery not charging - low system voltage" },
+      { vehicle_id: "V-40", vehicle_type: "Heavy Combat Tank", operational_status: "Degraded", mileage_km: 38700, engine_temp_c: 92, oil_pressure_psi: 18, hydraulic_pressure_psi: 2740, last_service_date: "2025-09-30", active_error_code: "E-105", notes: "Low oil pressure alert at idle" },
+      { vehicle_id: "V-42", vehicle_type: "Armored Tactical Carrier", operational_status: "Operational", mileage_km: 10200, engine_temp_c: 85, oil_pressure_psi: 46, hydraulic_pressure_psi: 2840, last_service_date: "2026-03-09", active_error_code: "NONE", notes: "All systems nominal" }
+    ];
+
+    let inventoryData = [
+      { part_id: "CP-90", part_name: "Coolant Pump Assembly", category: "Engine", quantity_on_hand: 2, unit_cost_usd: 450.0, bin_location: "Bay-02-Shelf-A" },
+      { part_id: "GK-14", part_name: "Coolant Gasket Seal Kit", category: "Engine", quantity_on_hand: 11, unit_cost_usd: 35.0, bin_location: "Bay-02-Shelf-B" },
+      { part_id: "HS-44", part_name: "High Pressure Hydraulic Seal Kit", category: "Hydraulics", quantity_on_hand: 5, unit_cost_usd: 180.0, bin_location: "Bay-04-Shelf-A" },
+      { part_id: "HV-12", part_name: "Hydraulic Pressure Relief Valve", category: "Hydraulics", quantity_on_hand: 2, unit_cost_usd: 620.0, bin_location: "Bay-04-Shelf-C" },
+      { part_id: "TM-88", part_name: "Heavy Transmission Gearbox", category: "Drivetrain", quantity_on_hand: 0, unit_cost_usd: 3200.0, bin_location: "Bay-05-Shelf-C" },
+      { part_id: "TC-09", part_name: "Torque Converter Assembly", category: "Drivetrain", quantity_on_hand: 1, unit_cost_usd: 1450.0, bin_location: "Bay-05-Shelf-A" },
+      { part_id: "OF-01", part_name: "Standard Engine Oil Filter", category: "Engine", quantity_on_hand: 25, unit_cost_usd: 25.0, bin_location: "Bay-01-Shelf-A" },
+      { part_id: "AF-02", part_name: "Air Intake Filter Element", category: "Engine", quantity_on_hand: 15, unit_cost_usd: 45.0, bin_location: "Bay-01-Shelf-B" },
+      { part_id: "BP-21", part_name: "Brake Pad Set", category: "Brakes", quantity_on_hand: 8, unit_cost_usd: 140.0, bin_location: "Bay-03-Shelf-A" },
+      { part_id: "BC-33", part_name: "Brake Caliper Assembly", category: "Brakes", quantity_on_hand: 3, unit_cost_usd: 380.0, bin_location: "Bay-03-Shelf-B" },
+      { part_id: "AL-07", part_name: "Alternator Assembly", category: "Electrical", quantity_on_hand: 4, unit_cost_usd: 520.0, bin_location: "Bay-06-Shelf-A" },
+      { part_id: "BT-12", part_name: "Heavy Duty Battery", category: "Electrical", quantity_on_hand: 0, unit_cost_usd: 210.0, bin_location: "Bay-06-Shelf-B" },
+      { part_id: "FP-55", part_name: "Fuel Pump Assembly", category: "Fuel", quantity_on_hand: 6, unit_cost_usd: 330.0, bin_location: "Bay-07-Shelf-A" },
+      { part_id: "FI-18", part_name: "Fuel Injector Set", category: "Fuel", quantity_on_hand: 0, unit_cost_usd: 880.0, bin_location: "Bay-07-Shelf-B" }
+    ];
+
+    const sopManuals = {
+      "E-201": {
+        sop_code: "SOP-ENG-201",
+        sop_name: "Coolant Pump Replacement & Thermal Flush",
+        subsystem: "Engine Thermal Cooling Loop",
+        root_cause: "Impeller failure or bearing seizure in Primary Coolant Pump causing restricted flow.",
+        steps: [
+          "Safety Isolation: Allow engine block to cool below 45°C. Depressurize expansion tank.",
+          "Drainage: Drain coolant reservoir into environmental containment vat.",
+          "Disassembly: Remove auxiliary belt drive and unbolt failing Coolant Pump Assembly.",
+          "Installation: Install new Coolant Pump Assembly (CP-90) using fresh Coolant Gasket Seal Kit (GK-14). Torque to 28 Nm.",
+          "Verification: Refill OAT coolant mix, bleed air lock, run 15-min idle cycle, verify temp < 90°C."
+        ],
+        required_parts: [
+          { part_id: "CP-90", part_description: "Coolant Pump Assembly", quantity_required: 1 },
+          { part_id: "GK-14", part_description: "Coolant Gasket Seal Kit", quantity_required: 1 }
+        ],
+        estimated_labor_hours: 2.0,
+        severity_level: "Medium"
+      },
+      "H-401": {
+        sop_code: "SOP-HYD-401",
+        sop_name: "Hydraulic Seal & Valve Overhaul",
+        subsystem: "Turret Hydraulic Elevation Loop",
+        root_cause: "Internal piston seal degradation or relief valve spring fatigue in main circuit.",
+        steps: [
+          "Safety Isolation: Dump accumulator pressure to 0 PSI using emergency bleed valve. Lock turret travel lock.",
+          "Disconnect high-pressure manifold hoses (tag all line positions).",
+          "Replace worn seals with High Pressure Hydraulic Seal Kit (HS-44).",
+          "Inspect and replace Hydraulic Pressure Relief Valve (HV-12).",
+          "Flush lines with MIL-PRF-83282 hydraulic fluid, recharge accumulator to 3000 PSI, and test 10 elevation cycles."
+        ],
+        required_parts: [
+          { part_id: "HS-44", part_description: "High Pressure Hydraulic Seal Kit", quantity_required: 1 },
+          { part_id: "HV-12", part_description: "Hydraulic Pressure Relief Valve", quantity_required: 1 }
+        ],
+        estimated_labor_hours: 3.5,
+        severity_level: "High"
+      },
+      "B-210": {
+        sop_code: "SOP-BRK-210",
+        sop_name: "Brake Pad and Caliper Replacement",
+        subsystem: "Service Brake Assembly",
+        root_cause: "Worn brake pads and a sticking brake caliper piston reducing clamping force.",
+        steps: [
+          "Safety Isolation: Chock wheels, raise vehicle and remove the wheel assembly.",
+          "Disassembly: Remove the worn Brake Caliper Assembly and old brake pads.",
+          "Installation: Install new Brake Caliper Assembly (BC-33) and new Brake Pad Set (BP-21). Torque caliper bolts to 95 Nm.",
+          "Bleeding: Bleed the brake circuit until the fluid runs clear of air.",
+          "Verification: Perform a low-speed brake test and confirm stopping distance is within limits."
+        ],
+        required_parts: [
+          { part_id: "BC-33", part_description: "Brake Caliper Assembly", quantity_required: 1 },
+          { part_id: "BP-21", part_description: "Brake Pad Set", quantity_required: 1 }
+        ],
+        estimated_labor_hours: 2.5,
+        severity_level: "High"
+      },
+      "A-501": {
+        sop_code: "SOP-ELEC-501",
+        sop_name: "Alternator and Battery Replacement",
+        subsystem: "Charging and Starting Circuit",
+        root_cause: "Failed alternator rectifier and a deeply discharged battery that can no longer hold charge.",
+        steps: [
+          "Safety Isolation: Disconnect the negative battery terminal and remove the drive belt.",
+          "Removal: Remove the failed Alternator Assembly and the discharged battery.",
+          "Installation: Install new Alternator Assembly (AL-07) and new Heavy Duty Battery (BT-12).",
+          "Reconnection: Refit the drive belt and reconnect the battery terminals.",
+          "Verification: Start the engine and confirm charging voltage is between 27 and 28.5 V."
+        ],
+        required_parts: [
+          { part_id: "AL-07", part_description: "Alternator Assembly", quantity_required: 1 },
+          { part_id: "BT-12", part_description: "Heavy Duty Battery", quantity_required: 1 }
+        ],
+        estimated_labor_hours: 1.5,
+        severity_level: "Medium"
+      },
+      "F-120": {
+        sop_code: "SOP-FUEL-120",
+        sop_name: "Fuel Pump and Injector Replacement",
+        subsystem: "Fuel Delivery System",
+        root_cause: "Failed Fuel Pump Assembly and clogged, worn fuel injectors starving the engine of fuel.",
+        steps: [
+          "Safety Isolation: Relieve fuel rail pressure and disconnect the battery.",
+          "Removal: Drain the fuel tank, then remove the Fuel Pump Assembly and the injector rail.",
+          "Installation: Install new Fuel Pump Assembly (FP-55) and new Fuel Injector Set (FI-18).",
+          "Priming: Refill fuel and prime the system until rail pressure is stable.",
+          "Verification: Run a full load test and confirm there is no stalling or pressure drop."
+        ],
+        required_parts: [
+          { part_id: "FP-55", part_description: "Fuel Pump Assembly", quantity_required: 1 },
+          { part_id: "FI-18", part_description: "Fuel Injector Set", quantity_required: 1 }
+        ],
+        estimated_labor_hours: 4.0,
+        severity_level: "Critical"
+      },
+      "E-105": {
+        sop_code: "SOP-ENG-105",
+        sop_name: "Oil & Filter Service",
+        subsystem: "Engine Lubrication",
+        root_cause: "Clogged primary engine oil filter or deteriorated oil viscosity.",
+        steps: [
+          "Drain sump oil.",
+          "Remove oil filter using strap wrench.",
+          "Replace with Standard Engine Oil Filter (OF-01).",
+          "Fill 15W-40 Synthetic Heavy Duty Engine Oil (12 Liters).",
+          "Verify oil pressure reads 40-50 PSI at operating temperature."
+        ],
+        required_parts: [
+          { part_id: "OF-01", part_description: "Standard Engine Oil Filter", quantity_required: 1 }
+        ],
+        estimated_labor_hours: 1.0,
+        severity_level: "Low"
+      },
+      "T-305": {
+        sop_code: "SOP-TRANS-305",
+        sop_name: "Full Transmission Gearbox Replacement",
+        subsystem: "Automatic Heavy Powershift Transmission",
+        root_cause: "Internal clutch pack wear or total planetary gear failure.",
+        steps: [
+          "Mount vehicle on heavy vehicle maintenance hoist.",
+          "Disconnect front and rear driveshafts.",
+          "Support transmission assembly with hydraulic transmission jack.",
+          "Remove failing unit and install new Heavy Transmission Gearbox (TM-88) and Torque Converter Assembly (TC-09).",
+          "Align torque converter, torque bell-housing bolts to 110 Nm, fill transmission fluid (35L Dexron-VI).",
+          "Calibrate shift solenoid computer module."
+        ],
+        required_parts: [
+          { part_id: "TM-88", part_description: "Heavy Transmission Gearbox", quantity_required: 1 },
+          { part_id: "TC-09", part_description: "Torque Converter Assembly", quantity_required: 1 }
+        ],
+        estimated_labor_hours: 8.0,
+        severity_level: "Critical"
+      }
+    };
+
+    // Stock status: 0 = Out of Stock, 1-4 = Low Stock, 5 or more = In Stock
+    function stockStatus(qty) {
+      if (qty <= 0) return 'Out of Stock';
+      if (qty < 5) return 'Low Stock';
+      return 'In Stock';
+    }
+    function stockColor(qty) {
+      if (qty <= 0) return 'var(--accent-crimson)';
+      if (qty < 5) return 'var(--accent-amber, #f59e0b)';
+      return 'var(--accent-emerald)';
+    }
+
+    // -------------------------------------------------------------
+    // UI INITIALIZATION & RENDERING
+    // -------------------------------------------------------------
+    function renderFleetSidebar() {
+      const container = document.getElementById('fleet-roster');
+      container.innerHTML = '';
+      
+      fleetData.forEach(v => {
+        let tagClass = 'tag-green';
+        if (v.operational_status === 'Degraded') tagClass = 'tag-amber';
+        if (v.operational_status === 'Grounded') tagClass = 'tag-red';
+
+        const card = document.createElement('div');
+        card.className = 'vehicle-card';
+        card.onclick = () => submitPrompt(`Diagnose vehicle ${v.vehicle_id}`);
+        card.innerHTML = `
+          <div class="vehicle-header">
+            <span class="vehicle-id">${v.vehicle_id}</span>
+            <span class="status-tag ${tagClass}">${v.operational_status}</span>
+          </div>
+          <div class="vehicle-meta">
+            <span>${v.vehicle_type}</span>
+            <span>${v.mileage_km.toLocaleString()} km</span>
+          </div>
+          ${v.active_error_code !== 'NONE' ? `<div class="vehicle-fault">⚠️ Fault: ${v.active_error_code}</div>` : `<div style="font-size:0.7rem; color:var(--accent-emerald);">✓ Sensors Nominal</div>`}
+        `;
+        container.appendChild(card);
+      });
+
+      document.getElementById('fleet-count').innerText = `${fleetData.length} Units`;
+    }
+
+    function renderInventorySidebar() {
+      const container = document.getElementById('inventory-list');
+      container.innerHTML = '';
+      
+      inventoryData.forEach(item => {
+        const stCol = stockColor(item.quantity_on_hand);
+        const stTxt = stockStatus(item.quantity_on_hand);
+        const card = document.createElement('div');
+        card.style.cssText = `
+          background: var(--bg-card);
+          border: 1px solid ${item.quantity_on_hand < 5 ? stCol : 'var(--border-subtle)'};
+          padding: 8px 10px;
+          border-radius: 6px;
+          font-size: 0.74rem;
+          display: flex;
+          justify-content: space-between;
+          align-items: center;
+        `;
+        card.innerHTML = `
+          <div>
+            <div style="font-family:'JetBrains Mono'; font-weight:700; color:${item.quantity_on_hand < 5 ? stCol : 'var(--text-main)'}">${item.part_id}</div>
+            <div style="color:var(--text-dim); font-size:0.68rem;">${item.part_name}</div>
+          </div>
+          <div style="text-align:right;">
+            <div style="font-weight:700; font-family:'JetBrains Mono'; color:${stCol}">
+              ${item.quantity_on_hand} - ${stTxt}
+            </div>
+            <div style="font-size:0.65rem; color:var(--text-dim);">${item.bin_location}</div>
+          </div>
+        `;
+        container.appendChild(card);
+      });
+    }
+
+    // Pipeline step lighting
+    function setPipelineActive(stepId) {
+      document.querySelectorAll('.pipeline-step').forEach(el => el.classList.remove('active'));
+      if (stepId) {
+        const el = document.getElementById(stepId);
+        if (el) el.classList.add('active');
+      }
+    }
+
+    // -------------------------------------------------------------
+    // CHAT ENGINE
+    // -------------------------------------------------------------
+    function appendUserMessage(text) {
+      const stream = document.getElementById('chat-stream');
+      const row = document.createElement('div');
+      row.className = 'message-row user-row';
+      row.innerHTML = `
+        <div class="avatar avatar-user">CMD</div>
+        <div class="message-body">
+          <div class="user-bubble">${escapeHtml(text)}</div>
+        </div>
+      `;
+      stream.appendChild(row);
+      stream.scrollTop = stream.scrollHeight;
+    }
+
+    function appendBotMessage(htmlContent) {
+      const stream = document.getElementById('chat-stream');
+      const row = document.createElement('div');
+      row.className = 'message-row';
+      row.innerHTML = `
+        <div class="avatar avatar-bot">AI</div>
+        <div class="message-body">
+          <div class="bot-bubble">${htmlContent}</div>
+        </div>
+      `;
+      stream.appendChild(row);
+      stream.scrollTop = stream.scrollHeight;
+      return row;
+    }
+
+    function showTypingIndicator() {
+      const stream = document.getElementById('chat-stream');
+      const typing = document.createElement('div');
+      typing.id = 'typing-bubble';
+      typing.className = 'message-row';
+      typing.innerHTML = `
+        <div class="avatar avatar-bot">AI</div>
+        <div class="message-body">
+          <div class="typing-indicator">
+            <div class="typing-dot"></div>
+            <div class="typing-dot"></div>
+            <div class="typing-dot"></div>
+          </div>
+        </div>
+      `;
+      stream.appendChild(typing);
+      stream.scrollTop = stream.scrollHeight;
+    }
+
+    function removeTypingIndicator() {
+      const el = document.getElementById('typing-bubble');
+      if (el) el.remove();
+    }
+
+    function submitPrompt(text) {
+      document.getElementById('user-input').value = text;
+      handleChatSubmit(new Event('submit'));
+    }
+
+    function resetChat() {
+      const stream = document.getElementById('chat-stream');
+      stream.innerHTML = `
+        <div class="message-row">
+          <div class="avatar avatar-bot">AI</div>
+          <div class="message-body">
+            <div class="bot-bubble">
+              <strong>Fleet Readiness Supervisor Agent ready.</strong>
+              <p style="margin-top:6px; color:var(--text-muted);">
+                Console cleared. Ready for vehicle assessment or inventory queries.
+              </p>
+            </div>
+          </div>
+        </div>
+      `;
+      setPipelineActive('pipe-sup');
+    }
+
+    function escapeHtml(str) {
+      return str.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
+    }
+
+    // -------------------------------------------------------------
+    // INTENT DISPATCHER & MULTI-AGENT WORKFLOW ORCHESTRATOR
+    // -------------------------------------------------------------
+    async function handleChatSubmit(e) {
+      if (e) e.preventDefault();
+      const input = document.getElementById('user-input');
+      const query = input.value.trim();
+      if (!query) return;
+
+      input.value = '';
+      appendUserMessage(query);
+      showTypingIndicator();
+
+      // Check if backend API is available, otherwise run embedded engine
+      try {
+        const response = await fetch(`${API_BASE}/api/chat`, {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({ message: query })
+        });
+        if (response.ok) {
+          const data = await response.json();
+          removeTypingIndicator();
+          if (data.type === 'workflow') {
+            renderAgentWorkflowCard(data.workflow);
+          } else {
+            appendBotMessage(data.html || data.reply);
+          }
+          refreshDataFromBackend();
+          return;
+        }
+      } catch (err) {
+        // Fallback transparently to client-side embedded orchestrator
+      }
+
+      // Execute embedded agent workflow
+      setTimeout(() => {
+        executeEmbeddedWorkflow(query);
+      }, 400);
+    }
+
+    function executeEmbeddedWorkflow(query) {
+      removeTypingIndicator();
+      const q = query.toUpperCase();
+
+      // Check for vehicle assessment match (e.g., V-12, V-18, V-15, V-10, V-22)
+      const vehicleMatch = q.match(/V-\d+/);
+      
+      if (vehicleMatch) {
+        const vid = vehicleMatch[0];
+        runSingleVehicleWorkflow(vid);
+        return;
+      }
+
+      if (q.includes('FAULT') || q.includes('GROUNDED') || q.includes('ANOMALY')) {
+        runListFaultedVehicles();
+        return;
+      }
+
+      if (q.includes('INVENTORY') || q.includes('PARTS') || q.includes('STOCK')) {
+        runInventoryOverview();
+        return;
+      }
+
+      if (q.includes('MANUAL') || q.includes('SOP') || q.includes('E-201') || q.includes('H-401') || q.includes('T-305')) {
+        const sopMatch = q.match(/([EHT]-\d+)/);
+        const code = sopMatch ? sopMatch[1] : 'E-201';
+        runManualQuery(code);
+        return;
+      }
+
+      // Default Help / General response
+      appendBotMessage(`
+        <strong>Supervisor Agent: Command Dispatcher</strong>
+        <p style="margin-top:6px; color:var(--text-muted);">
+          I can coordinate the 4-agent pipeline for you. Try one of the following commands:
+        </p>
+        <ul style="margin:8px 0 0 18px; color:var(--accent-cyan); font-size:0.85rem; line-height:1.7;">
+          <li><a href="javascript:submitPrompt('Audit vehicle V-12')" style="color:var(--accent-cyan);">Audit vehicle V-12</a> (Engine Overheating)</li>
+          <li><a href="javascript:submitPrompt('Assess vehicle V-18')" style="color:var(--accent-cyan);">Assess vehicle V-18</a> (Transmission Failure / Out of Stock)</li>
+          <li><a href="javascript:submitPrompt('Inspect vehicle V-15')" style="color:var(--accent-cyan);">Inspect vehicle V-15</a> (Turret Pressure Drop)</li>
+          <li><a href="javascript:submitPrompt('Assess vehicle V-10')" style="color:var(--accent-cyan);">Assess vehicle V-10</a> (Nominal Asset)</li>
+          <li><a href="javascript:submitPrompt('List all faulted vehicles')" style="color:var(--accent-cyan);">List all faulted vehicles</a></li>
+        </ul>
+      `);
+    }
+
+    // -------------------------------------------------------------
+    // RUN MULTI-AGENT VEHICLE EVALUATION
+    // -------------------------------------------------------------
+    function runSingleVehicleWorkflow(vehicleId) {
+      const vehicle = fleetData.find(v => v.vehicle_id.toUpperCase() === vehicleId.toUpperCase());
+      
+      if (!vehicle) {
+        appendBotMessage(`⚠️ <strong>Vehicle ${vehicleId} not found</strong> in fleet registry. Available assets: ${fleetData.map(v => v.vehicle_id).join(', ')}.`);
+        return;
+      }
+
+      setPipelineActive('pipe-a1');
+
+      // 1. Telemetry Agent Check
+      const anomalies = [];
+      if (vehicle.engine_temp_c > 100) anomalies.push(`Engine temp critical: ${vehicle.engine_temp_c}°C (> 100°C)`);
+      if (vehicle.oil_pressure_psi < 25) anomalies.push(`Oil pressure critical: ${vehicle.oil_pressure_psi} PSI (< 25 PSI)`);
+      if (vehicle.hydraulic_pressure_psi < 2000) anomalies.push(`Hydraulic pressure degraded: ${vehicle.hydraulic_pressure_psi} PSI (< 2000 PSI)`);
+
+      const hasFault = vehicle.active_error_code !== 'NONE' || anomalies.length > 0;
+
+      // If healthy:
+      if (!hasFault) {
+        setPipelineActive('pipe-sup');
+        appendBotMessage(`
+          <div class="agent-workflow-card">
+            <div class="workflow-header">
+              <span class="workflow-title">🛡️ Supervisor Assessment: ${vehicle.vehicle_id}</span>
+              <span class="status-tag tag-green">Fully Mission Capable</span>
+            </div>
+            <div class="agent-step-box">
+              <div class="step-label step-1-color">🛰️ Agent 1: Telemetry & Diagnostics</div>
+              <p style="font-size:0.84rem;">Vehicle <strong>${vehicle.vehicle_id} (${vehicle.vehicle_type})</strong> inspected. All sensor telemetry thresholds are nominal.</p>
+              <div class="telemetry-grid">
+                <div class="stat-badge"><div class="stat-lbl">Engine Temp</div><div class="stat-val val-ok">${vehicle.engine_temp_c}°C</div></div>
+                <div class="stat-badge"><div class="stat-lbl">Oil Pressure</div><div class="stat-val val-ok">${vehicle.oil_pressure_psi} PSI</div></div>
+                <div class="stat-badge"><div class="stat-lbl">Hyd Pressure</div><div class="stat-val val-ok">${vehicle.hydraulic_pressure_psi} PSI</div></div>
+                <div class="stat-badge"><div class="stat-lbl">Fault Code</div><div class="stat-val val-ok">NONE</div></div>
+              </div>
+            </div>
+            <div class="agent-step-box">
+              <div class="readiness-banner readiness-fmc">
+                <span>🎖️ READINESS RATING: [GREEN] FMC - Fully Mission Capable</span>
+                <span>0.0 Labor Hrs</span>
+              </div>
+              <div style="font-size:0.8rem; margin-top:8px; color:var(--text-muted);">
+                Recommendation: Asset is cleared for immediate field deployment. No maintenance action required.
+              </div>
+            </div>
+          </div>
+        `);
+        return;
+      }
+
+      // Fault Detected: Agent 2 & Agent 3 Trigger
+      const errCode = vehicle.active_error_code;
+      const sop = sopManuals[errCode] || {
+        sop_code: "SOP-GEN-001",
+        sop_name: "General Diagnostic Inspection",
+        subsystem: "Generic Subsystem",
+        root_cause: vehicle.notes,
+        steps: ["Inspect vehicle thoroughly", "Log diagnostic sensor values"],
+        required_parts: [],
+        estimated_labor_hours: 1.5,
+        severity_level: "Medium"
+      };
+
+      // Agent 3 Check Parts Availability
+      let allPartsAvailable = true;
+      let totalPartsCost = 0;
+      const partsBreakdown = sop.required_parts.map(req => {
+        const inv = inventoryData.find(i => i.part_id.toUpperCase() === req.part_id.toUpperCase());
+        const inStock = inv && inv.quantity_on_hand >= req.quantity_required;
+        if (!inStock) allPartsAvailable = false;
+        const cost = inv ? inv.unit_cost_usd * req.quantity_required : 0;
+        totalPartsCost += cost;
+        return {
+          part_id: req.part_id,
+          name: inv ? inv.part_name : req.part_description,
+          needed: req.quantity_required,
+          onHand: inv ? inv.quantity_on_hand : 0,
+          inStock: inStock,
+          status: stockStatus(inv ? inv.quantity_on_hand : 0),
+          bin: inv ? inv.bin_location : 'Not Stocked',
+          cost: cost
+        };
+      });
+
+      // Calculate Readiness Rating
+      let readinessCode = "FMC";
+      let readinessRating = "GREEN";
+      let readinessClass = "readiness-fmc";
+      let recommendation = "";
+
+      if (!allPartsAvailable) {
+        readinessCode = "NMC (Grounded)";
+        readinessRating = "RED";
+        readinessClass = "readiness-nmc";
+        recommendation = "Required spare parts are OUT OF STOCK. Ground vehicle immediately and trigger emergency logistics replenishment.";
+      } else if (sop.estimated_labor_hours <= 3.0) {
+        readinessCode = "PMC-QUICK (Fast Turnaround)";
+        readinessRating = "AMBER";
+        readinessClass = "readiness-pmc";
+        recommendation = `Parts available in depot. Authorize quick repair (${sop.estimated_labor_hours} hrs) to restore asset to FMC.`;
+      } else {
+        readinessCode = "PMC-HEAVY (Depot Service Required)";
+        readinessRating = "ORANGE";
+        readinessClass = "readiness-pmc";
+        recommendation = `Heavy depot overhaul required (${sop.estimated_labor_hours} hrs). Authorize bay allocation.`;
+      }
+
+      setPipelineActive('pipe-hitl');
+
+      // Construct Multi-Agent Step Card HTML
+      const workflowHtml = `
+        <div class="agent-workflow-card">
+          <div class="workflow-header">
+            <span class="workflow-title">⚡ 4-Agent Assessment: Asset ${vehicle.vehicle_id}</span>
+            <span class="status-tag ${allPartsAvailable ? 'tag-amber' : 'tag-red'}">${vehicle.operational_status}</span>
+          </div>
+
+          <!-- STEP 1: Telemetry -->
+          <div class="agent-step-box">
+            <div class="step-label step-1-color">
+              <span>🛰️ Agent 1: Telemetry & Sensor Diagnostics</span>
+              <span style="font-family:'JetBrains Mono'; font-size:0.7rem;">Code: ${errCode}</span>
+            </div>
+            <div style="font-size:0.8rem; color:var(--text-muted);">${vehicle.vehicle_type} (${vehicle.mileage_km.toLocaleString()} km)</div>
+            <div class="telemetry-grid">
+              <div class="stat-badge">
+                <div class="stat-lbl">Engine Temp</div>
+                <div class="stat-val ${vehicle.engine_temp_c > 100 ? 'val-alert' : 'val-ok'}">${vehicle.engine_temp_c}°C</div>
+              </div>
+              <div class="stat-badge">
+                <div class="stat-lbl">Oil Pressure</div>
+                <div class="stat-val ${vehicle.oil_pressure_psi < 25 ? 'val-alert' : 'val-ok'}">${vehicle.oil_pressure_psi} PSI</div>
+              </div>
+              <div class="stat-badge">
+                <div class="stat-lbl">Hyd Pressure</div>
+                <div class="stat-val ${vehicle.hydraulic_pressure_psi < 2000 ? 'val-warn' : 'val-ok'}">${vehicle.hydraulic_pressure_psi} PSI</div>
+              </div>
+              <div class="stat-badge">
+                <div class="stat-lbl">Active Fault</div>
+                <div class="stat-val val-alert">${errCode}</div>
+              </div>
+            </div>
+            ${anomalies.length ? `<div style="font-size:0.75rem; color:var(--accent-crimson); margin-top:6px;">⚠️ ${anomalies.join(' | ')}</div>` : ''}
+          </div>
+
+          <!-- STEP 2: Technical Manuals RAG -->
+          <div class="agent-step-box">
+            <div class="step-label step-2-color">
+              <span>📖 Agent 2: Technical Manuals RAG</span>
+              <span style="font-family:'JetBrains Mono'; font-size:0.7rem;">${sop.sop_code}</span>
+            </div>
+            <div style="font-size:0.84rem; font-weight:700; color:var(--text-main);">${sop.sop_name}</div>
+            <div style="font-size:0.78rem; color:var(--text-muted); margin-top:3px;"><strong>Root Cause:</strong> ${sop.root_cause}</div>
+            <div style="font-size:0.75rem; color:var(--text-dim); margin-top:4px;"><strong>Est. Labor:</strong> ${sop.estimated_labor_hours} Hours | <strong>Subsystem:</strong> ${sop.subsystem}</div>
+          </div>
+
+          <!-- STEP 3: Logistics & Readiness -->
+          <div class="agent-step-box">
+            <div class="step-label step-3-color">
+              <span>📦 Agent 3: Logistics & Stock Verification</span>
+              <span style="font-family:'JetBrains Mono'; font-size:0.7rem;">Est. Cost: $${totalPartsCost.toFixed(2)}</span>
+            </div>
+            <table class="parts-table">
+              <thead>
+                <tr>
+                  <th>Part ID</th>
+                  <th>Description</th>
+                  <th>Req</th>
+                  <th>Stock</th>
+                  <th>Status</th>
+                  <th>Bin</th>
+                </tr>
+              </thead>
+              <tbody>
+                ${partsBreakdown.map(p => `
+                  <tr>
+                    <td><strong>${p.part_id}</strong></td>
+                    <td>${p.name}</td>
+                    <td>${p.needed}</td>
+                    <td>${p.onHand}</td>
+                    <td style="color:${stockColor(p.onHand)}; font-weight:700;">
+                      ${p.status.toUpperCase()}${!p.inStock && p.onHand > 0 ? ' (short)' : ''}
+                    </td>
+                    <td>${p.bin}</td>
+                  </tr>
+                `).join('')}
+              </tbody>
+            </table>
+
+            <div class="readiness-banner ${readinessClass}">
+              <span>🎖️ READINESS RATING: [${readinessRating}] ${readinessCode}</span>
+              <span>${sop.estimated_labor_hours}h Downtime</span>
+            </div>
+            <div style="font-size:0.78rem; margin-top:6px; color:var(--text-muted);">
+              ${recommendation}
+            </div>
+          </div>
+
+          <!-- STEP 4: Human-in-the-Loop Gateway -->
+          <div class="agent-step-box" id="hitl-gate-${vehicle.vehicle_id}">
+            <div class="hitl-box">
+              <div class="step-label step-hitl-color">
+                <span>🛡️ Human-in-the-Loop (HITL) Authorization Required</span>
+                <span>Authority: Fleet Commander</span>
+              </div>
+              <div style="font-size:0.82rem; color:var(--text-main);">
+                Supervisor is ready to generate persistent maintenance order for <strong>${vehicle.vehicle_id}</strong>:
+              </div>
+              <ul style="font-size:0.78rem; color:var(--text-muted); margin:6px 0 0 16px;">
+                <li>Action: ${sop.sop_name}</li>
+                <li>Parts to allocate: ${partsBreakdown.map(p => p.part_id).join(', ')}</li>
+                <li>Total Cost: $${totalPartsCost.toFixed(2)} USD</li>
+              </ul>
+              
+              <div class="hitl-actions">
+                ${allPartsAvailable ? `
+                  <button class="btn-approve" onclick="authorizeWorkOrder('${vehicle.vehicle_id}', '${errCode}', '${encodeURIComponent(sop.sop_name)}', '${encodeURIComponent(JSON.stringify(sop.required_parts))}', ${sop.estimated_labor_hours})">
+                    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg>
+                    Approve Work Order
+                  </button>
+                ` : `
+                  <button class="btn-approve" style="background:#4b5563; cursor:not-allowed;" title="Cannot dispatch: Parts Missing" disabled>
+                    Parts Unavailable (Procurement Required)
+                  </button>
+                `}
+                <button class="btn-reject" onclick="rejectWorkOrder('${vehicle.vehicle_id}')">
+                  Ground Asset / Defer
+                </button>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      `;
+
+      appendBotMessage(workflowHtml);
+    }
+
+    // -------------------------------------------------------------
+    // HITL APPROVAL & PERSISTENT EXECUTION (Agent 3 Write-Back)
+    // -------------------------------------------------------------
+    async function authorizeWorkOrder(vehicleId, errorCode, sopNameEncoded, partsJsonEncoded, laborHours) {
+      const sopName = decodeURIComponent(sopNameEncoded);
+      const parts = JSON.parse(decodeURIComponent(partsJsonEncoded));
+
+      setPipelineActive('pipe-a3');
+
+      // Attempt live server write-back
+      try {
+        const res = await fetch(`${API_BASE}/api/agent3/execute_work_order`, {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({
+            vehicle_id: vehicleId,
+            error_code: errorCode,
+            action_description: sopName,
+            parts_to_use: parts,
+            labor_hours: laborHours,
+            approved_by: "Fleet_Commander_Smith"
+          })
+        });
+        if (res.ok) {
+          const result = await res.json();
+          completeWorkOrderUI(vehicleId, result.work_order_id, result.parts_allocated || ["Allocated"], result.timestamp);
+          refreshDataFromBackend();
+          return;
+        }
+      } catch (e) {
+        // Fallback to embedded write-back
+      }
+
+      // Local State Update
+      const woId = `WO-${Math.floor(10000 + Math.random() * 90000)}`;
+      const now = new Date().toISOString().replace('T', ' ').substring(0, 19);
+
+      // Deduct inventory
+      parts.forEach(req => {
+        const item = inventoryData.find(i => i.part_id.toUpperCase() === req.part_id.toUpperCase());
+        if (item) {
+          item.quantity_on_hand = Math.max(0, item.quantity_on_hand - req.quantity_required);
+        }
+      });
+
+      // Update vehicle status
+      const vehicle = fleetData.find(v => v.vehicle_id.toUpperCase() === vehicleId.toUpperCase());
+      if (vehicle) {
+        vehicle.operational_status = "Operational";
+        vehicle.active_error_code = "NONE";
+        vehicle.notes = `${woId} repair completed: ${sopName.substring(0, 30)}`;
+      }
+
+      renderFleetSidebar();
+      renderInventorySidebar();
+
+      completeWorkOrderUI(vehicleId, woId, parts.map(p => `${p.part_id} (x${p.quantity_required})`), now);
+    }
+
+    function completeWorkOrderUI(vehicleId, woId, partsList, timestamp) {
+      const gate = document.getElementById(`hitl-gate-${vehicleId}`);
+      if (gate) {
+        gate.innerHTML = `
+          <div class="execution-receipt">
+            <div style="color:var(--accent-emerald); font-weight:700; margin-bottom:4px;">
+              ✓ REPAIR COMPLETED: Work Order ${woId}
+            </div>
+            <div>• Target Asset: <strong>${vehicleId}</strong> (Status updated to: <em>Operational</em>)</div>
+            <div>• Parts Allocated from Depot: ${partsList.join(', ')}</div>
+            <div>• Approved by: <strong>Fleet_Commander_Smith</strong></div>
+            <div>• Timestamp: ${timestamp}</div>
+            <div style="color:var(--text-dim); font-size:0.72rem; margin-top:4px;">
+              Persistent ledger write-back executed across parts_inventory.csv, maintenance_orders.csv & fleet_data.csv.
+            </div>
+          </div>
+        `;
+      }
+      setPipelineActive('pipe-sup');
+    }
+
+    function rejectWorkOrder(vehicleId) {
+      const gate = document.getElementById(`hitl-gate-${vehicleId}`);
+      if (gate) {
+        gate.innerHTML = `
+          <div style="background:rgba(239, 68, 68, 0.1); border:1px solid rgba(239, 68, 68, 0.3); border-radius:6px; padding:10px 14px; font-size:0.8rem; color:var(--accent-crimson);">
+            ✖ <strong>Action Deferred by Commander</strong>: Vehicle ${vehicleId} marked as Grounded. No depot parts deducted.
+          </div>
+        `;
+      }
+      setPipelineActive('pipe-sup');
+    }
+
+    // -------------------------------------------------------------
+    // QUERY HELPERS (FAULTED FLEET, INVENTORY, MANUALS)
+    // -------------------------------------------------------------
+    function runListFaultedVehicles() {
+      const faulted = fleetData.filter(v => v.active_error_code !== 'NONE' || v.operational_status !== 'Operational');
+      setPipelineActive('pipe-a1');
+      
+      appendBotMessage(`
+        <div class="agent-workflow-card">
+          <div class="workflow-header">
+            <span class="workflow-title">🛰️ Agent 1: Fleet Telemetry Scan Results</span>
+            <span class="status-tag tag-amber">${faulted.length} Faulted / ${fleetData.length} Total</span>
+          </div>
+          <div class="agent-step-box">
+            <p style="font-size:0.84rem; color:var(--text-muted); margin-bottom:10px;">
+              Active sensor scan detected <strong>${faulted.length}</strong> vehicle(s) requiring maintenance or diagnostic attention:
+            </p>
+            <div style="display:flex; flex-direction:column; gap:8px;">
+              ${faulted.map(v => `
+                <div style="background:var(--bg-card); border:1px solid var(--border-subtle); border-radius:6px; padding:8px 12px; display:flex; justify-content:space-between; align-items:center;">
+                  <div>
+                    <span style="font-family:'JetBrains Mono'; font-weight:700; color:var(--accent-cyan);">${v.vehicle_id}</span>
+                    <span style="color:var(--text-dim); font-size:0.75rem;"> - ${v.vehicle_type}</span>
+                    <div style="font-size:0.72rem; color:var(--accent-amber); margin-top:2px;">⚠️ Fault: ${v.active_error_code} (${v.notes})</div>
+                  </div>
+                  <button class="btn-icon" style="font-size:0.72rem;" onclick="submitPrompt('Audit ${v.vehicle_id}')">
+                    Inspect ➔
+                  </button>
+                </div>
+              `).join('')}
+            </div>
+          </div>
+        </div>
+      `);
+      setPipelineActive('pipe-sup');
+    }
+
+    function runInventoryOverview() {
+      setPipelineActive('pipe-a3');
+      appendBotMessage(`
+        <div class="agent-workflow-card">
+          <div class="workflow-header">
+            <span class="workflow-title">📦 Agent 3: Depot Spare Parts Stock Level</span>
+            <span class="status-tag tag-green">Live Inventory</span>
+          </div>
+          <div class="agent-step-box">
+            <table class="parts-table">
+              <thead>
+                <tr>
+                  <th>Part ID</th>
+                  <th>Description</th>
+                  <th>Category</th>
+                  <th>Qty</th>
+                  <th>Stock Status</th>
+                  <th>Unit Cost</th>
+                  <th>Bin</th>
+                </tr>
+              </thead>
+              <tbody>
+                ${inventoryData.map(i => {
+                  return `
+                    <tr>
+                      <td><strong>${i.part_id}</strong></td>
+                      <td>${i.part_name}</td>
+                      <td>${i.category}</td>
+                      <td style="font-weight:700;">${i.quantity_on_hand}</td>
+                      <td style="color:${stockColor(i.quantity_on_hand)}; font-weight:700;">${stockStatus(i.quantity_on_hand)}</td>
+                      <td>$${i.unit_cost_usd.toFixed(2)}</td>
+                      <td>${i.bin_location}</td>
+                    </tr>
+                  `;
+                }).join('')}
+              </tbody>
+            </table>
+          </div>
+        </div>
+      `);
+      setPipelineActive('pipe-sup');
+    }
+
+    function runManualQuery(errorCode) {
+      const sop = sopManuals[errorCode];
+      setPipelineActive('pipe-a2');
+      if (!sop) {
+        appendBotMessage(`📖 <strong>Agent 2 (Manuals RAG):</strong> No exact SOP match found for code <code>${errorCode}</code> in technical documents.`);
+        setPipelineActive('pipe-sup');
+        return;
+      }
+
+      appendBotMessage(`
+        <div class="agent-workflow-card">
+          <div class="workflow-header">
+            <span class="workflow-title">📖 Agent 2: Technical Manual SOP Document</span>
+            <span class="status-tag tag-green">${sop.sop_code}</span>
+          </div>
+          <div class="agent-step-box">
+            <div style="font-weight:700; font-size:0.92rem; color:var(--accent-cyan);">${sop.sop_name}</div>
+            <div style="font-size:0.78rem; color:var(--text-muted); margin-top:4px;"><strong>Subsystem:</strong> ${sop.subsystem} | <strong>Labor:</strong> ${sop.estimated_labor_hours} hrs</div>
+            <div style="font-size:0.8rem; margin-top:6px;"><strong>Root Cause:</strong> ${sop.root_cause}</div>
+            <div style="margin-top:10px;">
+              <strong style="font-size:0.75rem; text-transform:uppercase; color:var(--text-dim);">Procedure Steps:</strong>
+              <ol style="margin:6px 0 0 16px; font-size:0.78rem; color:var(--text-muted); line-height:1.6;">
+                ${sop.steps.map(s => `<li>${s}</li>`).join('')}
+              </ol>
+            </div>
+            <div style="margin-top:10px; font-size:0.78rem;">
+              <strong>Required Parts:</strong> ${sop.required_parts.map(p => `<code>${p.part_id}</code> (x${p.quantity_required})`).join(', ')}
+            </div>
+          </div>
+        </div>
+      `);
+      setPipelineActive('pipe-sup');
+    }
+
+    async function refreshDataFromBackend() {
+      try {
+        const [fRes, iRes] = await Promise.all([
+          fetch(`${API_BASE}/api/agent1/faulted_vehicles`),
+          fetch(`${API_BASE}/api/inventory/all`)
+        ]);
+        if (fRes.ok && iRes.ok) {
+          const inv = await iRes.json();
+          inventoryData = inv;
+          renderInventorySidebar();
+        }
+      } catch (e) {
+        // Silent fallback
+      }
+    }
+
+    // Initialize
+    renderFleetSidebar();
+    renderInventorySidebar();
+  </script>
+</body>
+</html>

@@ -18,3 +18,4 @@ fleet-readiness2/airgapped/wheelhouse/
 
 # Bob local state
 .bob/tmp/
+.vscode

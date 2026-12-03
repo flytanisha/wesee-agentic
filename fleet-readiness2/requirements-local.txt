@@ -1,0 +1,7 @@
+# Local dev environment for fleet-readiness2 (NOT uploaded to Orchestrate).
+# Setup:  python3 -m venv fleet-readiness2/.venv && fleet-readiness2/.venv/bin/pip install -r fleet-readiness2/requirements-local.txt
+# The tools in wxo_tools.py are pure standard library; these packages are only for
+# the web server (fastapi/uvicorn) and the `orchestrate` CLI used by deploy_to_orchestrate.sh.
+ibm-watsonx-orchestrate==2.19.1
+fastapi==0.165.0
+uvicorn==0.55.0

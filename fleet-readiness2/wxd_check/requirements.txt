@@ -1,0 +1,2 @@
+presto-python-client==0.8.4
+requests==2.34.2

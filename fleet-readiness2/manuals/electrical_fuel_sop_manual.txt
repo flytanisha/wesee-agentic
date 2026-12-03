@@ -1,0 +1,47 @@
+================================================================================
+TECHNICAL MANUAL: ELECTRICAL & FUEL SYSTEMS
+DOCUMENT CODE: TM-ELEC-2026-V1
+================================================================================
+
+FAULT CODE: A-501
+SUBSYSTEM: Charging and Starting Circuit
+SYMPTOM: Low system voltage warning, battery not charging, intermittent no-start condition.
+ROOT CAUSE: Failed alternator rectifier and a deeply discharged heavy duty battery that can no longer hold charge.
+
+STANDARD OPERATING PROCEDURE: SOP-ELEC-501 (Alternator and Battery Replacement)
+1. Safety Isolation: Disconnect the negative battery terminal and remove the drive belt.
+2. Removal: Remove the failed Alternator Assembly and the discharged battery.
+3. Installation: Install new Alternator Assembly (Part #AL-07) and new Heavy Duty Battery (Part #BT-12).
+4. Reconnection: Refit the drive belt and reconnect the battery terminals.
+5. Verification: Start the engine and confirm charging voltage is between 27 and 28.5 V.
+
+REQUIRED SPARE PARTS:
+- Primary Part: AL-07 (Alternator Assembly) - Quantity: 1
+- Secondary Part: BT-12 (Heavy Duty Battery) - Quantity: 1
+
+ESTIMATED LABOR TIME: 1.5 Hours
+REQUIRED TOOLING: Standard Metric Socket Set, Digital Multimeter.
+SEVERITY LEVEL: Medium (Vehicle mission status: Degraded; risk of no-start in the field).
+
+--------------------------------------------------------------------------------
+
+FAULT CODE: F-120
+SUBSYSTEM: Fuel Delivery System
+SYMPTOM: Engine stalls under load, loss of power on acceleration, low fuel rail pressure.
+ROOT CAUSE: Failed Fuel Pump Assembly and clogged, worn fuel injectors starving the engine of fuel.
+
+STANDARD OPERATING PROCEDURE: SOP-FUEL-120 (Fuel Pump and Injector Replacement)
+1. Safety Isolation: Relieve fuel rail pressure and disconnect the battery.
+2. Removal: Drain the fuel tank, then remove the Fuel Pump Assembly and the injector rail.
+3. Installation: Install new Fuel Pump Assembly (Part #FP-55) and new Fuel Injector Set (Part #FI-18).
+4. Priming: Refill fuel and prime the system until rail pressure is stable.
+5. Verification: Run a full load test and confirm there is no stalling or pressure drop.
+
+REQUIRED SPARE PARTS:
+- Primary Part: FP-55 (Fuel Pump Assembly) - Quantity: 1
+- Secondary Part: FI-18 (Fuel Injector Set) - Quantity: 1
+
+ESTIMATED LABOR TIME: 4.0 Hours
+REQUIRED TOOLING: Fuel Pressure Gauge, Injector Puller, Standard Metric Socket Set.
+SEVERITY LEVEL: Critical (Vehicle Grounded / Non-Mission Capable).
+================================================================================
