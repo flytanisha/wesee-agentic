@@ -1,10 +1,14 @@
 // Minimal token server for the WESEE embedded chat.
-// Serves index.html and signs a JWT at GET /createJWT using YOUR private key.
+// - GET /createJWT         signs a JWT with YOUR private key (jwt.key)
+// - GET /chat-embed.js     the chat script, shared by every page
+// - GET /                  wesee-chat/index.html (standalone demo page)
+// - GET /indiannavy.gov.in/index.html   the Indian Navy mirror (../indiannavy-mirror)
 //
 // Setup:
 //   npm init -y && npm install express jsonwebtoken
 //   openssl genrsa -out jwt.key 4096
-//   openssl rsa -in jwt.key -pubout -out jwt.key.pub   # upload jwt.key.pub in Orchestrate embed security settings
+//   openssl rsa -in jwt.key -pubout -out jwt.key.pub
+//   ./enable-security.sh      # registers jwt.key.pub with Orchestrate
 //   node server.js
 //   open http://localhost:5555
 
@@ -25,5 +29,10 @@ app.get("/createJWT", (req, res) => {
   res.type("text/plain").send(token);
 });
 
-app.use(express.static(__dirname));
+// Serve only the files that are meant to be public. Never serve __dirname as a whole:
+// that would expose jwt.key.
+app.get("/", (req, res) => res.sendFile(path.join(__dirname, "index.html")));
+app.get("/chat-embed.js", (req, res) => res.sendFile(path.join(__dirname, "chat-embed.js")));
+app.use(express.static(path.join(__dirname, "..", "indiannavy-mirror")));
+
 app.listen(5555, () => console.log("WESEE chat on http://localhost:5555"));

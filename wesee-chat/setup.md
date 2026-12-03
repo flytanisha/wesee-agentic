@@ -4,8 +4,9 @@ Embeds the watsonx Orchestrate agent in a simple WESEE page.
 
 | File | Purpose |
 |---|---|
-| `index.html` | The page and chat embed |
-| `server.js` | Serves the page and signs a JWT at `/createJWT` |
+| `index.html` | Standalone WESEE demo page (loads `chat-embed.js`) |
+| `chat-embed.js` | The chat script and settings. Shared by every page that shows the chat |
+| `server.js` | Signs a JWT at `/createJWT` and serves the demo page and the Indian Navy mirror |
 | `enable-security.sh` | Registers your public key with Orchestrate (one time) |
 
 ## Why this is needed
@@ -45,7 +46,7 @@ WXO_API_KEY=<your-api-key> ACTION=disable ./enable-security.sh
 
 ### 3. Set the agent environment ID
 
-Generate the embed script and copy `agentEnvironmentId` into `AGENT_ENVIRONMENT_ID` near the top of the script in `index.html`:
+Generate the embed script and copy `agentEnvironmentId` into `AGENT_ENVIRONMENT_ID` near the top of `chat-embed.js`:
 
 ```bash
 orchestrate channels webchat embed --agent-name=<agent> --env live
@@ -58,7 +59,21 @@ npm init -y && npm install express jsonwebtoken
 node server.js
 ```
 
-Open http://localhost:5555
+Open http://localhost:5555 (WESEE demo page) or http://localhost:5555/indiannavy.gov.in/index.html (Indian Navy mirror).
+
+Open the pages through this server, not by double-clicking the file. The chat calls `/createJWT`, which only exists when the page is served by `server.js`.
+
+## Adding the chat to another page
+
+Add one line before `</body>`:
+
+```html
+<script src="/chat-embed.js"></script>
+```
+
+The page must be served by `server.js`. For the Indian Navy mirror, `indiannavy-mirror/indiannavy.gov.in/index.html` already has this line. `server.js` serves only `index.html`, `chat-embed.js`, `/createJWT` and the `indiannavy-mirror/` folder, so `jwt.key` is not downloadable.
+
+Use only `wesee-chat/jwt.key` and `wesee-chat/enable-security.sh`. Don't create a second key pair elsewhere, because Orchestrate accepts only one client key per instance.
 
 ## Troubleshooting
 
@@ -160,7 +175,7 @@ Then run Check 4 again. The fingerprints should match and the token should verif
 ## Air-gapped / on-prem
 
 - The default setup uses IBM Cloud (`ca-tor`). Browsers must reach `HOST_URL`, so it won't work without internet.
-- For an on-prem (CPD) Orchestrate, set `HOST_URL` to your internal URL and remove `deploymentPlatform` and `crn` from `index.html`.
+- For an on-prem (CPD) Orchestrate, set `HOST_URL` to your internal URL and remove `deploymentPlatform` and `crn` from `chat-embed.js`.
 - `enable-security.sh` targets IBM Cloud. On-prem needs a different token flow and URL format, so adapt it first.
 - Run `server.js` inside your network so the private key never leaves it.
 
