@@ -1,7 +1,8 @@
-# Local dev environment for fleet-readiness2 (NOT uploaded to Orchestrate).
+# Local dev environment for fleet-readiness2 (NOT uploaded to Orchestrate; the tools' own dependency is in requirements.txt).
 # Setup:  python3 -m venv fleet-readiness2/.venv && fleet-readiness2/.venv/bin/pip install -r fleet-readiness2/requirements-local.txt
-# The tools in wxo_tools.py are pure standard library; these packages are only for
-# the web server (fastapi/uvicorn) and the `orchestrate` CLI used by deploy_to_orchestrate.sh.
+# presto-python-client is needed to run wxo_tools.py locally (server.py, run_demo.py, reset_data.py);
+# fastapi/uvicorn are for the web server and ibm-watsonx-orchestrate provides the `orchestrate` CLI used by deploy_to_orchestrate.sh.
 ibm-watsonx-orchestrate==2.19.1
 fastapi==0.165.0
 uvicorn==0.55.0
+presto-python-client==0.8.4

@@ -1,19 +1,30 @@
 """
 Watsonx Orchestrate Native Python Tools for Fleet Readiness
-Strictly reads and writes to external data files (data/*.csv and manuals/*.txt).
+Reads and writes the fleet tables in watsonx.data (fleet_catalog.fleet.*) through Presto,
+and reads technical manuals from manuals/*.txt.
 Outputs human-friendly, professional operational descriptions without raw code fragments.
+
+Connection: Orchestrate key_value connection `watsonx_data` (host, port, username, api_key, catalog, schema).
+For local runs the same values are read from WXD_* environment variables or fleet-readiness2/.env.
 """
 
-import csv
 import os
 import re
 import glob
 import datetime
+from concurrent.futures import ThreadPoolExecutor
 from typing import Dict, List, Any, Tuple, Optional
 
 try:
     from ibm_watsonx_orchestrate.agent_builder.tools import tool #type:ignore
+    from ibm_watsonx_orchestrate.agent_builder.connections import ConnectionType #type:ignore
+    from ibm_watsonx_orchestrate.run import connections #type:ignore
 except ImportError:
+    connections = None
+
+    class ConnectionType:
+        KEY_VALUE = "key_value"
+
     def tool(func=None, *args, **kwargs):
         if func is not None and callable(func):
             return func
@@ -33,29 +44,241 @@ def local_tool(t):
 
 # Paths resolved relative to this tool package
 PACKAGE_DIR = os.path.dirname(os.path.abspath(__file__))
-DATA_DIR = os.getenv("FLEET_DATA_DIR", os.path.join(PACKAGE_DIR, "data"))
 MANUALS_DIR = os.getenv("FLEET_MANUALS_DIR", os.path.join(PACKAGE_DIR, "manuals"))
 
-FLEET_FILE = os.path.join(DATA_DIR, "fleet_data.csv")
-INVENTORY_FILE = os.path.join(DATA_DIR, "parts_inventory.csv")
-ORDERS_FILE = os.path.join(DATA_DIR, "maintenance_orders.csv")
+# -------------------------------------------------------------
+# watsonx.data data store (Presto)
+# -------------------------------------------------------------
+
+WXD_APP_ID = "watsonx_data"
+_WXD_CREDS = [{"app_id": WXD_APP_ID, "type": ConnectionType.KEY_VALUE}]
+
+# Primary key column of each table; used for row-level UPDATEs.
+_TABLE_KEYS = {
+    "fleet_data": "vehicle_id",
+    "parts_inventory": "part_id",
+    "maintenance_orders": "work_order_id",
+}
 
 
-def _get_data_file(filename: str) -> str:
-    """Locates a data file either in configured DATA_DIR or current directory."""
-    primary_path = os.path.join(DATA_DIR, filename)
-    if os.path.exists(primary_path):
-        return primary_path
-    
-    cwd_path = os.path.join(os.getcwd(), "data", filename)
-    if os.path.exists(cwd_path):
-        return cwd_path
-        
-    local_path = os.path.join(PACKAGE_DIR, filename)
-    if os.path.exists(local_path):
-        return local_path
-        
-    return primary_path
+_TYPE_CACHE: Dict[str, Dict[str, str]] = {}
+
+
+class DataStoreError(Exception):
+    """Raised when the watsonx.data tables cannot be reached or queried."""
+
+
+def _local_env() -> Dict[str, str]:
+    """WXD_* values from the process environment, falling back to a local .env file next to this module."""
+    values: Dict[str, str] = {}
+    env_path = os.path.join(PACKAGE_DIR, ".env")
+    if os.path.exists(env_path):
+        with open(env_path, "r", encoding="utf-8") as f:
+            for line in f:
+                line = line.strip()
+                if line and not line.startswith("#") and "=" in line:
+                    k, v = line.split("=", 1)
+                    values[k.strip()] = v.strip().strip('"').strip("'")
+    values.update({k: v for k, v in os.environ.items() if k.startswith("WXD_")})
+    return values
+
+
+def _wxd_config() -> Dict[str, str]:
+    """Reads WXD_* variables when set (local runs); otherwise the Orchestrate connection."""
+    env = _local_env()
+    if connections is not None and not env.get("WXD_HOST"):
+        try:
+            creds = connections.key_value(WXD_APP_ID)
+            if creds:
+                return dict(creds)
+        except (Exception, SystemExit):  # the SDK calls sys.exit(1) when the connection isn't available
+            pass
+    return {
+        "host": env.get("WXD_HOST", ""),
+        "port": env.get("WXD_PORT", "443"),
+        "username": env.get("WXD_USERNAME", ""),
+        "api_key": env.get("WXD_API_KEY", ""),
+        "catalog": env.get("WXD_CATALOG", "fleet_catalog"),
+        "schema": env.get("WXD_SCHEMA", "fleet"),
+    }
+
+
+def _ident(value: str) -> str:
+    """Catalog/schema/table/column names are interpolated into SQL, so allow identifiers only."""
+    if not re.fullmatch(r"[A-Za-z0-9_]+", value or ""):
+        raise DataStoreError(f"Invalid SQL identifier: {value!r}")
+    return value
+
+
+def _connect():
+    """Opens a Presto connection. Returns (connection, cfg)."""
+    try:
+        import prestodb  # imported here so the tool package loads even if the driver is missing
+    except ImportError as e:
+        raise DataStoreError("The 'presto-python-client' package is not installed.") from e
+
+    cfg = _wxd_config()
+    missing = [k for k in ("host", "username", "api_key") if not cfg.get(k)]
+    if missing:
+        raise DataStoreError(f"Missing watsonx.data connection keys: {', '.join(missing)}")
+    try:
+        conn = prestodb.dbapi.connect(
+            host=cfg["host"],
+            port=int(cfg.get("port") or 443),
+            user=cfg["username"],
+            catalog=_ident(cfg.get("catalog") or "fleet_catalog"),
+            schema=_ident(cfg.get("schema") or "fleet"),
+            http_scheme="https",
+            auth=prestodb.auth.BasicAuthentication(cfg["username"], cfg["api_key"]),
+            request_timeout=60,
+        )
+    except Exception as e:
+        raise DataStoreError(f"Could not connect to watsonx.data: {type(e).__name__}: {e}") from e
+    return conn, cfg
+
+
+def _exec(cur, sql: str) -> List[Any]:
+    """Runs a statement to completion (Presto DML only executes once the results are fetched).
+
+    The watsonx.data auth service (AMS) sometimes times out on the first call after a quiet period
+    (HTTP 401 'AMS authenticate failed ... timeout'). That failure happens before the statement runs,
+    so it is retried; the retry lands on a warm service.
+    """
+    for attempt in (1, 2, 3):
+        try:
+            cur.execute(sql)
+            return cur.fetchall()
+        except Exception as e:
+            if attempt < 3 and "AMS authenticate failed" in str(e) and "timeout" in str(e):
+                continue
+            raise DataStoreError(f"watsonx.data query failed: {type(e).__name__}: {e}") from e
+    return []
+
+
+def _fqn(cfg: Dict[str, str], table: str) -> str:
+    if table not in _TABLE_KEYS:
+        raise DataStoreError(f"Unknown table '{table}'.")
+    return f"{_ident(cfg.get('catalog') or 'fleet_catalog')}.{_ident(cfg.get('schema') or 'fleet')}.{table}"
+
+
+def _lit(value: Any, col_type: str) -> str:
+    """Renders a Python/string value as a SQL literal for the given Presto column type."""
+    text = "" if value is None else str(value)
+    quoted = "'" + text.replace("'", "''") + "'"
+    t = col_type.lower()
+    try:
+        if t in ("integer", "bigint", "smallint", "tinyint"):
+            return str(int(float(text)))
+        if t in ("double", "real") or t.startswith("decimal"):
+            return repr(float(text))
+    except ValueError as e:
+        raise DataStoreError(f"Invalid numeric value {text!r} for a {col_type} column.") from e
+    if t == "date":
+        return f"DATE '{text[:10].replace(chr(39), '')}'"
+    if t.startswith("timestamp"):
+        # Accept ISO ('2026-01-15T09:00:00Z') and plain ('2026-01-15 09:00:00') input; Presto wants '... UTC'.
+        ts = text.strip().replace("T", " ")
+        ts = re.sub(r"(Z|\s*UTC)$", "", ts).strip()
+        if t.endswith("time zone"):
+            ts += " UTC"
+        return f"CAST('{ts.replace(chr(39), '')}' AS {col_type.upper()})"
+    return quoted
+
+
+def _column_types(cur, cfg: Dict[str, str], table: str) -> Dict[str, str]:
+    key = _fqn(cfg, table)
+    if key not in _TYPE_CACHE:  # column types never change at runtime, so DESCRIBE once per process
+        _TYPE_CACHE[key] = {r[0]: r[1] for r in _exec(cur, f"DESCRIBE {key}")}
+    return _TYPE_CACHE[key]
+
+
+class _Rows(list):
+    """Rows as read from a table, plus an untouched snapshot so a later write only sends what changed."""
+    snapshot: List[Dict[str, str]]
+
+
+def _fetch(cur, cfg: Dict[str, str], table: str) -> Tuple[List[str], List[Dict[str, str]]]:
+    raw = _exec(cur, f"SELECT * FROM {_fqn(cfg, table)}")
+    fields = [d[0] for d in cur.description]
+    rows = _Rows({f: ("" if v is None else str(v)) for f, v in zip(fields, r)} for r in raw)
+    rows.snapshot = [dict(r) for r in rows]
+    return fields, rows
+
+
+def _read_table(table: str) -> Tuple[List[str], List[Dict[str, str]]]:
+    """Returns (column names, rows as dicts of strings) for a fleet table."""
+    conn, cfg = _connect()
+    with conn:
+        return _fetch(conn.cursor(), cfg, table)
+
+
+def _parallel(*calls):
+    """Runs independent callables concurrently (each Presto round trip takes seconds) and returns their results in order."""
+    with ThreadPoolExecutor(max_workers=len(calls)) as pool:
+        futures = [pool.submit(c) for c in calls]
+        return [f.result() for f in futures]
+
+
+def _read_tables(*tables: str):
+    """Reads several tables at the same time. Returns one (fields, rows) pair per table, in order."""
+    return _parallel(*[(lambda t=t: _read_table(t)) for t in tables])
+
+
+def _insert_rows(cur, cfg: Dict[str, str], table: str, types: Dict[str, str], rows: List[Dict[str, Any]]) -> None:
+    """Inserts all rows with a single INSERT statement."""
+    cols = list(types.keys())
+    values = ", ".join("(" + ", ".join(_lit(r.get(c, ""), types[c]) for c in cols) + ")" for r in rows)
+    _exec(cur, f"INSERT INTO {_fqn(cfg, table)} ({', '.join(_ident(c) for c in cols)}) VALUES {values}")
+
+
+def _write_table(table: str, fields: List[str], rows: List[Dict[str, str]]) -> None:
+    """Saves edited rows with one UPDATE (and at most one INSERT): only the rows and columns that differ from
+    what was read are sent, matched on the primary key, so rows edited in the watsonx.data console are left alone."""
+    key = _TABLE_KEYS.get(table)
+    if not key:
+        raise DataStoreError(f"Unknown table '{table}'.")
+    conn, cfg = _connect()
+    with conn:
+        cur = conn.cursor()
+        types = _column_types(cur, cfg, table)
+        snapshot = getattr(rows, "snapshot", None)
+        if snapshot is None:  # rows were not read through _read_table; compare with the current table contents
+            _, snapshot = _fetch(cur, cfg, table)
+        current = {r[key]: r for r in snapshot}
+
+        new_rows, changed = [], []
+        for row in rows:
+            old = current.get(row[key])
+            if old is None:
+                new_rows.append(row)
+                continue
+            cols = [f for f in fields if f != key and _lit(row[f], types[f]) != _lit(old.get(f, ""), types[f])]
+            if cols:
+                changed.append((row, cols))
+
+        if changed:
+            sets = []
+            for col in [f for f in fields if any(f in cs for _, cs in changed)]:
+                whens = " ".join(
+                    f"WHEN {_lit(r[key], types[key])} THEN {_lit(r[col], types[col])}" for r, cs in changed if col in cs
+                )
+                sets.append(f"{_ident(col)} = CASE {_ident(key)} {whens} ELSE {_ident(col)} END")
+            keys = ", ".join(_lit(r[key], types[key]) for r, _ in changed)
+            _exec(cur, f"UPDATE {_fqn(cfg, table)} SET {', '.join(sets)} WHERE {_ident(key)} IN ({keys})")
+        if new_rows:
+            _insert_rows(cur, cfg, table, types, new_rows)
+
+    if isinstance(rows, _Rows):
+        rows.snapshot = [dict(r) for r in rows]
+
+
+def _append_row(table: str, fields: List[str], row: Dict[str, Any]) -> None:
+    """Inserts one new row into a fleet table."""
+    conn, cfg = _connect()
+    with conn:
+        cur = conn.cursor()
+        _insert_rows(cur, cfg, table, _column_types(cur, cfg, table), [row])
+
 
 
 def _normalize_id(val: str) -> str:
@@ -144,27 +367,27 @@ def _parse_part_requirements(part_specs: Any) -> Tuple[Dict[str, int], List[str]
 # Agent 1 Tools: Telemetry & Diagnostics
 # -------------------------------------------------------------
 
-@tool
+@tool(expected_credentials=_WXD_CREDS)
 def list_fleet_vehicles() -> Dict[str, Any]:
-    """Retrieves the complete list of all vehicles in the fleet and their operational status from fleet_data.csv.
+    """Retrieves the complete list of all vehicles in the fleet and their operational status from fleet_data table.
 
     Returns:
         dict: Total vehicle count and list of all fleet assets with current operational statuses.
     """
-    file_path = _get_data_file("fleet_data.csv")
-    if not os.path.exists(file_path):
-        return {"query_status": "File Error", "message": f"fleet_data.csv not found at {file_path}"}
+    try:
+        _, rows = _read_table("fleet_data")
+    except DataStoreError as e:
+        return {"query_status": "Data Store Error", "message": str(e)}
 
     fleet = []
-    with open(file_path, mode="r", encoding="utf-8") as f:
-        for row in csv.DictReader(f):
-            fleet.append({
-                "vehicle_id": row["vehicle_id"].strip(),
-                "vehicle_type": row["vehicle_type"].strip(),
-                "operational_status": row["operational_status"].strip(),
-                "active_fault_code": row["active_error_code"].strip(),
-                "mileage_kilometers": int(row["mileage_km"])
-            })
+    for row in rows:
+        fleet.append({
+            "vehicle_id": row["vehicle_id"].strip(),
+            "vehicle_type": row["vehicle_type"].strip(),
+            "operational_status": row["operational_status"].strip(),
+            "active_fault_code": row["active_error_code"].strip(),
+            "mileage_kilometers": int(row["mileage_km"])
+        })
 
     return {
         "total_fleet_count": len(fleet),
@@ -172,9 +395,9 @@ def list_fleet_vehicles() -> Dict[str, Any]:
     }
 
 
-@tool
+@tool(expected_credentials=_WXD_CREDS)
 def get_vehicle_telemetry(vehicle_id: str) -> Dict[str, Any]:
-    """Retrieves real-time sensor telemetry, threshold breaches, and active fault codes for any vehicle from fleet_data.csv.
+    """Retrieves real-time sensor telemetry, threshold breaches, and active fault codes for any vehicle from fleet_data table.
 
     Args:
         vehicle_id (str): The vehicle asset identifier (e.g. 'V-12', 'V12' or '12').
@@ -182,48 +405,44 @@ def get_vehicle_telemetry(vehicle_id: str) -> Dict[str, Any]:
     Returns:
         dict: Sensor readings (engine temp, oil pressure, hydraulic pressure), operational status, and active error code.
     """
-    file_path = _get_data_file("fleet_data.csv")
-    if not os.path.exists(file_path):
-        return {
-            "query_status": "File Error",
-            "message": f"fleet_data.csv not found at {file_path}. Ensure data folder is included in the package."
-        }
+    try:
+        _, rows = _read_table("fleet_data")
+    except DataStoreError as e:
+        return {"query_status": "Data Store Error", "message": str(e)}
 
     all_ids = []
-    with open(file_path, mode="r", encoding="utf-8") as f:
-        reader = csv.DictReader(f)
-        for row in reader:
-            all_ids.append(row["vehicle_id"].strip())
-            if _match_vehicle_id(row["vehicle_id"], vehicle_id):
-                temp = float(row["engine_temp_c"])
-                oil = float(row["oil_pressure_psi"])
-                hyd = float(row["hydraulic_pressure_psi"])
-                code = row["active_error_code"].strip()
+    for row in rows:
+        all_ids.append(row["vehicle_id"].strip())
+        if _match_vehicle_id(row["vehicle_id"], vehicle_id):
+            temp = float(row["engine_temp_c"])
+            oil = float(row["oil_pressure_psi"])
+            hyd = float(row["hydraulic_pressure_psi"])
+            code = row["active_error_code"].strip()
 
-                anomalies = []
-                if temp > 100.0:
-                    anomalies.append(f"Engine temperature high ({temp}°C > 100°C)")
-                if oil < 25.0:
-                    anomalies.append(f"Low oil pressure ({oil} PSI < 25 PSI)")
-                if hyd < 2000.0:
-                    anomalies.append(f"Low hydraulic pressure ({hyd} PSI < 2000 PSI)")
+            anomalies = []
+            if temp > 100.0:
+                anomalies.append(f"Engine temperature high ({temp}°C > 100°C)")
+            if oil < 25.0:
+                anomalies.append(f"Low oil pressure ({oil} PSI < 25 PSI)")
+            if hyd < 2000.0:
+                anomalies.append(f"Low hydraulic pressure ({hyd} PSI < 2000 PSI)")
 
-                has_fault = (code != "NONE" or len(anomalies) > 0)
-                fault_summary = f"Active Fault Code {code}" if has_fault else "Nominal - No Active Faults Detected"
+            has_fault = (code != "NONE" or len(anomalies) > 0)
+            fault_summary = f"Active Fault Code {code}" if has_fault else "Nominal - No Active Faults Detected"
 
-                return {
-                    "vehicle_id": row["vehicle_id"].strip(),
-                    "vehicle_type": row["vehicle_type"].strip(),
-                    "operational_status": row["operational_status"].strip(),
-                    "system_health": fault_summary,
-                    "engine_temperature_celsius": temp,
-                    "oil_pressure_psi": oil,
-                    "hydraulic_pressure_psi": hyd,
-                    "mileage_kilometers": int(row["mileage_km"]),
-                    "active_fault_code": code,
-                    "diagnostic_alerts": anomalies if anomalies else ["All sensor readings within normal operating parameters"],
-                    "maintenance_notes": row["notes"].strip()
-                }
+            return {
+                "vehicle_id": row["vehicle_id"].strip(),
+                "vehicle_type": row["vehicle_type"].strip(),
+                "operational_status": row["operational_status"].strip(),
+                "system_health": fault_summary,
+                "engine_temperature_celsius": temp,
+                "oil_pressure_psi": oil,
+                "hydraulic_pressure_psi": hyd,
+                "mileage_kilometers": int(row["mileage_km"]),
+                "active_fault_code": code,
+                "diagnostic_alerts": anomalies if anomalies else ["All sensor readings within normal operating parameters"],
+                "maintenance_notes": row["notes"].strip()
+            }
 
     return {
         "query_status": "Not Found",
@@ -307,9 +526,9 @@ def _stock_status(quantity: int) -> str:
     return "In Stock"
 
 
-@tool
+@tool(expected_credentials=_WXD_CREDS)
 def get_part_inventory_stock(part_id: str) -> Dict[str, Any]:
-    """Queries parts_inventory.csv for the live on-hand quantity, unit cost, and shelf location of a spare part.
+    """Queries parts_inventory table for the live on-hand quantity, unit cost, and shelf location of a spare part.
 
     Args:
         part_id (str): The part ID (e.g., 'CP-90', 'GK-14', 'TM-88', 'OF-01', 'ALL').
@@ -317,23 +536,22 @@ def get_part_inventory_stock(part_id: str) -> Dict[str, Any]:
     Returns:
         dict: Live stock quantity on hand, stock status (Out of Stock / Low Stock / In Stock), unit cost and bin location.
     """
-    file_path = _get_data_file("parts_inventory.csv")
-    if not os.path.exists(file_path):
-        return {"query_status": "File Error", "message": f"parts_inventory.csv not found at {file_path}"}
+    try:
+        _, rows = _read_table("parts_inventory")
+    except DataStoreError as e:
+        return {"query_status": "Data Store Error", "message": str(e)}
 
     items = []
-    with open(file_path, mode="r", encoding="utf-8") as f:
-        reader = csv.DictReader(f)
-        for r in reader:
-            items.append({
-                "part_id": r["part_id"].strip().upper(),
-                "part_name": r["part_name"].strip(),
-                "category": r["category"].strip(),
-                "quantity_on_hand": int(r["quantity_on_hand"]),
-                "stock_status": _stock_status(int(r["quantity_on_hand"])),
-                "unit_cost_usd": float(r["unit_cost_usd"]),
-                "bin_location": r["bin_location"].strip()
-            })
+    for r in rows:
+        items.append({
+            "part_id": r["part_id"].strip().upper(),
+            "part_name": r["part_name"].strip(),
+            "category": r["category"].strip(),
+            "quantity_on_hand": int(r["quantity_on_hand"]),
+            "stock_status": _stock_status(int(r["quantity_on_hand"])),
+            "unit_cost_usd": float(r["unit_cost_usd"]),
+            "bin_location": r["bin_location"].strip()
+        })
 
     clean_id = part_id.strip().upper()
     if clean_id in ["ALL", "*", "LIST"]:
@@ -349,6 +567,7 @@ def get_part_inventory_stock(part_id: str) -> Dict[str, Any]:
     return {
         "part_id": item["part_id"],
         "part_name": item["part_name"],
+        "category": item["category"],
         "stock_status": item["stock_status"],
         "quantity_on_hand": item["quantity_on_hand"],
         "unit_cost_usd": item["unit_cost_usd"],
@@ -356,9 +575,9 @@ def get_part_inventory_stock(part_id: str) -> Dict[str, Any]:
     }
 
 
-@tool
+@tool(expected_credentials=_WXD_CREDS)
 def adjust_part_inventory_stock(part_id: str, quantity_delta: int = -1, reason: str = "Manual Inventory Adjustment") -> Dict[str, Any]:
-    """Adjusts (reduces or increases) the on-hand stock quantity of a spare part in parts_inventory.csv.
+    """Adjusts (reduces or increases) the on-hand stock quantity of a spare part in parts_inventory table.
     Use this when requested to reduce, deduct, add, restock, or adjust the inventory of a part directly.
 
     Args:
@@ -369,9 +588,10 @@ def adjust_part_inventory_stock(part_id: str, quantity_delta: int = -1, reason: 
     Returns:
         dict: Confirmation of updated part stock, previous stock, new stock quantity, and stock status.
     """
-    file_path = _get_data_file("parts_inventory.csv")
-    if not os.path.exists(file_path):
-        return {"query_status": "File Error", "message": f"parts_inventory.csv not found at {file_path}"}
+    try:
+        inv_fields, inv_rows = _read_table("parts_inventory")
+    except DataStoreError as e:
+        return {"query_status": "Data Store Error", "message": str(e)}
 
     clean_id = part_id.strip().upper()
     part_match = re.search(r'\b([A-Za-z]{1,4}-\d{1,4})\b', clean_id)
@@ -381,14 +601,6 @@ def adjust_part_inventory_stock(part_id: str, quantity_delta: int = -1, reason: 
         m = re.match(r'^([A-Za-z]+)(\d+)$', clean_id)
         if m:
             clean_id = f"{m.group(1)}-{m.group(2)}"
-
-    inv_rows = []
-    inv_fields = ["part_id", "part_name", "category", "quantity_on_hand", "unit_cost_usd", "bin_location"]
-    with open(file_path, mode="r", encoding="utf-8") as f:
-        reader = csv.DictReader(f)
-        if reader.fieldnames:
-            inv_fields = list(reader.fieldnames)
-        inv_rows = list(reader)
 
     target_part = None
     prev_qty = 0
@@ -406,10 +618,7 @@ def adjust_part_inventory_stock(part_id: str, quantity_delta: int = -1, reason: 
     if not target_part:
         return {"query_status": "Not Found", "message": f"Part '{part_id}' not found in inventory catalog."}
 
-    with open(file_path, mode="w", newline="", encoding="utf-8") as f:
-        writer = csv.DictWriter(f, fieldnames=inv_fields)
-        writer.writeheader()
-        writer.writerows(inv_rows)
+    _write_table("parts_inventory", inv_fields, inv_rows)
 
     return {
         "confirmation": "Success",
@@ -424,9 +633,9 @@ def adjust_part_inventory_stock(part_id: str, quantity_delta: int = -1, reason: 
     }
 
 
-@tool
+@tool(expected_credentials=_WXD_CREDS)
 def assess_parts_and_readiness(vehicle_id: str, required_part_ids: Optional[Any] = None, labor_hours: float = 2.0) -> Dict[str, Any]:
-    """Checks stock availability in parts_inventory.csv, cross-references fleet_data.csv live status, and calculates military fleet readiness rating.
+    """Checks stock availability in parts_inventory table, cross-references fleet_data table live status, and calculates military fleet readiness rating.
 
     Args:
         vehicle_id (str): The vehicle asset ID.
@@ -436,22 +645,19 @@ def assess_parts_and_readiness(vehicle_id: str, required_part_ids: Optional[Any]
     Returns:
         dict: Parts stock availability, total estimated cost, current operational state, and fleet readiness rating.
     """
-    file_path = _get_data_file("parts_inventory.csv")
-    fleet_path = _get_data_file("fleet_data.csv")
+    try:
+        (_, inv_raw), (_, fleet_raw) = _read_tables("parts_inventory", "fleet_data")
+    except DataStoreError as e:
+        return {"query_status": "Data Store Error", "message": str(e)}
 
-    if not os.path.exists(file_path):
-        return {"query_status": "File Error", "message": f"parts_inventory.csv not found at {file_path}"}
-
-    # 1. Check live vehicle status in fleet_data.csv
+    # 1. Check live vehicle status in fleet_data
     current_fleet_status = "Unknown"
     active_error_code = "NONE"
-    if os.path.exists(fleet_path):
-        with open(fleet_path, mode="r", encoding="utf-8") as f:
-            for row in csv.DictReader(f):
-                if _match_vehicle_id(row["vehicle_id"], vehicle_id):
-                    current_fleet_status = row["operational_status"].strip()
-                    active_error_code = row["active_error_code"].strip()
-                    break
+    for row in fleet_raw:
+        if _match_vehicle_id(row["vehicle_id"], vehicle_id):
+            current_fleet_status = row["operational_status"].strip()
+            active_error_code = row["active_error_code"].strip()
+            break
 
     # If required_part_ids was not provided or empty, auto-lookup from SOP
     if not required_part_ids and active_error_code != "NONE":
@@ -463,16 +669,14 @@ def assess_parts_and_readiness(vehicle_id: str, required_part_ids: Optional[Any]
 
     # 2. Check parts stock
     inventory = []
-    with open(file_path, mode="r", encoding="utf-8") as f:
-        reader = csv.DictReader(f)
-        for r in reader:
-            inventory.append({
-                "part_id": r["part_id"].strip().upper(),
-                "part_name": r["part_name"].strip(),
-                "quantity_on_hand": int(r["quantity_on_hand"]),
-                "unit_cost_usd": float(r["unit_cost_usd"]),
-                "bin_location": r["bin_location"].strip()
-            })
+    for r in inv_raw:
+        inventory.append({
+            "part_id": r["part_id"].strip().upper(),
+            "part_name": r["part_name"].strip(),
+            "quantity_on_hand": int(r["quantity_on_hand"]),
+            "unit_cost_usd": float(r["unit_cost_usd"]),
+            "bin_location": r["bin_location"].strip()
+        })
 
     inv_map = {item["part_id"]: item for item in inventory}
     all_available = True
@@ -546,15 +750,13 @@ def assess_parts_and_readiness(vehicle_id: str, required_part_ids: Optional[Any]
     }
 
 
-def _next_work_order_id(orders_path: str) -> str:
-    """Returns the next sequential work order ID (WO-099 -> WO-100) from maintenance_orders.csv."""
+def _next_work_order_id(rows: List[Dict[str, str]]) -> str:
+    """Returns the next sequential work order ID (WO-099 -> WO-100) from the maintenance_orders rows."""
     highest = 0
-    if os.path.exists(orders_path):
-        with open(orders_path, mode="r", encoding="utf-8") as f:
-            for row in csv.DictReader(f):
-                m = re.match(r"^WO-(\d+)$", (row.get("work_order_id") or "").strip(), re.IGNORECASE)
-                if m:
-                    highest = max(highest, int(m.group(1)))
+    for row in rows:
+        m = re.match(r"^WO-(\d+)$", (row.get("work_order_id") or "").strip(), re.IGNORECASE)
+        if m:
+            highest = max(highest, int(m.group(1)))
     return f"WO-{highest + 1:03d}"
 
 
@@ -568,7 +770,7 @@ def _blocked(vehicle_id: str, reason: str) -> Dict[str, Any]:
     }
 
 
-@tool
+@tool(expected_credentials=_WXD_CREDS)
 def execute_approved_work_order(
     vehicle_id: str,
     error_code: str = "",
@@ -591,18 +793,13 @@ def execute_approved_work_order(
     Returns:
         dict: Confirmation of the work order ID, parts used, and the vehicle's new Operational status, or a Blocked result with the reason.
     """
-    inv_path = _get_data_file("parts_inventory.csv")
-    orders_path = _get_data_file("maintenance_orders.csv")
-    fleet_path = _get_data_file("fleet_data.csv")
-
-    # 1. Look up vehicle in fleet records
-    fleet_rows = []
-    fleet_fields = ["vehicle_id", "vehicle_type", "operational_status", "mileage_km", "engine_temp_c", "oil_pressure_psi", "hydraulic_pressure_psi", "last_service_date", "active_error_code", "notes"]
-    with open(fleet_path, mode="r", encoding="utf-8") as f:
-        reader = csv.DictReader(f)
-        if reader.fieldnames:
-            fleet_fields = list(reader.fieldnames)
-        fleet_rows = list(reader)
+    # 1. Look up vehicle in fleet records (all three tables are read at the same time)
+    try:
+        (fleet_fields, fleet_rows), (inv_fields, inv_rows), (order_fields, order_rows) = _read_tables(
+            "fleet_data", "parts_inventory", "maintenance_orders"
+        )
+    except DataStoreError as e:
+        return {"query_status": "Data Store Error", "message": str(e)}
     target = next((r for r in fleet_rows if _match_vehicle_id(r["vehicle_id"], vehicle_id)), None)
     if target is None:
         return _blocked(vehicle_id, f"Vehicle '{vehicle_id}' not found in fleet records.")
@@ -648,12 +845,6 @@ def execute_approved_work_order(
         return _blocked(vehicle_id, f"No repair parts found or specified for fault code '{error_code}'.")
 
     # 3. Check stock availability
-    inv_fields = ["part_id", "part_name", "category", "quantity_on_hand", "unit_cost_usd", "bin_location"]
-    with open(inv_path, mode="r", encoding="utf-8") as f:
-        reader = csv.DictReader(f)
-        if reader.fieldnames:
-            inv_fields = list(reader.fieldnames)
-        inv_rows = list(reader)
     on_hand = {r["part_id"].strip().upper(): int(r["quantity_on_hand"]) for r in inv_rows}
     shortages = []
     for pid, qty in required_qty.items():
@@ -665,7 +856,7 @@ def execute_approved_work_order(
         return _blocked(vehicle_id, f"Insufficient stock: {'; '.join(shortages)}. Emergency procurement is required.")
 
     timestamp = datetime.datetime.now().strftime("%Y-%m-%d %H:%M:%S")
-    wo_id = _next_work_order_id(orders_path)
+    wo_id = _next_work_order_id(order_rows)
 
     # 4. Deduct Inventory and compute remaining stock
     remaining_inventory = []
@@ -676,12 +867,8 @@ def execute_approved_work_order(
             row["quantity_on_hand"] = str(new_qty)
             status_lbl = _stock_status(new_qty)
             remaining_inventory.append(f"{pid_row} ({row['part_name']}): {new_qty} remaining ({status_lbl})")
-    with open(inv_path, mode="w", newline="", encoding="utf-8") as f:
-        writer = csv.DictWriter(f, fieldnames=inv_fields)
-        writer.writeheader()
-        writer.writerows(inv_rows)
 
-    # 5. Append Maintenance Work Order
+    # 5. Maintenance Work Order to append
     new_order = {
         "work_order_id": wo_id,
         "vehicle_id": vehicle_id,
@@ -693,11 +880,8 @@ def execute_approved_work_order(
         "approved_by": approver_name or "Commanding_Officer",
         "created_at": timestamp
     }
-    with open(orders_path, mode="a", newline="", encoding="utf-8") as f:
-        writer = csv.DictWriter(f, fieldnames=list(new_order.keys()))
-        writer.writerow(new_order)
 
-    # 6. Update Fleet Data CSV: restore vehicle and reset sensors
+    # 6. Restore vehicle and reset sensors
     target["operational_status"] = "Operational"
     target["active_error_code"] = "NONE"
     target["engine_temp_c"] = "86.0"
@@ -705,10 +889,16 @@ def execute_approved_work_order(
     target["hydraulic_pressure_psi"] = "2800.0"
     target["last_service_date"] = timestamp[:10]
     target["notes"] = f"{wo_id} repair completed: {action_description[:30]}"
-    with open(fleet_path, mode="w", newline="", encoding="utf-8") as f:
-        writer = csv.DictWriter(f, fieldnames=fleet_fields)
-        writer.writeheader()
-        writer.writerows(fleet_rows)
+
+    # 7. Save inventory, work order and vehicle at the same time (one batched statement per table)
+    try:
+        _parallel(
+            lambda: _write_table("parts_inventory", inv_fields, inv_rows),
+            lambda: _append_row("maintenance_orders", order_fields, new_order),
+            lambda: _write_table("fleet_data", fleet_fields, fleet_rows),
+        )
+    except DataStoreError as e:
+        return {"query_status": "Data Store Error", "message": f"Work order {wo_id} may be only partly saved: {e}"}
 
     remaining_summary_str = "; ".join(remaining_inventory)
 

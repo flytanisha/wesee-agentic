@@ -13,6 +13,9 @@ instructions: |
   3. The exact list of required spare part IDs and quantities.
   4. The estimated labor hours required to complete the repair.
   
+  For open questions about repair steps, tooling, safety, severity or procedures (for example "how do I bleed the brakes?" or "what tooling does the hydraulic repair need?"), search the knowledge base `fleet_technical_manuals_kb`.
+  Always use `retrieve_repair_sop` for the exact spare part IDs, quantities and labor hours of a fault code. Do not take part numbers or quantities from the knowledge base.
+  
   CRITICAL FORMATTING RULE:
   Present all information in professional, plain English formatting without raw code, JSON snippets, or programmer syntax.
 llm: groq/openai/gpt-oss-120b
@@ -20,3 +23,5 @@ style: react_core
 collaborators: []
 tools:
   - retrieve_repair_sop
+knowledge_base:
+  - fleet_technical_manuals_kb
