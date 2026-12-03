@@ -20,4 +20,6 @@ fleet-readiness2/airgapped/wheelhouse/
 .bob/tmp/
 .vscode
 
-indiannavy-mirror/
+indiannavy-mirror/hts-cache/
+indiannavy-mirror/hts-log.txt
+wesee-chat/jwt.key
