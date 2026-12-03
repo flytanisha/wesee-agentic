@@ -85,8 +85,8 @@ The system consists of exactly 4 agents configured with specific boundaries and 
 ### Step 6: File Updates & Record Synchronization (Agent 3)
 Upon approval, Supervisor commands Agent 3 to execute persistent record updates:
 1. **`parts_inventory.csv`**: Deducts 1 unit of `CP-90` (Stock: `3 -> 2`) and 1 unit of `GK-14` (Stock: `12 -> 11`).
-2. **`maintenance_orders.csv`**: Appends record `[WO-101, V-12, Replace Coolant Pump, CP-90 + GK-14, Approved, In-Progress, 2026-03-30]`.
-3. **`fleet_data.csv`**: Updates Vehicle `V-12` status to `Under Maintenance (WO-101)`.
+2. **`maintenance_orders.csv`**: Appends record `[WO-101, V-12, Replace Coolant Pump, CP-90 + GK-14, Approved, Completed, 2026-03-30]`.
+3. **`fleet_data.csv`**: Restores Vehicle `V-12` to `Operational`, clears fault code `E-201` and resets sensors to baseline (the repair completes in one step; there is no Under Maintenance state).
 
 ### Step 7: Final Consolidated Response
 Supervisor returns a complete mission readiness briefing and confirms all system records are updated.
@@ -99,22 +99,22 @@ Supervisor returns a complete mission readiness briefing and confirms all system
 ```csv
 vehicle_id,vehicle_type,operational_status,mileage_km,engine_temp_c,oil_pressure_psi,last_service_date,active_error_code,notes
 V-10,Armored Carrier,Operational,12400,88,45,2026-01-15,NONE,Nominal
-V-12,Light Tactical,Under Maintenance,18200,112,28,2025-11-20,E-201,WO-101 In Progress
+V-12,Light Tactical,Operational,18200,86,45,2026-03-30,NONE,WO-101 repair completed
 V-15,Heavy Transport,Grounded,34100,90,15,2025-08-10,E-504,Awaiting Transmission Part
 ```
 
 ### 4.2 `parts_inventory.csv`
 ```csv
-part_id,part_name,category,quantity_on_hand,minimum_threshold,unit_cost_usd,bin_location
-CP-90,Coolant Pump Assembly,Engine,2,1,450.00,Bay-02-Shelf-A
-GK-14,Gasket Seal Kit,Engine,11,5,35.00,Bay-02-Shelf-B
-TM-88,Transmission Gearbox,Drivetrain,0,1,3200.00,Bay-05-Shelf-C
+part_id,part_name,category,quantity_on_hand,unit_cost_usd,bin_location
+CP-90,Coolant Pump Assembly,Engine,2,450.00,Bay-02-Shelf-A
+GK-14,Gasket Seal Kit,Engine,11,35.00,Bay-02-Shelf-B
+TM-88,Transmission Gearbox,Drivetrain,0,3200.00,Bay-05-Shelf-C
 ```
 
 ### 4.3 `maintenance_orders.csv`
 ```csv
 work_order_id,vehicle_id,error_code,action_description,parts_used,estimated_hours,status,approved_by,created_at
-WO-101,V-12,E-201,Replace Coolant Pump & Gasket,CP-90;GK-14,2.0,In-Progress,Commander_Smith,2026-03-30T10:15:00Z
+WO-101,V-12,E-201,Replace Coolant Pump & Gasket,CP-90;GK-14,2.0,Completed,Commander_Smith,2026-03-30T10:15:00Z
 ```
 
 ---

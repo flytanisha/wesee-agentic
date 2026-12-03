@@ -1,0 +1,13 @@
+spec_version: v1
+kind: knowledge_base
+name: fleet_technical_manuals_kb
+description: |
+  Technical repair manuals for fleet vehicles. Contains the standard operating procedures (step-by-step repair
+  instructions), root causes, required tooling, safety notes and severity levels for fault codes covering
+  engine, hydraulic, transmission, braking, electrical and fuel systems.
+documents:
+  - manuals/engine_sop_manual.txt
+  - manuals/hydraulic_sop_manual.txt
+  - manuals/transmission_sop_manual.txt
+  - manuals/brake_sop_manual.txt
+  - manuals/electrical_fuel_sop_manual.txt

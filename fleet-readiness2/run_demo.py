@@ -9,7 +9,11 @@ import time
 
 sys.path.append(os.path.dirname(os.path.abspath(__file__)))
 from supervisor_orchestrator import FleetSupervisorAgent
-from tools.telemetry_tool import _load_fleet_data
+import wxo_tools as _wxo
+
+# Plain functions (works with or without the IBM ADK installed)
+list_fleet_vehicles = _wxo.local_tool(_wxo.list_fleet_vehicles)
+get_vehicle_telemetry = _wxo.local_tool(_wxo.get_vehicle_telemetry)
 
 def print_header(title: str):
     print("\n" + "=" * 65)
@@ -17,13 +21,14 @@ def print_header(title: str):
     print("=" * 65 + "\n")
 
 def display_current_fleet_table():
-    vehicles = _load_fleet_data()
+    vehicles = list_fleet_vehicles()["fleet_vehicles"]
     print("CURRENT FLEET STATUS (from fleet_data.csv):")
     print("-" * 75)
     print(f"{'ID':<6} | {'Vehicle Type':<24} | {'Status':<16} | {'Fault Code':<10} | {'Temp (°C)':<8}")
     print("-" * 75)
     for v in vehicles:
-        print(f"{v['vehicle_id']:<6} | {v['vehicle_type']:<24} | {v['operational_status']:<16} | {v['active_error_code']:<10} | {v['engine_temp_c']:<8}")
+        temp = get_vehicle_telemetry(v['vehicle_id'])['engine_temperature_celsius']
+        print(f"{v['vehicle_id']:<6} | {v['vehicle_type']:<24} | {v['operational_status']:<16} | {v['active_fault_code']:<10} | {temp:<8}")
     print("-" * 75 + "\n")
 
 def run_interactive_session():
@@ -38,22 +43,28 @@ def run_interactive_session():
     display_current_fleet_table()
 
     # Prompt user for vehicle selection
+    test_cases = [
+        ("V-12", "Engine Overheating (E-201) -> Parts available (CP-90 Low Stock) -> Needs Approval -> Updates CSV"),
+        ("V-18", "Transmission Slippage (T-305) -> TM-88 Out of Stock -> Grounded (NMC), blocked"),
+        ("V-15", "Turret Pressure Drop (H-401) -> Parts available (HV-12 Low Stock) -> Needs Approval"),
+        ("V-10", "Healthy Vehicle (Nominal) -> No Maintenance Needed"),
+        ("V-30", "Brake Fault (B-210) -> Parts available (BC-33 Low Stock) -> Needs Approval"),
+        ("V-33", "Fuel Starvation (F-120) -> FI-18 Out of Stock -> Grounded (NMC), blocked"),
+        ("V-36", "Charging Fault (A-501) -> BT-12 Out of Stock -> NMC, blocked"),
+        ("V-40", "Low Oil Pressure (E-105) -> OF-01 In Stock -> Needs Approval"),
+    ]
+    custom_choice = str(len(test_cases) + 1)
+
     print("Available Test Cases:")
-    print("  1) V-12: Engine Overheating (E-201) -> In Stock -> Needs Approval -> Updates CSV")
-    print("  2) V-18: Transmission Slippage (T-305) -> Part Out of Stock -> Grounded (NMC)")
-    print("  3) V-15: Turret Pressure Drop (H-401) -> In Stock -> Needs Approval")
-    print("  4) V-10: Healthy Vehicle (Nominal) -> No Maintenance Needed")
-    print("  5) Custom Vehicle ID")
-    
-    choice = input("\nSelect a test case [1-5] (default: 1): ").strip()
-    if choice == "2":
-        selected_id = "V-18"
-    elif choice == "3":
-        selected_id = "V-15"
-    elif choice == "4":
-        selected_id = "V-10"
-    elif choice == "5":
+    for i, (vid, desc) in enumerate(test_cases, start=1):
+        print(f"  {i}) {vid}: {desc}")
+    print(f"  {custom_choice}) Custom Vehicle ID")
+
+    choice = input(f"\nSelect a test case [1-{custom_choice}] (default: 1): ").strip()
+    if choice == custom_choice:
         selected_id = input("Enter Vehicle ID (e.g. V-12, V-22): ").strip().upper()
+    elif choice.isdigit() and 1 <= int(choice) <= len(test_cases):
+        selected_id = test_cases[int(choice) - 1][0]
     else:
         selected_id = "V-12"
 

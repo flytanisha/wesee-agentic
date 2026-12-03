@@ -2,7 +2,7 @@
   "mcpServers": {
     "bob-marketplace": {
       "type": "streamable-http",
-      "url": "http://127.0.0.1:54137/mcp",
+      "url": "http://127.0.0.1:61299/mcp",
       "headers": {
         "Bob-Marketplace-Token": "bob-marketplace-local"
       },
@@ -15,6 +15,14 @@
         "suggest_assets",
         "list_updates"
       ]
+    },
+    "watsonx.data-mcp-server": {
+      "type": "streamable-http",
+      "url": "https://console-ibm-cator.lakehouse.saas.ibm.com/api/v1/watsonxdata/mcp",
+      "headers": {
+        "authorization": "Basic aWJtbGhhcGlrZXlfc2FpbGVuZHUucGF0cmFAaWJtLmNvbTpMblcyQVRkaGltSnU5UTNPRERXcnAwQndPNy1ha0NpOG01M1Z3a2JEY2dqUA==",
+        "authinstanceid": "crn:v1:bluemix:public:lakehouse:ca-tor:a/8d75d80549c541dbb9c5c0729e696bd6:53522eb0-205a-4b38-949d-5f09a9ec949f::"
+      }
     }
   }
 }

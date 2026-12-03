@@ -1,0 +1,25 @@
+================================================================================
+TECHNICAL MANUAL: BRAKING SYSTEMS
+DOCUMENT CODE: TM-BRK-2026-V1
+================================================================================
+
+FAULT CODE: B-210
+SUBSYSTEM: Service Brake Assembly
+SYMPTOM: Soft brake pedal, extended stopping distance, brake pad wear indicator active.
+ROOT CAUSE: Worn brake pads and a sticking brake caliper piston reducing clamping force.
+
+STANDARD OPERATING PROCEDURE: SOP-BRK-210 (Brake Pad and Caliper Replacement)
+1. Safety Isolation: Chock wheels, raise vehicle and remove the wheel assembly.
+2. Disassembly: Remove the worn Brake Caliper Assembly and old brake pads.
+3. Installation: Install new Brake Caliper Assembly (Part #BC-33) and new Brake Pad Set (Part #BP-21). Torque caliper bolts to 95 Nm.
+4. Bleeding: Bleed the brake circuit until the fluid runs clear of air.
+5. Verification: Perform a low-speed brake test and confirm stopping distance is within limits.
+
+REQUIRED SPARE PARTS:
+- Primary Part: BC-33 (Brake Caliper Assembly) - Quantity: 1
+- Secondary Part: BP-21 (Brake Pad Set) - Quantity: 1
+
+ESTIMATED LABOR TIME: 2.5 Hours
+REQUIRED TOOLING: Standard Metric Socket Set, Torque Wrench (50-150 Nm), Brake Bleeding Kit.
+SEVERITY LEVEL: High (Vehicle must not move under its own power until rectified).
+================================================================================
