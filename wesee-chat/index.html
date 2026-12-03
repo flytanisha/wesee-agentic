@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>WESEE Assistant</title>
+  <style>
+    * { box-sizing: border-box; }
+    body { margin: 0; font-family: -apple-system, "Segoe UI", system-ui, sans-serif; color: #1f2328; background: #f7f8fa; line-height: 1.6; }
+    header { background: #0f3d5e; color: #fff; padding: 14px 32px; display: flex; justify-content: space-between; align-items: center; }
+    header .brand { font-size: 20px; font-weight: 600; letter-spacing: .5px; }
+    header nav a { color: #cfe3f3; text-decoration: none; margin-left: 24px; font-size: 14px; }
+    .hero { background: #14527f; color: #fff; padding: 40px 32px; }
+    .hero h1 { margin: 0 0 8px; font-size: 28px; }
+    .hero p { margin: 0; max-width: 640px; color: #dbeafa; }
+    .layout { max-width: 900px; margin: 24px auto; padding: 0 16px; }
+    .card { background: #fff; border: 1px solid #e5e7eb; border-radius: 6px; padding: 16px 20px; margin-bottom: 16px; }
+    .card h3 { margin: 0 0 6px; font-size: 16px; color: #0f3d5e; }
+    .card p { margin: 0; font-size: 14px; color: #57606a; }
+    footer { text-align: center; font-size: 12px; color: #57606a; padding: 24px; }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="brand">WESEE</div>
+    <nav><a href="#">Home</a><a href="#">Fleet</a><a href="#">Reports</a><a href="#">Help</a></nav>
+  </header>
+
+  <section class="hero">
+    <h1>WESEE Assistant</h1>
+    <p>Ask questions, check status and get help with WESEE data and workflows from one place.</p>
+  </section>
+
+  <div class="layout">
+    <main>
+      <div class="card"><h3>Ask in plain language</h3><p>Click the chat icon at the bottom right and type your question.</p></div>
+      <div class="card"><h3>Fleet readiness</h3><p>Get quick answers on equipment status and readiness.</p></div>
+      <div class="card"><h3>Reports and summaries</h3><p>Request summaries without searching through multiple screens.</p></div>
+    </main>
+  </div>
+
+  <footer>&copy; WESEE</footer>
+
+  <script>
+    // ---- Settings you may need to change ----
+    // On-prem / air-gapped: set to your internal Orchestrate URL.
+    var HOST_URL = "https://ca-tor.watson-orchestrate.cloud.ibm.com";
+    // Required when embed security is on. "live" environment of fleet_supervisor_agent.
+    // (draft = 621905bc-702f-4087-89dc-cfec3282f932, but draft has no deployed version.)
+    var AGENT_ENVIRONMENT_ID = "28209f4c-20ad-4bab-a05a-f6a7fb0a6414";
+    // Endpoint of the token server (see server.js). Leave as is when using the bundled server.
+    var JWT_URL = "/createJWT";
+    // Seconds before the chat icon appears.
+    var LAUNCHER_DELAY_SEC = 3;
+    // Size of the chat window once the icon is clicked (capped to the browser window).
+    var CHAT_WIDTH_PX = 700;
+    var CHAT_HEIGHT_PX = 800;
+    // -----------------------------------------
+
+    async function getToken() {
+      try {
+        var res = await fetch(JWT_URL, { credentials: "include" });
+        if (!res.ok) throw new Error(res.status + " " + res.statusText);
+        return await res.text();
+      } catch (e) {
+        console.warn("[WESEE chat] No JWT token (security must be off in Orchestrate):", e);
+        return null;
+      }
+    }
+
+    function onChatLoad(instance) {
+      window.wxoChatInstance = instance;
+      // Fetch a fresh token when the current one expires.
+      instance.on("authTokenNeeded", async function (event) {
+        var t = await getToken();
+        if (t) event.authToken = t;
+      });
+    }
+
+    function loadChat() { getToken().then(function (token) {
+      var chatOptions = {
+        agentId: "77529e28-2c05-4d1c-8674-c285b24caa86",
+        onLoad: onChatLoad
+      };
+      if (AGENT_ENVIRONMENT_ID) chatOptions.agentEnvironmentId = AGENT_ENVIRONMENT_ID;
+
+      window.wxOConfiguration = {
+        orchestrationID: "04aeef6b5b8f4be58028eaf2921f58d4_ad6ea57a-95e9-45e1-8364-33a1cc17d0f3",
+        hostURL: HOST_URL,
+        deploymentPlatform: "ibmcloud",   // IBM Cloud only; remove for on-prem
+        crn: "crn:v1:bluemix:public:watsonx-orchestrate:ca-tor:a/04aeef6b5b8f4be58028eaf2921f58d4:ad6ea57a-95e9-45e1-8364-33a1cc17d0f3::",
+        layout: {
+          form: "float",
+          width: Math.min(CHAT_WIDTH_PX, window.innerWidth - 40) + "px",
+          height: Math.min(CHAT_HEIGHT_PX, window.innerHeight - 40) + "px"
+        },
+        chatOptions: chatOptions
+      };
+      if (token) window.wxOConfiguration.token = token;
+
+      var script = document.createElement("script");
+      script.src = HOST_URL + "/wxochat/wxoLoader.js?embed=true";
+      script.addEventListener("load", function () { wxoLoader.init(); });
+      document.head.appendChild(script);
+    }); }
+
+    // Chat icon (launcher) appears after the delay.
+    setTimeout(loadChat, LAUNCHER_DELAY_SEC * 1000);
+  </script>
+</body>
+</html>
