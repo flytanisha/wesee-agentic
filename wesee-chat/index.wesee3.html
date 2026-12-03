@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>WESEE Assistant (wesee3)</title>
+  <style>
+    * { box-sizing: border-box; }
+    body { margin: 0; font-family: -apple-system, "Segoe UI", system-ui, sans-serif; color: #1f2328; background: #f7f8fa; line-height: 1.6; }
+    header { background: #0f3d5e; color: #fff; padding: 14px 32px; display: flex; justify-content: space-between; align-items: center; }
+    header .brand { font-size: 20px; font-weight: 600; letter-spacing: .5px; }
+    header nav a { color: #cfe3f3; text-decoration: none; margin-left: 24px; font-size: 14px; }
+    .hero { background: #14527f; color: #fff; padding: 40px 32px; }
+    .hero h1 { margin: 0 0 8px; font-size: 28px; }
+    .hero p { margin: 0; max-width: 640px; color: #dbeafa; }
+    .layout { max-width: 900px; margin: 24px auto; padding: 0 16px; }
+    .card { background: #fff; border: 1px solid #e5e7eb; border-radius: 6px; padding: 16px 20px; margin-bottom: 16px; }
+    .card h3 { margin: 0 0 6px; font-size: 16px; color: #0f3d5e; }
+    .card p { margin: 0; font-size: 14px; color: #57606a; }
+    footer { text-align: center; font-size: 12px; color: #57606a; padding: 24px; }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="brand">WESEE</div>
+    <nav><a href="#">Home</a><a href="#">Fleet</a><a href="#">Reports</a><a href="#">Help</a></nav>
+  </header>
+
+  <section class="hero">
+    <h1>WESEE Assistant</h1>
+    <p>Ask questions, check status and get help with WESEE data and workflows from one place.</p>
+  </section>
+
+  <div class="layout">
+    <main>
+      <div class="card"><h3>Ask in plain language</h3><p>Click the chat icon at the bottom right and type your question.</p></div>
+      <div class="card"><h3>Fleet readiness</h3><p>Get quick answers on equipment status and readiness.</p></div>
+      <div class="card"><h3>Reports and summaries</h3><p>Request summaries without searching through multiple screens.</p></div>
+    </main>
+  </div>
+
+  <footer>&copy; WESEE</footer>
+
+  <script src="/chat-embed.wesee3.js"></script>
+</body>
+</html>

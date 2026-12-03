@@ -33,6 +33,9 @@ app.get("/createJWT", (req, res) => {
 // that would expose jwt.key.
 app.get("/", (req, res) => res.sendFile(path.join(__dirname, "index.html")));
 app.get("/chat-embed.js", (req, res) => res.sendFile(path.join(__dirname, "chat-embed.js")));
+// Second Orchestrate instance (wesee3): same page, separate chat script.
+app.get("/wesee3", (req, res) => res.sendFile(path.join(__dirname, "index.wesee3.html")));
+app.get("/chat-embed.wesee3.js", (req, res) => res.sendFile(path.join(__dirname, "chat-embed.wesee3.js")));
 app.use(express.static(path.join(__dirname, "..", "indiannavy-mirror")));
 
 app.listen(5555, () => console.log("WESEE chat on http://localhost:5555"));
