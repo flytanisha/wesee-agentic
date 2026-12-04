@@ -19,3 +19,8 @@ fleet-readiness2/airgapped/wheelhouse/
 # Bob local state
 .bob/tmp/
 .vscode
+
+indiannavy-mirror/hts-cache/
+indiannavy-mirror/hts-log.txt
+wesee-chat/jwt.key
+wesee-chat/node_modules/
